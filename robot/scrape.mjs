@@ -10,6 +10,7 @@ import { parseListing, parseDetail, hasNextPage, locationFromTitle } from './par
 import { fetchHashtagPosts, mergeInstagram, reparse, DEFAULT_HASHTAGS, DEFAULT_LIMIT } from './instagram.mjs';
 import { fetchAk, fetchFk, fetchZg } from './sources.mjs';
 import { dedupe, siteOfId } from './dedupe.mjs';
+import { getWithIssuer, MISSING_ISSUER } from './tls-issuer.mjs';
 
 const BASE = 'https://www.e-konkursy.info';
 // Listy kategorii (konkursy-promocyjne = loterie i konkursy marek, tam są auta i nagrody pieniężne).
@@ -50,14 +51,32 @@ async function readJSON(url, fallback) {
   }
 }
 
+// Hosty bez certyfikatu pośredniego (patrz robot/tls-issuer.mjs) – od razu przez getWithIssuer.
+const needsIssuer = new Set();
+
 async function get(url) {
+  const headers = { 'User-Agent': UA, 'Accept-Language': 'pl-PL,pl;q=0.9' };
+  const host = new URL(url).hostname;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pl-PL,pl;q=0.9' } });
-      if (res.ok) return await res.text();
-      if (res.status === 404) return null;
-      console.warn(`HTTP ${res.status} ${url}`);
+      if (needsIssuer.has(host)) {
+        const r = await getWithIssuer(url, headers);
+        if (r.status >= 200 && r.status < 300) return r.text;
+        if (r.status === 404) return null;
+        console.warn(`HTTP ${r.status} ${url}`);
+      } else {
+        const res = await fetch(url, { headers });
+        if (res.ok) return await res.text();
+        if (res.status === 404) return null;
+        console.warn(`HTTP ${res.status} ${url}`);
+      }
     } catch (e) {
+      if (e.cause && MISSING_ISSUER.has(e.cause.code) && !needsIssuer.has(host)) {
+        console.log(`${host}: serwer nie wysyła certyfikatu pośredniego – pobieram go z certyfikatu strony.`);
+        needsIssuer.add(host);
+        attempt--;
+        continue;
+      }
       const cause = e.cause ? ` (${[e.cause.code, e.cause.message].filter(Boolean).join(': ')})` : '';
       console.warn(`Błąd pobierania ${url}: ${e.message}${cause}`);
     }
