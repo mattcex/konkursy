@@ -1,12 +1,16 @@
-// Robot: pobiera aktualne konkursy z e-konkursy.info, dokłada konkursy znalezione w innych miejscach
-// (data/curated.json, wpisy „web:…”) i rozdania z Instagrama (gdy jest sekret APIFY_TOKEN),
-// a potem zapisuje site/data/contests.json.
+// Robot: pobiera aktualne konkursy z e-konkursy.info, zgarniajto.pl, fajnekonkursy.pl i aktualnekonkursy.pl,
+// dokłada konkursy znalezione w innych miejscach (data/curated.json, wpisy „web:…”) i rozdania z Instagrama
+// (gdy jest sekret APIFY_TOKEN), łączy powtórzenia tego samego konkursu z różnych stron
+// i zapisuje site/data/contests.json.
 // Uruchamiany codziennie przez GitHub Actions (.github/workflows/robot.yml) albo ręcznie: npm run scrape
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { classify, parsePrizeCount, parseResultsDate, platformOf, todayISO, diffDays } from '../site/logic.js';
 import { parseListing, parseDetail, hasNextPage, locationFromTitle } from './parse.mjs';
 import { fetchHashtagPosts, mergeInstagram, reparse, DEFAULT_HASHTAGS, DEFAULT_LIMIT } from './instagram.mjs';
+import { fetchAk, fetchFk, fetchZg } from './sources.mjs';
+import { dedupe, siteOfId } from './dedupe.mjs';
+import { getWithIssuer, MISSING_ISSUER } from './tls-issuer.mjs';
 
 const BASE = 'https://www.e-konkursy.info';
 // Listy kategorii (konkursy-promocyjne = loterie i konkursy marek, tam są auta i nagrody pieniężne).
@@ -28,6 +32,8 @@ const DELAY_MS = Number(process.env.DELAY_MS || 700);
 const REFRESH_DAYS = 5; // co ile dni odświeżać opis znanego konkursu
 const KEEP_DAYS = 45; // ile dni po zakończeniu trzymać konkurs na liście
 const KEEP_IG_DAYS = 7; // to samo dla rozdań z Instagrama
+// Które strony pobierać (np. SOURCES=ek,zg – do testów); domyślnie wszystkie.
+const SOURCES = new Set((process.env.SOURCES || 'ek,zg,fk,ak').split(/[\s,]+/).filter(Boolean));
 
 const repoUrl = process.env.GITHUB_REPOSITORY ? `https://github.com/${process.env.GITHUB_REPOSITORY}` : 'https://github.com';
 const UA = `LootsyBot/1.0 (+${repoUrl})`;
@@ -45,15 +51,34 @@ async function readJSON(url, fallback) {
   }
 }
 
+// Hosty bez certyfikatu pośredniego (patrz robot/tls-issuer.mjs) – od razu przez getWithIssuer.
+const needsIssuer = new Set();
+
 async function get(url) {
+  const headers = { 'User-Agent': UA, 'Accept-Language': 'pl-PL,pl;q=0.9' };
+  const host = new URL(url).hostname;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pl-PL,pl;q=0.9' } });
-      if (res.ok) return await res.text();
-      if (res.status === 404) return null;
-      console.warn(`HTTP ${res.status} ${url}`);
+      if (needsIssuer.has(host)) {
+        const r = await getWithIssuer(url, headers);
+        if (r.status >= 200 && r.status < 300) return r.text;
+        if (r.status === 404) return null;
+        console.warn(`HTTP ${r.status} ${url}`);
+      } else {
+        const res = await fetch(url, { headers });
+        if (res.ok) return await res.text();
+        if (res.status === 404) return null;
+        console.warn(`HTTP ${res.status} ${url}`);
+      }
     } catch (e) {
-      console.warn(`Błąd pobierania ${url}: ${e.message}`);
+      if (e.cause && MISSING_ISSUER.has(e.cause.code) && !needsIssuer.has(host)) {
+        console.log(`${host}: serwer nie wysyła certyfikatu pośredniego – pobieram go z certyfikatu strony.`);
+        needsIssuer.add(host);
+        attempt--;
+        continue;
+      }
+      const cause = e.cause ? ` (${[e.cause.code, e.cause.message].filter(Boolean).join(': ')})` : '';
+      console.warn(`Błąd pobierania ${url}: ${e.message}${cause}`);
     }
     await sleep(1500 * attempt);
   }
@@ -121,6 +146,54 @@ export function applyCurated(byId, curated, today) {
   return byId;
 }
 
+/**
+ * Konkurs z dodatkowej strony (zgarniajto, fajnekonkursy, aktualnekonkursy) → wpis w katalogu.
+ * Zwraca true, gdy to nowy konkurs. Konkursy zakończone, zanim robot je zobaczył, trafiają tylko do `ended`.
+ */
+export function mergeSource(byId, c, today, { firstImport = false, ended = {} } = {}) {
+  const old = byId.get(c.id);
+  if (!old && (ended[c.id] || diffDays(today, c.end) < 0)) {
+    if (!ended[c.id]) ended[c.id] = c.end;
+    return false;
+  }
+  // Bez świeżego opisu (strona konkursu nie była pobierana) zostaje zapisany wcześniej opis.
+  const keep = !c.detailed && old;
+  const task = (keep && old.task) || c.task || '';
+  const prizes = (keep && old.prizes) || c.prizes || '';
+  const url = (keep && old.url && old.url !== old.src ? old.url : null) || c.url;
+  const platform = platformOf(url);
+  const cats = c.cats || [];
+  const { flags, judging } = classify({ title: c.title, task, prizes, platform, cats });
+  const rec = {
+    cats,
+    id: c.id,
+    title: c.title,
+    org: c.org || (old && old.org) || '',
+    url,
+    src: c.src,
+    platform,
+    start: c.start || (old && old.start) || null,
+    end: c.end,
+    results: parseResultsDate(task, c.end) || (old && old.results) || null,
+    task,
+    prizes,
+    prizeCount: parsePrizeCount(prizes) ?? 1,
+    judging,
+    location: c.location || (old && old.location) || null,
+    local: Boolean(c.local),
+    flags,
+    comments: old ? old.comments ?? null : null,
+    commentsAt: old ? old.commentsAt ?? null : null,
+    firstSeen: (old && old.firstSeen) || today,
+    seenAt: today,
+    fetchedAt: c.detailed || !old ? today : old.fetchedAt || today,
+    site: c.site,
+  };
+  if ((old && old.seed) || (!old && firstImport)) rec.seed = true; // pierwszy import strony – bez etykiety „nowy” i powiadomień
+  byId.set(c.id, rec);
+  return !old;
+}
+
 export async function scrape() {
   const today = todayISO();
   const prev = await readJSON(OUT, { contests: [] });
@@ -128,20 +201,22 @@ export async function scrape() {
   const curated = await readJSON(CURATED, {});
   const byId = new Map((prev.contests || []).map((c) => [c.id, c]));
 
-  // 1. Listy kategorii i tagi zainteresowań
+  // 1. e-konkursy.info: listy kategorii i tagi zainteresowań
   const slugs = new Set();
-  const lists = [...LISTS.map((path) => [path, MAX_PAGES]), ...TAGS.map((tag) => [`tagi/${tag}`, MAX_TAG_PAGES])];
-  for (const [path, maxPages] of lists) {
-    for (let page = 1; page <= maxPages; page++) {
-      const html = await get(`${BASE}/${path}${page > 1 ? `?strona=${page}` : ''}`);
-      if (!html) break;
-      const found = parseListing(html);
-      found.forEach((s) => slugs.add(s));
-      await sleep(DELAY_MS);
-      if (!found.length || !hasNextPage(html, page)) break;
+  if (SOURCES.has('ek')) {
+    const lists = [...LISTS.map((path) => [path, MAX_PAGES]), ...TAGS.map((tag) => [`tagi/${tag}`, MAX_TAG_PAGES])];
+    for (const [path, maxPages] of lists) {
+      for (let page = 1; page <= maxPages; page++) {
+        const html = await get(`${BASE}/${path}${page > 1 ? `?strona=${page}` : ''}`);
+        if (!html) break;
+        const found = parseListing(html);
+        found.forEach((s) => slugs.add(s));
+        await sleep(DELAY_MS);
+        if (!found.length || !hasNextPage(html, page)) break;
+      }
     }
+    console.log(`e-konkursy.info – na listach: ${slugs.size} konkursów.`);
   }
-  console.log(`Na listach: ${slugs.size} konkursów.`);
 
   // 2. Szczegóły nowych i dawno nieodświeżanych konkursów.
   //    Zakończone konkursy, które wciąż wiszą na listach i w tagach, robot pamięta i nie pobiera ich co dzień od nowa.
@@ -193,10 +268,34 @@ export async function scrape() {
       firstSeen: (old && old.firstSeen) || today,
       seenAt: today,
       fetchedAt: today,
+      site: 'ek',
     });
     if (!old) added++;
   }
-  console.log(`Pobrano opisy: ${fetched}, nowe konkursy: ${added}.`);
+  if (SOURCES.has('ek')) console.log(`e-konkursy.info – pobrano opisy: ${fetched}, nowe konkursy: ${added}.`);
+
+  // 2a. Pozostałe strony z konkursami. Błąd jednej strony nie zatrzymuje robota.
+  const fresh = (c) => Boolean(c && c.fetchedAt && diffDays(c.fetchedAt, today) < REFRESH_DAYS);
+  const ctx = { get, sleep: () => sleep(DELAY_MS), today };
+  const extra = [
+    // zgarniajto.pl blokuje na jakiś czas zbyt szybkie pobieranie – wolniej i najwyżej 40 stron konkursów na przebieg.
+    ['zg', 'zgarniajto.pl', () => fetchZg({ ...ctx, sleep: () => sleep(Math.max(DELAY_MS, 2000)), maxPagesFetched: 40, known: (id) => (byId.has(id) ? { ...byId.get(id), fresh: fresh(byId.get(id)) } : null), skip: (id) => Boolean(ended[id]) })],
+    ['fk', 'fajnekonkursy.pl', () => fetchFk(ctx)],
+    ['ak', 'aktualnekonkursy.pl', () => fetchAk({ ...ctx, needsDetail: (id) => !fresh(byId.get(id)) })],
+  ];
+  for (const [site, name, run] of extra) {
+    if (!SOURCES.has(site)) continue;
+    try {
+      const r = await run();
+      const firstImport = ![...byId.values()].some((c) => (c.site || siteOfId(c.id)) === site);
+      for (const [id, end] of r.ended || []) ended[id] = end;
+      let n = 0;
+      for (const c of r.contests) if (mergeSource(byId, c, today, { firstImport, ended })) n++;
+      console.log(`${name} – na liście: ${r.listed}, konkursy: ${r.contests.length}, nowe: ${n}${firstImport ? ' (pierwszy import – bez etykiety „nowy”)' : ''}.`);
+    } catch (e) {
+      console.warn(`${name}: nie udało się pobrać konkursów (${e.message}).`);
+    }
+  }
 
   // 2b. Instagram: najnowsze posty z #rozdanie i #konkurs (Apify), najwyżej raz dziennie – każde pobranie kosztuje
   let igFetchedAt = prev.igFetchedAt || null;
@@ -229,6 +328,7 @@ export async function scrape() {
       continue;
     }
     if (!c.title) continue;
+    if (!c.site && !c.manual) c.site = c.origin === 'ig' ? 'ig' : c.origin === 'web' ? 'web' : siteOfId(id);
     const { flags, judging } = classify({ title: c.title, task: c.task || '', prizes: c.prizes || '', platform: c.platform, cats: c.cats || [] });
     c.flags = flags;
     c.judging = judging;
@@ -239,6 +339,10 @@ export async function scrape() {
 
   // 4. Ręczne uzupełnienia (data/curated.json): liczby komentarzy, gotowe odpowiedzi, konkursy spoza e-konkursy
   applyCurated(byId, curated, today);
+
+  // 4b. Ten sam konkurs z kilku stron: jeden wpis na liście, pozostałe oznaczone jako duplikaty („też na…”).
+  const dups = dedupe([...byId.values()]);
+  console.log(`Powtórzenia z różnych stron: ${dups}.`);
 
   // 5. Zapis (tylko gdy coś się zmieniło)
   const contests = [...byId.values()].sort((a, b) => (a.end || '9999').localeCompare(b.end || '9999') || a.id.localeCompare(b.id));
@@ -257,7 +361,7 @@ export async function scrape() {
   // „since” = dzień pierwszego importu; konkursy z tego dnia nie są oznaczane w aplikacji jako „nowe”.
   const firstSeenDates = (prev.contests || []).map((c) => c.firstSeen).filter(Boolean).sort();
   const since = prev.since || firstSeenDates[0] || today;
-  const source = `e-konkursy.info + data/curated.json${igFetchedAt ? ' + Instagram (Apify)' : ''}`;
+  const source = `e-konkursy.info + zgarniajto.pl + fajnekonkursy.pl + aktualnekonkursy.pl + data/curated.json${igFetchedAt ? ' + Instagram (Apify)' : ''}`;
   const data = { updatedAt: new Date().toISOString(), since, source, igFetchedAt, count: contests.length, contests, ended: endedOut };
   await writeFile(OUT, JSON.stringify(data, null, 1) + '\n', 'utf8');
   console.log(`Zapisano ${contests.length} konkursów.`);

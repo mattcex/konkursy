@@ -9,13 +9,16 @@ Działa w całości na GitHubie: strona na GitHub Pages, aplikacja na Androida (
 
 ## Co potrafi
 
-- **Lista aktualnych konkursów** – robot codziennie rano pobiera je z [e-konkursy.info](https://www.e-konkursy.info/) (także loterie i tagi zainteresowań), dokłada najnowsze rozdania z Instagrama (#rozdanie, #konkurs – po podłączeniu Apify, niżej) i konkursy znalezione na innych stronach z `data/curated.json`.
+- **Lista aktualnych konkursów** – robot codziennie rano pobiera je z [e-konkursy.info](https://www.e-konkursy.info/) (także loterie i tagi zainteresowań), [zgarniajto.pl](https://zgarniajto.pl/), [fajnekonkursy.pl](https://fajnekonkursy.pl/) i [aktualnekonkursy.pl](https://aktualnekonkursy.pl/), dokłada najnowsze rozdania z Instagrama (#rozdanie, #konkurs – po podłączeniu Apify, niżej) i konkursy znalezione na innych stronach z `data/curated.json`.
+- **Bez powtórzeń** – ten sam konkurs opisany na kilku stronach jest na liście raz (ta sama strona organizatora albo podobny tytuł i ten sam termin), z linkami „Też na…” w szczegółach.
+- **Wszystko razem albo w sekcjach** – przełącznik „Widok: sekcje / jedna lista”; domyślnie najpierw te, które najszybciej się kończą. Filtr „Strona” pokazuje konkursy z wybranego serwisu.
 - **Dla Ciebie** – konkursy z nagrodami, które Cię interesują (góry, narty i snowboard, pieniądze, samochód, Fujifilm), i te z dużą szansą (1:50 lub lepiej) są na górze listy z zieloną etykietą; wybór w ustawieniach, osobne powiadomienie o nowych.
 - **Z zakupem** – loterie i konkursy, w których trzeba coś kupić, zapłacić, zawrzeć umowę albo użyć aplikacji, są w osobnej, zwijanej sekcji na końcu listy (na górze te pasujące do zainteresowań) i w kategorii „Z zakupem”.
 - **Kategorie** – Dla Ciebie, Z zakupem, Instagram, Facebook i rodzaje nagród.
 - **Przycisk „Odśwież”** – uruchamia robota od razu (GitHub Actions), czeka na wynik i oznacza nowe konkursy etykietą „nowy”.
 - **Podział według nagród** – sekcje: Wycieczki i noclegi, Sprzęt, Bony i gotówka, Pozostałe; sortowanie po wartości nagrody.
-- **Wyróżnione wartościowe nagrody** – od 1000 zł złote tło i etykieta 💎 z kwotą (z opisu albo szacunkową, oznaczoną „~”).
+- **Najważniejsze na złoto** – nagrody od 1000 zł mają złote tło i etykietę 💎 z kwotą (z opisu albo szacunkową, oznaczoną „~”); w widoku jednej listy na złoto są też konkursy z Twoich zainteresowań. Sortowanie „najważniejsze najpierw” stawia je na górze.
+- **Zakładka „Są wyniki”** – zakończone konkursy: na górze Twoje zgłoszenia, w których wyniki już powinny być („sprawdź wynik”), potem pozostałe z wynikami i zwijana sekcja „Czekają na wyniki”. Data wyników jest z opisu, wpisana przez Ciebie albo szacunkowa (3 dni po końcu, „~”). Wygrane i przegrane są w zakładce „Rozstrzygnięte”.
 - **Filtry** – domyślnie ukrywa imprezy, konkursy z obowiązkowym udostępnianiem na Facebooku, wymagające zdjęcia (poza wyjazdami) i wymagające pracy twórczej (eseje, wiersze, nagrania, projekty).
 - **Terminy i szanse** – kolorowe terminy („jutro”, „za 3 dni”) i szansa ≈ komentarze ÷ liczba nagród.
 - **Odhaczanie zgłoszeń** – statusy: Planuję ★, Zgłoszone, Wygrane, Przegrane, Pominięte.
@@ -28,7 +31,10 @@ Działa w całości na GitHubie: strona na GitHub Pages, aplikacja na Androida (
 ## Jak to działa
 
 ```
-e-konkursy.info ──► robot (GitHub Actions, codziennie) ──► site/data/contests.json ──► GitHub Pages ──► Android (TWA)
+e-konkursy.info  ─┐
+zgarniajto.pl    ─┤
+fajnekonkursy.pl ─┼─► robot (GitHub Actions, codziennie) ──► site/data/contests.json ──► GitHub Pages ──► Android (TWA)
+aktualnekonkursy ─┘
                                                                                           │
                      prywatny gist ◄── statusy, notatki, ustawienia (Twój token) ─────────┘
                           │
@@ -40,7 +46,9 @@ e-konkursy.info ──► robot (GitHub Actions, codziennie) ──► site/data
 | Aplikacja (bez frameworków i budowania) | `site/index.html`, `site/app.js`, `site/style.css` |
 | Tłumaczenia PL/EN | `site/i18n.js` |
 | Wspólna logika: filtry, szanse, nagrody, łączenie stanu, powiadomienia | `site/logic.js` |
-| Robot pobierający konkursy | `robot/scrape.mjs`, `robot/parse.mjs` |
+| Robot pobierający konkursy | `robot/scrape.mjs`, `robot/parse.mjs` (e-konkursy) |
+| Pozostałe strony z konkursami | `robot/sources.mjs` (zgarniajto, fajnekonkursy, aktualnekonkursy), `robot/tls-issuer.mjs` (brakujący certyfikat pośredni zgarniajto.pl) |
+| Łączenie powtórzeń z różnych stron | `robot/dedupe.mjs` |
 | Rozdania z Instagrama (Apify) | `robot/instagram.mjs` |
 | Ręczne uzupełnienia: liczby komentarzy, gotowe odpowiedzi, konkursy z innych stron (wpisy `web:…`), wykluczenia (`"exclude": true`) | `data/curated.json` |
 | Powiadomienia | `robot/notify.mjs` |
@@ -53,7 +61,8 @@ e-konkursy.info ──► robot (GitHub Actions, codziennie) ──► site/data
 2. **Powiadomienia** – zainstaluj aplikację [ntfy](https://ntfy.sh/) (Android / iPhone), kliknij **+** i wpisz nazwę kanału z ustawień aplikacji. Przycisk *Wyślij powiadomienie testowe* sprawdzi, czy działa.
 3. **Sekret robota** – robot czyta Twoje ustawienia z gista o identyfikatorze zapisanym w sekrecie repozytorium `STATE_GIST_ID` (Settings → Secrets and variables → Actions).
 
-Robota można uruchomić przyciskiem **Odśwież** w aplikacji (skrót `r`) albo w zakładce **Actions → Robot → Run workflow**.
+Robota można uruchomić przyciskiem **Odśwież** w aplikacji (skrót `r`) albo w zakładce **Actions → Robot → Run workflow** (pole *sources* pozwala pobrać tylko wybrane strony, np. `zg,fk`).
+Gdy któraś strona nie odpowiada, robot pobiera pozostałe, a jej konkursy zostają na liście z poprzedniego dnia.
 Odświeżenie z aplikacji nie wysyła powiadomień – te przychodzą tylko z porannego przebiegu.
 
 ## Aplikacja na Androida
@@ -110,7 +119,7 @@ Wymaga Node.js 22+. Bez instalowania zależności.
 ```bash
 npm run dev      # podgląd aplikacji: http://localhost:4173
 npm test         # testy
-npm run scrape   # pobranie konkursów do site/data/contests.json
+npm run scrape   # pobranie konkursów do site/data/contests.json (SOURCES=zg,fk – tylko wybrane strony)
 npm run icons    # ikony strony i Androida
 DRY_RUN=1 STATE_FILE=moj-stan.json npm run notify   # podgląd powiadomienia bez wysyłania
 ```
@@ -119,8 +128,8 @@ DRY_RUN=1 STATE_FILE=moj-stan.json npm run notify   # podgląd powiadomienia bez
 
 ## English
 
-**Lootsy** is a minimalist, GitHub-styled tracker for social-media contests and giveaways (currently Polish contests from e-konkursy.info).
-It groups contests by prize (trips & stays, gear, vouchers, other), highlights the most valuable ones, shows deadlines and estimated odds, lets you tick off entries, keep notes and ready-made answers, syncs between devices through a private GitHub gist and sends phone reminders via ntfy.
+**Lootsy** is a minimalist, GitHub-styled tracker for social-media contests and giveaways (Polish contests from e-konkursy.info, zgarniajto.pl, fajnekonkursy.pl and aktualnekonkursy.pl, merged without duplicates).
+It groups contests by prize (trips & stays, gear, vouchers, other) or shows them as one list sorted by deadline, highlights the most important ones in gold, moves closed contests to a “Results in” tab, shows deadlines and estimated odds, lets you tick off entries, keep notes and ready-made answers, syncs between devices through a private GitHub gist and sends phone reminders via ntfy.
 The interface is available in Polish and English (auto-detected or chosen in settings); contest descriptions stay in their original language.
 
 - Web app: https://mattcex.github.io/konkursy/

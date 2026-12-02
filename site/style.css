@@ -487,3 +487,12 @@ code { font-family: var(--mono); font-size: 85%; padding: .1em .4em; background:
 @media (prefers-reduced-motion: reduce) {
   .toast { transition: none; }
 }
+
+/* Zakładka „Są wyniki” i strona źródłowa */
+.box-results { border-color: #bf8700; }
+.box-results > .box-header { background: var(--attention-muted); border-bottom-color: #bf8700; }
+.box-results > .box-header .icon { color: #bf8700; }
+.due-results { color: #9a6700; }
+:root[data-theme="dark"] .due-results { color: #d29922; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .due-results { color: #d29922; } }
+.meta-site { color: var(--fg-muted); }

@@ -21,6 +21,10 @@ on:
         description: 'Pobierz Instagram ponownie, nawet jeśli był już pobrany dzisiaj (true/false) – kosztuje'
         type: string
         default: 'false'
+      sources:
+        description: 'Tylko wybrane strony, np. „zg,fk” (ek = e-konkursy, zg = zgarniajto, fk = fajnekonkursy, ak = aktualnekonkursy); puste = wszystkie'
+        type: string
+        default: ''
 
 permissions:
   contents: write # zapis listy konkursów
@@ -46,6 +50,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           IG_HASHTAGS: ${{ vars.IG_HASHTAGS }}
           IG_FORCE: ${{ inputs.ig_force == 'true' && '1' || '' }}
+          SOURCES: ${{ inputs.sources }}
         run: node robot/scrape.mjs
 
       - name: Zapisz zmiany
