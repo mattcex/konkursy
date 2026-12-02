@@ -278,7 +278,8 @@ export async function scrape() {
   const fresh = (c) => Boolean(c && c.fetchedAt && diffDays(c.fetchedAt, today) < REFRESH_DAYS);
   const ctx = { get, sleep: () => sleep(DELAY_MS), today };
   const extra = [
-    ['zg', 'zgarniajto.pl', () => fetchZg({ ...ctx, known: (id) => (byId.has(id) ? { ...byId.get(id), fresh: fresh(byId.get(id)) } : null), skip: (id) => Boolean(ended[id]) })],
+    // zgarniajto.pl blokuje na jakiś czas zbyt szybkie pobieranie – wolniej i najwyżej 40 stron konkursów na przebieg.
+    ['zg', 'zgarniajto.pl', () => fetchZg({ ...ctx, sleep: () => sleep(Math.max(DELAY_MS, 2000)), maxPagesFetched: 40, known: (id) => (byId.has(id) ? { ...byId.get(id), fresh: fresh(byId.get(id)) } : null), skip: (id) => Boolean(ended[id]) })],
     ['fk', 'fajnekonkursy.pl', () => fetchFk(ctx)],
     ['ak', 'aktualnekonkursy.pl', () => fetchAk({ ...ctx, needsDetail: (id) => !fresh(byId.get(id)) })],
   ];
