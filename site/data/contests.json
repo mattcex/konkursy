@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T11:34:52.758Z",
+ "updatedAt": "2026-12-02T11:38:36.861Z",
  "since": "2026-11-20",
  "source": "e-konkursy.info + zgarniajto.pl + fajnekonkursy.pl + aktualnekonkursy.pl + data/curated.json + Instagram (Apify)",
  "igFetchedAt": "2026-12-02",
@@ -8037,13 +8037,7 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-11-30",
    "fetchedAt": "2026-11-30",
-   "site": "ek",
-   "also": [
-    {
-     "site": "fk",
-     "src": "https://fajnekonkursy.pl/na-facebooku/ochnik-mikolajki/"
-    }
-   ]
+   "site": "ek"
   },
   {
    "cats": [
@@ -12675,7 +12669,13 @@
    "firstSeen": "2026-11-26",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/doppelherz-dwa-serca/"
+    }
+   ]
   },
   {
    "cats": [
@@ -12799,7 +12799,13 @@
    "firstSeen": "2026-11-25",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/ochnik-mikolajki/"
+    }
+   ]
   },
   {
    "cats": [
@@ -13457,7 +13463,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-gdyby-kawa-mogla-mowic-do-godz-1200"
+   "dup": "ek:konkurs-mikolajki-pelne-ciepla"
   },
   {
    "cats": [
@@ -13499,7 +13505,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-gdyby-kawa-mogla-mowic-do-godz-1200"
+   "dup": "ek:konkurs-dwa-serca-jedna-druzyna1"
   },
   {
    "cats": [],
@@ -14040,7 +14046,13 @@
    "firstSeen": "2026-11-27",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/czuje-juz-swieta/"
+    }
+   ]
   },
   {
    "cats": [
@@ -14882,7 +14894,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-20-lat-usmiechow"
+   "dup": "ek:konkurs-czuje-ze-to-juz-swieta-bo"
   },
   {
    "cats": [],
@@ -15554,7 +15566,13 @@
    "firstSeen": "2026-11-23",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-28",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/rodzinka-i-deser/"
+    }
+   ]
   },
   {
    "cats": [
@@ -15971,7 +15989,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-20-lat-usmiechow"
+   "dup": "ek:konkurs-twoja-rodzinka-i-najlepszy-deser-z-ambiton"
   },
   {
    "cats": [
@@ -17556,7 +17574,13 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/krewetki-superfish-koral/"
+    }
+   ]
   },
   {
    "cats": [
@@ -17721,7 +17745,13 @@
    "firstSeen": "2026-11-25",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/miokolajkowy-duet/"
+    }
+   ]
   },
   {
    "cats": [
@@ -18011,7 +18041,13 @@
    "firstSeen": "2026-11-28",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-28",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/amazfit-ruch/"
+    }
+   ]
   },
   {
    "cats": [
@@ -18412,7 +18448,13 @@
    "firstSeen": "2026-12-01",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/duda-sw-mikolaj/"
+    }
+   ]
   },
   {
    "cats": [
@@ -18975,7 +19017,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-20-lat-usmiechow"
+   "dup": "ek:konkurs-krewetki-superfish-koral-w-air-fryerze"
   },
   {
    "cats": [
@@ -19147,7 +19189,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-20-lat-usmiechow"
+   "dup": "ek:konkurs-miokolajkowy-duet"
   },
   {
    "cats": [
@@ -19232,7 +19274,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-20-lat-usmiechow"
+   "dup": "ek:konkurs-ruch-nalezy-do-ciebie"
   },
   {
    "cats": [
@@ -19356,7 +19398,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-20-lat-usmiechow"
+   "dup": "ek:mikolajkowy-konkurs13"
   },
   {
    "cats": [],
@@ -20403,7 +20445,13 @@
    "firstSeen": "2026-11-27",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/sertop-nowe-smaki/"
+    }
+   ]
   },
   {
    "cats": [
@@ -20901,8 +20949,7 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true,
-   "dup": "ek:konkurs-20-lat-usmiechow"
+   "seed": true
   },
   {
    "cats": [
@@ -20988,7 +21035,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-20-lat-usmiechow"
+   "dup": "ek:konkurs-dwa-nowe-smaki-dwa-rozne-charaktery-wymysl-haslo-reklamowe-dla-naszych-serow"
   },
   {
    "cats": [],
@@ -22646,7 +22693,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/swiateczne-wyzwanie-netto/"
+    }
+   ]
   },
   {
    "cats": [
@@ -22685,7 +22738,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/kreatywne/dilmah-zyczenia/"
+    }
+   ]
   },
   {
    "cats": [
@@ -22809,7 +22868,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-x-kom-pokaz-swoj-setup-z-be-quiet1"
+   "dup": "ek:konkurs-swiateczne-zyczenia-dilmah1"
   },
   {
    "cats": [
@@ -22851,7 +22910,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-x-kom-pokaz-swoj-setup-z-be-quiet1"
+   "dup": "ek:konkurs-swiateczne-wyzwanie-netto"
   },
   {
    "cats": [],
@@ -23310,7 +23369,7 @@
    "also": [
     {
      "site": "fk",
-     "src": "https://fajnekonkursy.pl/na-facebooku/rolmlecz-zabierz-serek/"
+     "src": "https://fajnekonkursy.pl/na-facebooku/x-kom-be-quiet/"
     }
    ]
   },
@@ -23351,7 +23410,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/rolmlecz-zabierz-serek/"
+    }
+   ]
   },
   {
    "cats": [
@@ -23391,7 +23456,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/latwe/spokoj-z-bps/"
+    }
+   ]
   },
   {
    "cats": [
@@ -23556,7 +23627,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-x-kom-pokaz-swoj-setup-z-be-quiet1"
+   "dup": "ek:konkurs-zabierz-serek-z-krowka-w-nieznane3"
   },
   {
    "cats": [
@@ -24018,7 +24089,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-x-kom-pokaz-swoj-setup-z-be-quiet1"
+   "dup": "ek:konkurs-zyskaj-spokoj-z-bps"
   },
   {
    "cats": [
@@ -24695,7 +24766,7 @@
    "location": null,
    "local": false,
    "flags": {
-    "creative": false,
+    "creative": true,
     "stay": false,
     "party": true,
     "fbShare": false,
@@ -26985,8 +27056,7 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true,
-   "dup": "ek:konkurs-swiatecznye-em-meble"
+   "seed": true
   },
   {
    "cats": [],
@@ -27386,13 +27456,7 @@
    "firstSeen": "2026-12-01",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek",
-   "also": [
-    {
-     "site": "fk",
-     "src": "https://fajnekonkursy.pl/na-facebooku/w-kabinie-volvo/"
-    }
-   ]
+   "site": "ek"
   },
   {
    "cats": [
@@ -28143,13 +28207,7 @@
    "firstSeen": "2026-11-23",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-28",
-   "site": "ek",
-   "also": [
-    {
-     "site": "fk",
-     "src": "https://fajnekonkursy.pl/latwe/zimowy-kikkoman-2026/"
-    }
-   ]
+   "site": "ek"
   },
   {
    "cats": [
@@ -28397,8 +28455,7 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true,
-   "dup": "ek:konkurs-sezon-na-umami-wygraj-zestaw-do-hot-pot-od-kikkoman"
+   "seed": true
   },
   {
    "cats": [
@@ -29646,13 +29703,7 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek",
-   "also": [
-    {
-     "site": "fk",
-     "src": "https://fajnekonkursy.pl/loterie/kalendarz-fairtrade-2026/"
-    }
-   ]
+   "site": "ek"
   },
   {
    "cats": [
@@ -30136,7 +30187,13 @@
    "firstSeen": "2026-11-29",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-29",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/loterie/kalendarz-fairtrade-2026/"
+    }
+   ]
   },
   {
    "cats": [
@@ -30259,7 +30316,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkur-skalendarz-adwentowy-sandberg-as"
+   "dup": "ek:loteria-kalendarz-adwentowy-fairtrade-wygraj-codzienne-nagrody"
   },
   {
    "cats": [
@@ -31276,7 +31333,13 @@
    "firstSeen": "2026-11-25",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/na-facebooku/na-maxa-wciagajacy/"
+    }
+   ]
   },
   {
    "cats": [
@@ -31363,7 +31426,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "ek:konkurs-doceniamy-wasza-aktywnosc"
+   "dup": "ek:konkurs-na-maxa-wciagajacy"
   },
   {
    "cats": [
@@ -32061,13 +32124,7 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek",
-   "also": [
-    {
-     "site": "fk",
-     "src": "https://fajnekonkursy.pl/na-facebooku/na-maxa-wciagajacy/"
-    }
-   ]
+   "site": "ek"
   },
   {
    "cats": [
@@ -35301,7 +35358,7 @@
    "location": null,
    "local": false,
    "flags": {
-    "creative": false,
+    "creative": true,
     "stay": false,
     "party": true,
     "fbShare": false,
@@ -35638,7 +35695,7 @@
    "location": null,
    "local": false,
    "flags": {
-    "creative": false,
+    "creative": true,
     "stay": false,
     "party": true,
     "fbShare": false,
@@ -38415,7 +38472,7 @@
    "location": null,
    "local": false,
    "flags": {
-    "creative": false,
+    "creative": true,
     "stay": false,
     "party": true,
     "fbShare": false,
@@ -38839,7 +38896,7 @@
    "location": null,
    "local": false,
    "flags": {
-    "creative": false,
+    "creative": true,
     "stay": false,
     "party": true,
     "fbShare": false,
