@@ -507,7 +507,8 @@ function rows() {
       purchase: L.needsPurchase(c),
       hidden: L.hiddenReason(c, s.hide),
       prize,
-      important: L.isImportant(prize, interests),
+      // Złote: wartościowa nagroda albo Twoje zainteresowania; z zakupem (loterie) – tylko zainteresowania (np. auto, gotówka).
+      important: L.needsPurchase(c) ? L.isImportant({}, interests) : L.isImportant(prize, interests),
       sites: L.sitesOf(c),
       res: dl !== null && dl < 0 ? L.resultsInfo(c, it, today) : null,
       isNew: !c.manual && !c.seed && L.isISODate(c.firstSeen) && (!catalog.since || c.firstSeen > catalog.since) && L.diffDays(c.firstSeen, today) <= 1,
@@ -663,7 +664,7 @@ function itemEl(r) {
   const checkResult = st === 'submitted' && r.res && r.res.ready;
   const important = sectionsShown ? L.isValuable(r.prize) : r.important;
   const gold = (important && !isDone && (dl === null || dl >= 0)) || checkResult;
-  const top = r.prize.tier === 'top' || (!sectionsShown && r.interests.length > 0) || checkResult;
+  const top = r.prize.tier === 'top' || (!sectionsShown && r.interests.some((i) => i !== 'odds')) || checkResult;
   // Zakończone: zamiast „X dni temu” – kiedy są (albo będą) wyniki.
   const due = r.res
     ? h(

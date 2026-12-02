@@ -548,8 +548,11 @@ export function resultsInfo(c, it = {}, today = todayISO()) {
   return { date, estimated: !known, ready: Boolean(date && date <= today) };
 }
 
-/** Najważniejsze konkursy (złote tło): wartościowa nagroda albo pasujące do zainteresowań. */
-export const isImportant = (info, interests = []) => isValuable(info) || interests.length > 0;
+/**
+ * Najważniejsze konkursy (złote tło): wartościowa nagroda albo nagroda z Twoich zainteresowań
+ * (góry, narty, pieniądze, auto, Fujifilm). Sama „duża szansa” ma zieloną etykietę, ale nie złote tło.
+ */
+export const isImportant = (info, interests = []) => isValuable(info) || interests.some((i) => i !== 'odds');
 
 /**
  * Konkursy z katalogu + dodane ręcznie + zapamiętane zgłoszenia, których nie ma już w katalogu.

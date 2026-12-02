@@ -217,4 +217,5 @@ test('wyniki zakończonych konkursów i najważniejsze konkursy', () => {
   assert.equal(isImportant({ tier: 'high' }), true);
   assert.equal(isImportant({ tier: 'low' }, ['ski']), true);
   assert.equal(isImportant({ tier: 'mid' }, []), false);
+  assert.equal(isImportant({ tier: 'mid' }, ['odds']), false); // sama duża szansa – zielona etykieta, bez złota
 });
