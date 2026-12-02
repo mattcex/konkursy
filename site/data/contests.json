@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T11:41:53.867Z",
+ "updatedAt": "2026-12-02T11:47:38.754Z",
  "since": "2026-11-20",
  "source": "e-konkursy.info + zgarniajto.pl + fajnekonkursy.pl + aktualnekonkursy.pl + data/curated.json + Instagram (Apify)",
  "igFetchedAt": "2026-12-02",
@@ -14272,7 +14272,13 @@
    "firstSeen": "2026-11-26",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-dudusie-w-zabce/"
+    }
+   ]
   },
   {
    "cats": [
@@ -14356,7 +14362,13 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-harnas-w-zabce-18-2/"
+    }
+   ]
   },
   {
    "cats": [
@@ -15434,7 +15446,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-dudusie-zabka"
   },
   {
    "cats": [
@@ -15476,7 +15489,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-harnasia-roku-zabka-18"
   },
   {
    "cats": [
@@ -16052,7 +16066,17 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-kupiec-na-wspolne-chwile/"
+    },
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/latwe/na-wspolne-chwile/"
+    }
+   ]
   },
   {
    "cats": [
@@ -16229,7 +16253,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "zg:konkurs-kupiec-na-wspolne-chwile"
+   "dup": "ek:wygraj-1-z-20-nagrod-po-600-zl-w-2-edycji-konkursu-kupiec"
   },
   {
    "cats": [
@@ -16788,12 +16812,7 @@
    "fetchedAt": "2026-12-02",
    "site": "zg",
    "seed": true,
-   "also": [
-    {
-     "site": "fk",
-     "src": "https://fajnekonkursy.pl/latwe/na-wspolne-chwile/"
-    }
-   ]
+   "dup": "ek:wygraj-1-z-20-nagrod-po-600-zl-w-2-edycji-konkursu-kupiec"
   },
   {
    "cats": [
@@ -23122,7 +23141,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-tuborg-w-zabce-18/"
+    }
+   ]
   },
   {
    "cats": [
@@ -23401,7 +23426,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-zimny-tuborg-zabka1"
   },
   {
    "cats": [
@@ -24088,7 +24114,17 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-slynne-mr-roslinne-2/"
+    },
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/kreatywne/nasza-slynna-tradycja/"
+    }
+   ]
   },
   {
    "cats": [
@@ -24647,7 +24683,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "zg:konkurs-slynne-mr-roslinne-2"
+   "dup": "ek:konkurs-slynne-mr-rodzinne-tradycje-gotowania"
   },
   {
    "cats": [
@@ -25222,12 +25258,7 @@
    "fetchedAt": "2026-12-02",
    "site": "zg",
    "seed": true,
-   "also": [
-    {
-     "site": "fk",
-     "src": "https://fajnekonkursy.pl/kreatywne/nasza-slynna-tradycja/"
-    }
-   ]
+   "dup": "ek:konkurs-slynne-mr-rodzinne-tradycje-gotowania"
   },
   {
    "cats": [
@@ -26259,6 +26290,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczny-konkurs-hellmanns-w-biedronce/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/hell-mann/"
     }
@@ -26385,7 +26420,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/promocje/monster-mystery-box/"
+    }
+   ]
   },
   {
    "cats": [
@@ -26638,7 +26679,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "ek:monster-mystery-box-zabka"
   },
   {
    "cats": [
@@ -27143,7 +27185,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-wybierz-swieta-tak-pyszne-ze-hell-mann"
   },
   {
    "cats": [
@@ -27408,6 +27451,10 @@
    "fetchedAt": "2026-11-30",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-rozkosznie-z-wedel-w-biedronce/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/rozkosznie-z-wedlem/"
@@ -27853,7 +27900,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-rozkosznie-z-wedlem-w-biedronce"
   },
   {
    "cats": [
@@ -28560,7 +28608,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "dup": "zg:loteria-coca-cola-i-sodexo-2026"
+   "dup": "ek:loteria-sodexo1"
   },
   {
    "cats": [
@@ -28804,12 +28852,7 @@
    "fetchedAt": "2026-12-02",
    "site": "zg",
    "seed": true,
-   "also": [
-    {
-     "site": "fk",
-     "src": "https://fajnekonkursy.pl/loterie/coca-cola-sodexo-2026/"
-    }
-   ]
+   "dup": "ek:loteria-sodexo1"
   },
   {
    "cats": [
@@ -28848,7 +28891,17 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-coca-cola-i-sodexo-2026/"
+    },
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/loterie/coca-cola-sodexo-2026/"
+    }
+   ]
   },
   {
    "cats": [
@@ -29216,7 +29269,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-zubr-w-aldi-quiz-wiedzy-18/"
+    }
+   ]
   },
   {
    "cats": [
@@ -29855,7 +29914,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-zostan-gosciem-zubra-w-aldi-etapy-18"
   },
   {
    "cats": [
@@ -30746,7 +30806,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/kreatywne/gosia-swieta-bez-spiny/"
+    }
+   ]
   },
   {
    "cats": [
@@ -30879,7 +30945,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-spelniaj-swiateczne-marzenia-z-pluxee/"
+    }
+   ]
   },
   {
    "cats": [
@@ -30967,7 +31039,7 @@
    "also": [
     {
      "site": "zg",
-     "src": "https://zgarniajto.pl/konkurs-spelniaj-swiateczne-marzenia-z-pluxee/"
+     "src": "https://zgarniajto.pl/konkurs-spelnij-swiateczne-marzenia-z-pg-w-kaufland/"
     },
     {
      "site": "fk",
@@ -31299,7 +31371,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-gosia-robcie-to-razem-nie-tylko-od-swieta2"
   },
   {
    "cats": [
@@ -31770,7 +31843,7 @@
    "fetchedAt": "2026-12-02",
    "site": "zg",
    "seed": true,
-   "dup": "ek:konkurs-spelnij-swiateczne-marzenia-z-pg-kaufland1"
+   "dup": "ek:konkurs-najlepsze-swieta-z-pluxee-mediamarkt-pepco-zabka-frisco-dino"
   },
   {
    "cats": [
@@ -32959,7 +33032,7 @@
    "fetchedAt": "2026-12-02",
    "site": "ak",
    "seed": true,
-   "dup": "fk:67544"
+   "dup": "ek:konkurs-ty-gotujesz-my-placimy"
   },
   {
    "cats": [
@@ -33038,7 +33111,21 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-olej-polski-i-polskie-mlyny/"
+    },
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/loterie/sto-tysiecy/"
+    },
+    {
+     "site": "ak",
+     "src": "https://aktualnekonkursy.pl/ad/konkursy-konsumenckie,2/loteria-sto-tysiecy,24842"
+    }
+   ]
   },
   {
    "cats": [
@@ -33296,12 +33383,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "also": [
-    {
-     "site": "ak",
-     "src": "https://aktualnekonkursy.pl/ad/konkursy-konsumenckie,2/loteria-sto-tysiecy,24842"
-    }
-   ]
+   "dup": "ek:konkurs-ty-gotujesz-my-placimy"
   },
   {
    "cats": [
@@ -33385,7 +33467,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-ty-gotujesz-my-placimy"
   },
   {
    "cats": [
@@ -34387,7 +34470,7 @@
    "fetchedAt": "2026-12-02",
    "site": "ak",
    "seed": true,
-   "dup": "fk:67621"
+   "dup": "ek:loteria-coca-cola-w-biedronce-wygraj-100-000-zl"
   },
   {
    "cats": [
@@ -34896,7 +34979,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/kreatywne/mr-diy-50-sklepow/"
+    }
+   ]
   },
   {
    "cats": [
@@ -35059,7 +35148,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-tiger-na-stacjach-orlen-gra-zrecznosciowa/"
+    }
+   ]
   },
   {
    "cats": [
@@ -35846,6 +35941,14 @@
     {
      "site": "zg",
      "src": "https://zgarniajto.pl/swiateczna-loteria-coca-cola-w-biedronce-2/"
+    },
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/loterie/zadbaj-o-magie-swiat/"
+    },
+    {
+     "site": "ak",
+     "src": "https://aktualnekonkursy.pl/ad/konkursy-konsumenckie,2/zadbaj-o-magie-swiat-loteria-promocyjna-w-sklepach-biedronka,24877"
     }
    ]
   },
@@ -36623,12 +36726,7 @@
    "fetchedAt": "2026-12-02",
    "site": "fk",
    "seed": true,
-   "also": [
-    {
-     "site": "ak",
-     "src": "https://aktualnekonkursy.pl/ad/konkursy-konsumenckie,2/zadbaj-o-magie-swiat-loteria-promocyjna-w-sklepach-biedronka,24877"
-    }
-   ]
+   "dup": "ek:loteria-coca-cola-w-biedronce-wygraj-100-000-zl"
   },
   {
    "cats": [
@@ -36714,7 +36812,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-mrdiy-wygraj-30-000-zl-na-wycieczke-marzen"
   },
   {
    "cats": [
@@ -37443,7 +37542,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-pit-stop-tiger"
   },
   {
    "cats": [
@@ -38545,7 +38645,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-grzechu-warta-tim-moda-2026/"
+    }
+   ]
   },
   {
    "cats": [
@@ -38677,7 +38783,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:loteria-grzechu-warta-ii-edycja1"
   },
   {
    "cats": [
@@ -39275,7 +39382,13 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-wild-bean-challenge-z-bpme-gra-zrecznosciowa/"
+    }
+   ]
   },
   {
    "cats": [
@@ -39316,7 +39429,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-wildbeanchallenge"
   },
   {
    "cats": [
@@ -41747,6 +41861,14 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-loyd/"
+    },
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/kreatywne/loyd-magiczna-chwila/"
+    },
+    {
      "site": "ak",
      "src": "https://aktualnekonkursy.pl/ad/konkursy-konsumenckie,2/herbata-z-nuta-magii-konkurs-promocyjny-marki-loyd,24883"
     }
@@ -41792,7 +41914,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-loyd-herbata-z-nuta-magii"
   },
   {
    "cats": [
@@ -41833,7 +41956,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-loyd-herbata-z-nuta-magii"
   },
   {
    "cats": [
@@ -42040,7 +42164,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "ak",
-   "seed": true
+   "seed": true,
+   "dup": "ek:loteria-kucharek-2026"
   },
   {
    "cats": [
@@ -42246,7 +42371,21 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-kucharek/"
+    },
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/loterie/kucharek-wygrywaj/"
+    },
+    {
+     "site": "ak",
+     "src": "https://aktualnekonkursy.pl/ad/konkursy-konsumenckie,2/loteria-promocyjna-marki-kucharek,24872"
+    }
+   ]
   },
   {
    "cats": [
@@ -42288,7 +42427,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "ek:loteria-kucharek-2026"
   },
   {
    "cats": [
@@ -42329,7 +42469,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "zg",
-   "seed": true
+   "seed": true,
+   "dup": "ek:loteria-kucharek-2026"
   },
   {
    "cats": [
@@ -43090,7 +43231,13 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/plastyczne/lubella-generator/"
+    }
+   ]
   },
   {
    "cats": [
@@ -43367,7 +43514,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "ek:konkurs-stworz-i-wygraj-wlasnego-platko-pluszaka"
   },
   {
    "cats": [
