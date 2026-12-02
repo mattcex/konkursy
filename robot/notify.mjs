@@ -78,12 +78,24 @@ async function main() {
     console.log(JSON.stringify(msg, null, 2));
     return;
   }
-  const res = await fetch(ntfy.server.replace(/\/+$/, '') + '/', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ topic: ntfy.topic, ...msg }),
-  });
-  if (!res.ok) throw new Error(`ntfy: HTTP ${res.status}`);
+  // ntfy.sh czasem odpowiada błędem 5xx – wtedy jeszcze dwie próby po chwili.
+  let res = null;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      res = await fetch(ntfy.server.replace(/\/+$/, '') + '/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ topic: ntfy.topic, ...msg }),
+      });
+      if (res.ok || res.status < 500) break;
+      console.warn(`ntfy: HTTP ${res.status} (próba ${attempt})`);
+    } catch (e) {
+      console.warn(`ntfy: ${e.message} (próba ${attempt})`);
+      res = null;
+    }
+    if (attempt < 3) await new Promise((r) => setTimeout(r, 20000 * attempt));
+  }
+  if (!res || !res.ok) throw new Error(`ntfy: ${res ? `HTTP ${res.status}` : 'brak odpowiedzi'}`);
   console.log(`Wysłano powiadomienie (pozycji: ${count}).`);
 }
 
