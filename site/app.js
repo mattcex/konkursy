@@ -33,10 +33,16 @@ let state = L.normalizeState(lsGet(K.state));
 // Kategorie listy: widoki, platformy i rodzaje nagród (sekcje).
 const VIEW_CATS = ['all', 'mine', 'purchase'];
 const PLATFORM_CATS = ['instagram', 'facebook'];
-let ui = { tab: 'open', q: '', cat: 'all', sort: 'deadline', showHidden: false, purchaseOpen: false, ...(lsGet(K.ui) || {}) };
+// Strony źródłowe: kategoria „site:zg” itd.
+const SITE_CATS = Object.keys(L.SITES).map((s) => `site:${s}`);
+const SORTS = ['deadline', 'important', 'value', 'odds', 'new'];
+// Widok: „groups” = sekcje (Dla Ciebie, wyjazdy, sprzęt…, z zakupem), „flat” = wszystkie razem na jednej liście.
+const VIEWS = ['groups', 'flat'];
+let ui = { tab: 'open', q: '', cat: 'all', sort: 'deadline', view: 'groups', showHidden: false, purchaseOpen: false, waitingOpen: false, ...(lsGet(K.ui) || {}) };
 if (ui.cat === 'stay') ui.cat = 'trip'; // starsza wersja ustawień
-if (![...VIEW_CATS, ...PLATFORM_CATS, ...L.KIND_ORDER].includes(ui.cat)) ui.cat = 'all';
-if (!['deadline', 'odds', 'value', 'new'].includes(ui.sort)) ui.sort = 'deadline';
+if (![...VIEW_CATS, ...PLATFORM_CATS, ...SITE_CATS, ...L.KIND_ORDER].includes(ui.cat)) ui.cat = 'all';
+if (!SORTS.includes(ui.sort)) ui.sort = 'deadline';
+if (!VIEWS.includes(ui.view)) ui.view = 'groups';
 let sync = lsGet(K.sync);
 let syncInfo = { kind: sync ? 'busy' : 'local', key: sync ? 'sync.connecting' : 'sync.local' };
 let openId = null;
@@ -475,6 +481,7 @@ function oddsEl(odds, early = false) {
   return h('span', { class: `odds ${cls}`, title: t('odds.title') }, `1:${odds}`);
 }
 
+const siteName = (s) => (L.SITES[s] ? L.SITES[s].name : s === 'web' ? t('site.web') : s === 'manual' ? t('site.manual') : '');
 const platformName = (p) => ({ facebook: 'Facebook', instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube', x: 'X' })[p] || (p === 'www' ? t('platform.www') : null);
 const JUDGING_CLASS = { jury: 'label-jury', losowanie: 'label-draw', reakcje: 'label-warn' };
 
@@ -486,19 +493,24 @@ function rows() {
   return L.allContests(catalog, state).map((c) => {
     const it = L.itemOf(state, c.id);
     const interests = L.interestsOf(c, it, s.interests.list);
+    const prize = L.prizeInfo(c);
+    const dl = L.daysLeft(c, today);
     return {
       c,
       it,
       st: it.s || '',
-      dl: L.daysLeft(c, today),
+      dl,
       odds: L.oddsOf(c, it),
       early: L.earlyCount(c, it),
       comments: L.commentsOf(c, it),
       interests,
       purchase: L.needsPurchase(c),
       hidden: L.hiddenReason(c, s.hide),
-      prize: L.prizeInfo(c),
-      isNew: !c.manual && L.isISODate(c.firstSeen) && (!catalog.since || c.firstSeen > catalog.since) && L.diffDays(c.firstSeen, today) <= 1,
+      prize,
+      important: L.isImportant(prize, interests),
+      sites: L.sitesOf(c),
+      res: dl !== null && dl < 0 ? L.resultsInfo(c, it, today) : null,
+      isNew: !c.manual && !c.seed && L.isISODate(c.firstSeen) && (!catalog.since || c.firstSeen > catalog.since) && L.diffDays(c.firstSeen, today) <= 1,
     };
   });
 }
@@ -507,8 +519,8 @@ const TABS = [
   { id: 'open', icon: 'open' },
   { id: 'todo', icon: 'star' },
   { id: 'submitted', icon: 'done' },
-  { id: 'results', icon: 'trophy' },
-  { id: 'closed', icon: 'closed' },
+  { id: 'closed', icon: 'trophy' }, // „Są wyniki”: konkursy po terminie
+  { id: 'results', icon: 'done' }, // „Rozstrzygnięte”: wygrane i przegrane
 ];
 
 function inTab(r, tab, showHidden = ui.showHidden) {
@@ -523,7 +535,9 @@ function inTab(r, tab, showHidden = ui.showHidden) {
     case 'results':
       return r.st === 'won' || r.st === 'lost';
     case 'closed':
-      return !active && !L.DONE.has(r.st) && (showHidden || (r.st !== 'skipped' && !r.hidden));
+      // Po terminie: Twoje zgłoszenia czekające na wynik i pozostałe zakończone konkursy (bez ukrytych filtrami).
+      if (active || r.st === 'won' || r.st === 'lost') return false;
+      return r.st === 'submitted' || showHidden || (r.st !== 'skipped' && !r.hidden);
     default:
       return false;
   }
@@ -536,10 +550,12 @@ function matches(r) {
     if (!r.purchase) return false;
   } else if (PLATFORM_CATS.includes(ui.cat)) {
     if (r.c.platform !== ui.cat) return false;
+  } else if (ui.cat.startsWith('site:')) {
+    if (!r.sites.includes(ui.cat.slice(5))) return false;
   } else if (ui.cat !== 'all' && (r.purchase || r.prize.kind !== ui.cat)) return false;
   const q = ui.q.trim().toLowerCase();
   if (!q) return true;
-  const hay = [r.c.title, r.c.org, r.c.prizes, r.c.task, r.c.location, r.it.note].join(' ').toLowerCase();
+  const hay = [r.c.title, r.c.org, r.c.prizes, r.c.task, r.c.location, r.it.note, ...r.sites.map((x) => (L.SITES[x] || {}).name)].join(' ').toLowerCase();
   return q.split(/\s+/).every((w) => hay.includes(w));
 }
 
@@ -549,7 +565,12 @@ function sortRows(list) {
   if (ui.sort === 'odds') return list.sort((a, b) => (a.odds ?? big) - (b.odds ?? big) || byEnd(a, b));
   if (ui.sort === 'value') return list.sort((a, b) => (b.prize.value ?? -1) - (a.prize.value ?? -1) || byEnd(a, b));
   if (ui.sort === 'new') return list.sort((a, b) => (b.c.firstSeen || '').localeCompare(a.c.firstSeen || '') || byEnd(a, b));
-  if (ui.tab === 'closed' || ui.tab === 'results') return list.sort((a, b) => byEnd(b, a));
+  if (ui.sort === 'important') return list.sort((a, b) => Number(b.important) - Number(a.important) || byEnd(a, b) || (b.prize.value ?? -1) - (a.prize.value ?? -1));
+  if (ui.tab === 'closed') {
+    // Najpierw te, których wyniki już są (najświeższe na górze), potem czekające (najbliższe na górze).
+    return list.sort((a, b) => Number(b.res && b.res.ready) - Number(a.res && a.res.ready) || (a.res && a.res.ready ? byEnd(b, a) : (a.res?.date || '').localeCompare(b.res?.date || '')));
+  }
+  if (ui.tab === 'results') return list.sort((a, b) => byEnd(b, a));
   return list.sort((a, b) => byEnd(a, b) || (a.odds ?? big) - (b.odds ?? big));
 }
 
@@ -575,6 +596,7 @@ function labelsFor(r) {
   const { c, prize } = r;
   const f = L.flagsOf(c);
   const out = [];
+  if (r.st === 'submitted' && r.res && r.res.ready) out.push(h('span', { class: 'label label-value-top', title: t('label.checkResultTitle') }, icon('trophy', { size: 12 }), t('label.checkResult')));
   if (r.isNew) out.push(h('span', { class: 'label label-new', title: t('label.newTitle') }, icon('sparkle', { size: 12 }), t('label.new')));
   for (const id of r.interests) out.push(h('span', { class: 'label label-interest', title: t('label.interestTitle') }, icon('heart', { size: 12 }), t(`interest.${id}`)));
   const pl = prizeLabel(prize);
@@ -615,9 +637,11 @@ function itemEl(r) {
   if (prizes) push(h('span', null, tn('meta.prizes', prizes)));
   const pf = platformName(c.platform);
   if (pf) push(h('span', null, pf));
+  const site = siteName(r.sites[0]);
+  if (site) push(h('span', { class: 'meta-site', title: r.sites.length > 1 ? t('meta.alsoOn', { list: r.sites.slice(1).map(siteName).join(', ') }) : t('meta.siteTitle') }, site, r.sites.length > 1 ? ` +${r.sites.length - 1}` : ''));
   if (isDone && it.at) push(h('span', null, t('meta.enteredOn', { d: fmtDay(it.at) })));
   const res = L.resultsOf(c, it);
-  if (res && (isDone || st === 'todo')) push(h('span', null, t('meta.results', { d: fmtDay(res) })));
+  if (res && (isDone || st === 'todo') && !r.res) push(h('span', null, t('meta.results', { d: fmtDay(res) })));
 
   const star = h(
     'button',
@@ -633,10 +657,23 @@ function itemEl(r) {
     icon('star', { fill: st === 'todo' }),
   );
 
-  const valuable = L.isValuable(r.prize) && !isDone && (dl === null || dl >= 0);
+  // Złote tło: najważniejsze otwarte konkursy (wartościowa nagroda albo Twoje zainteresowania)
+  // i Twoje zgłoszenia, których wyniki już powinny być.
+  const checkResult = st === 'submitted' && r.res && r.res.ready;
+  const gold = (r.important && !isDone && (dl === null || dl >= 0)) || checkResult;
+  const top = r.prize.tier === 'top' || r.interests.length > 0 || checkResult;
+  // Zakończone: zamiast „X dni temu” – kiedy są (albo będą) wyniki.
+  const due = r.res
+    ? h(
+        'span',
+        { class: `meta-pill due ${r.res.ready ? 'due-results' : ''}`, title: r.res.estimated ? t('res.estTitle', { d: fmtDay(c.end, true) }) : t('res.knownTitle') },
+        icon(r.res.ready ? 'trophy' : 'clock', { size: 14 }),
+        r.res.ready ? t('res.ready') : t('res.on', { d: `${r.res.estimated ? '~' : ''}${fmtDay(r.res.date)}` }),
+      )
+    : h('span', { class: `meta-pill due ${dueClass(dl)}`, title: t('meta.endTitle', { d: fmtDay(c.end, true) }) }, icon('clock', { size: 14 }), rel(dl));
   return h(
     'div',
-    { class: `item${isDone ? ' is-done' : ''}${valuable ? ` is-valuable${r.prize.tier === 'top' ? ' is-top' : ''}` : ''}`, role: 'listitem' },
+    { class: `item${isDone && !checkResult ? ' is-done' : ''}${gold ? ` is-valuable${top ? ' is-top' : ''}` : ''}`, role: 'listitem' },
     h('input', {
       type: 'checkbox',
       class: 'cb',
@@ -659,7 +696,7 @@ function itemEl(r) {
     h(
       'div',
       { class: 'item-side' },
-      h('span', { class: `meta-pill due ${dueClass(dl)}`, title: t('meta.endTitle', { d: fmtDay(c.end, true) }) }, icon('clock', { size: 14 }), rel(dl)),
+      due,
       h(
         'span',
         { class: 'meta-pill', title: comments ? t('meta.commentsTitle', { d: fmtDay(comments.at) }) : t('meta.commentsUnknown') },
@@ -679,6 +716,54 @@ function boxEl(title, list, emptyText, cls = '') {
     if (emptyText) box.append(h('div', { class: 'box-empty' }, emptyText));
   } else list.forEach((r) => box.append(itemEl(r)));
   return box;
+}
+
+/**
+ * Zakładka „Są wyniki”: Twoje zgłoszenia, w których wyniki już powinny być (złote), pozostałe konkursy
+ * z wynikami i zwijana sekcja konkursów, które czekają na ogłoszenie wyników.
+ */
+function resultsBoxes(list) {
+  const mine = list.filter((r) => r.st === 'submitted' && r.res && r.res.ready);
+  const ready = list.filter((r) => r.st !== 'submitted' && r.res && r.res.ready);
+  const waiting = list.filter((r) => !(r.res && r.res.ready));
+  const out = [];
+  if (mine.length) {
+    out.push(
+      boxEl(
+        h('span', { class: 'box-title' }, icon('trophy'), ` ${t('res.mine')} `, h('span', { class: 'counter' }, String(mine.length)), h('span', { class: 'muted box-note' }, t('res.mineNote'))),
+        mine,
+        '',
+        'box-results',
+      ),
+    );
+  }
+  out.push(
+    boxEl(
+      h('span', { class: 'box-title' }, icon('trophy'), ` ${t('res.readyTitle')} `, h('span', { class: 'counter' }, String(ready.length)), h('span', { class: 'muted box-note' }, t('res.readyNote'))),
+      ready,
+      mine.length || waiting.length ? '' : t('empty.closed'),
+    ),
+  );
+  if (waiting.length) {
+    const open = Boolean(ui.waitingOpen || ui.q.trim());
+    const toggle = h(
+      'button',
+      {
+        type: 'button',
+        class: 'box-toggle',
+        'aria-expanded': open ? 'true' : 'false',
+        onclick: () => {
+          ui.waitingOpen = !open;
+          saveUi();
+          renderList();
+        },
+      },
+      icon('chevron', { cls: 'chevron' }),
+      h('span', { class: 'box-title' }, icon('clock'), ` ${t('res.waitingTitle')} `, h('span', { class: 'counter' }, String(waiting.length)), h('span', { class: 'muted box-note' }, t('res.waitingNote'))),
+    );
+    out.push(boxEl(toggle, open ? waiting : [], '', `box-purchase${open ? ' is-open' : ''}`));
+  }
+  return out;
 }
 
 /** Zwijana sekcja „Z zakupem” na końcu listy; na górze konkursy pasujące do zainteresowań. */
@@ -731,7 +816,8 @@ function renderTabs(all) {
         },
         icon(tab.icon),
         t(`tab.${tab.id}`),
-        h('span', { class: 'counter' }, String(all.filter((r) => inTab(r, tab.id)).length)),
+        // „Są wyniki”: licznik pokazuje konkursy, których wyniki już są (czekające są niżej w zakładce).
+        h('span', { class: 'counter' }, String(all.filter((r) => inTab(r, tab.id) && (tab.id !== 'closed' || r.res?.ready)).length)),
       ),
     ),
   );
@@ -777,11 +863,13 @@ function buildToolbar() {
     ['purchase', t('filter.purchase')],
     { group: t('filter.groupPlatform'), options: PLATFORM_CATS.map((p) => [p, platformName(p)]) },
     { group: t('filter.groupKind'), options: L.KIND_ORDER.map((k) => [k, t(`kind.${k}`)]) },
+    { group: t('filter.groupSite'), options: SITE_CATS.map((c) => [c, siteName(c.slice(5))]) },
   ];
   $('#toolbar').replaceChildren(
     h('div', { class: 'search' }, icon('search'), search),
     sel('f-cat', t('filter.kindAria'), catOptions, 'cat'),
-    sel('f-sort', t('sort.aria'), [['deadline', t('sort.deadline')], ['value', t('sort.value')], ['odds', t('sort.odds')], ['new', t('sort.new')]], 'sort'),
+    sel('f-sort', t('sort.aria'), SORTS.map((v) => [v, t(`sort.${v}`)]), 'sort'),
+    sel('f-view', t('view.aria'), VIEWS.map((v) => [v, t(`view.${v}`)]), 'view'),
     h(
       'label',
       { class: 'check', title: t('hidden.title') },
@@ -829,11 +917,17 @@ function renderList() {
   const empty = t(`empty.${ui.tab}`);
   const boxes = [];
   if (catalogError) boxes.push(h('div', { class: 'flash flash-warn' }, t(catalogError)));
+  if (ui.tab === 'closed') {
+    root.replaceChildren(...boxes, ...resultsBoxes(list));
+    return all;
+  }
+  const grouped = ui.view !== 'flat';
   // Zakładka „Otwarte”: konkursy z zakupem (loterie, paragony, aplikacje) w osobnej, zwijanej sekcji na końcu.
-  const split = ui.tab === 'open' && ui.cat === 'all';
+  // Widok „Jedna lista” pokazuje wszystkie razem, posortowane.
+  const split = grouped && ui.tab === 'open' && ui.cat === 'all';
   const paid = split ? list.filter((r) => r.purchase) : [];
   const free = split ? list.filter((r) => !r.purchase) : list;
-  if ((ui.tab === 'open' || ui.tab === 'todo') && ui.cat === 'all' && (ui.sort === 'deadline' || ui.sort === 'odds') && free.length) {
+  if (grouped && (ui.tab === 'open' || ui.tab === 'todo') && ui.cat === 'all' && (ui.sort === 'deadline' || ui.sort === 'odds' || ui.sort === 'important') && free.length) {
     // Najpierw „Dla Ciebie” (zainteresowania), potem sekcje według rodzaju nagrody: wyjazdy, sprzęt, bony, pozostałe
     const mine = free.filter((r) => r.interests.length);
     if (mine.length) {
@@ -867,7 +961,8 @@ function renderList() {
       );
     }
   } else if (free.length || !paid.length) {
-    boxes.push(boxEl(h('span', null, tn('list.count', free.length)), free, empty));
+    const gold = free.filter((r) => r.important).length;
+    boxes.push(boxEl(h('span', null, tn('list.count', free.length), gold && ui.tab === 'open' ? h('span', { class: 'muted box-note' }, t('list.important', { n: gold })) : null), free, empty));
   }
   if (paid.length) boxes.push(purchaseBox(paid));
   root.replaceChildren(...boxes);
@@ -892,7 +987,7 @@ function renderFooter() {
       null,
       t('footer.source'),
       ' ',
-      extLink('https://www.e-konkursy.info/', 'e-konkursy.info'),
+      ...['ek', 'zg', 'fk', 'ak'].flatMap((s, i) => [i ? ', ' : '', extLink(L.SITES[s].url, L.SITES[s].name)]),
       ` ${t('footer.andWeb')}`,
       (catalog.contests || []).some((c) => c.origin === 'ig') ? ` · ${t('footer.ig')}` : '',
     ),
@@ -1002,7 +1097,8 @@ function renderContest(id) {
 
   // --- kolumna główna ---
   const main = h('div', null);
-  const taskSrc = c.origin === 'web' ? t('detail.taskWeb') : c.origin === 'ig' ? t('detail.taskIg') : c.manual ? '' : t('detail.taskSrc');
+  const sid = L.siteOf(c);
+  const taskSrc = c.origin === 'web' ? t('detail.taskWeb') : c.origin === 'ig' ? t('detail.taskIg') : c.manual ? '' : t('detail.taskSrc', { site: siteName(sid) || 'e-konkursy.info' });
   if (c.task) main.append(commentBox(h('span', null, h('strong', null, t('detail.task')), taskSrc), h('div', { class: 'comment-body' }, c.task), extLink(c.src, t('detail.source'))));
   if (c.prizes) main.append(commentBox(h('strong', null, t('detail.prizes')), h('div', { class: 'comment-body' }, c.prizes)));
 
@@ -1157,8 +1253,10 @@ function renderContest(id) {
       return '';
     }
   })();
-  const srcLabel = !srcHost || srcHost === 'e-konkursy.info' ? t('detail.linkSrc') : t('detail.linkSrcOther', { host: srcHost });
-  side.append(sidebarSection(t('detail.links'), h('div', { style: 'display:grid;gap:4px' }, extLink(c.url, t('detail.linkPost')), c.src && c.src !== c.url ? extLink(c.src, srcLabel) : null)));
+  const srcLabel = !srcHost ? t('detail.linkSrc') : t('detail.linkSrcOther', { host: srcHost });
+  // Ten sam konkurs opisany na innych stronach („też na…”)
+  const also = (Array.isArray(c.also) ? c.also : []).filter((a) => a && safeUrl(a.src)).map((a) => extLink(a.src, t('detail.linkAlso', { site: siteName(a.site) || a.site })));
+  side.append(sidebarSection(t('detail.links'), h('div', { style: 'display:grid;gap:4px' }, extLink(c.url, t('detail.linkPost')), c.src && c.src !== c.url ? extLink(c.src, srcLabel) : null, ...also)));
 
   const actions = h('div', { class: 'btn-group' });
   if (st !== 'skipped' && !L.DONE.has(st)) {

@@ -58,7 +58,8 @@ async function get(url) {
       if (res.status === 404) return null;
       console.warn(`HTTP ${res.status} ${url}`);
     } catch (e) {
-      console.warn(`Błąd pobierania ${url}: ${e.message}`);
+      const cause = e.cause ? ` (${[e.cause.code, e.cause.message].filter(Boolean).join(': ')})` : '';
+      console.warn(`Błąd pobierania ${url}: ${e.message}${cause}`);
     }
     await sleep(1500 * attempt);
   }

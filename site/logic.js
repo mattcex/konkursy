@@ -178,7 +178,7 @@ export function platformOf(url) {
 /** Rozpoznaje rodzaj konkursu i wymagania na podstawie tytułu, zadania i nagród. */
 export function classify({ title = '', task = '', prizes = '', platform = '', cats = [] } = {}) {
   const head = `${title}\n${prizes}`;
-  const creativeCat = (cats || []).some((c) => /plastyczn|fotograficzn|literack|dla-uczniow/.test(c));
+  const creativeCat = (cats || []).some((c) => /plastyczn|fotograficzn|literack|filmow|dla-uczniow/.test(c));
   // Kategoria e-konkursy „konkursy promocyjne” = nagrody po zakupie produktów objętych promocją.
   const promoCat = (cats || []).includes('konkursy-promocyjne');
   const flags = {
@@ -516,12 +516,52 @@ export const sameState = (a, b) => stateKey(a) === stateKey(b);
 
 export const itemOf = (state, id) => (state && state.items && state.items[id]) || {};
 
-/** Konkursy z katalogu + dodane ręcznie + zapamiętane zgłoszenia, których nie ma już w katalogu. */
+/** Strony, z których robot pobiera konkursy (kolejność = kolejność w filtrze „Strona”). */
+export const SITES = {
+  ek: { name: 'e-konkursy.info', url: 'https://www.e-konkursy.info/' },
+  zg: { name: 'zgarniajto.pl', url: 'https://zgarniajto.pl/' },
+  fk: { name: 'fajnekonkursy.pl', url: 'https://fajnekonkursy.pl/' },
+  ak: { name: 'aktualnekonkursy.pl', url: 'https://aktualnekonkursy.pl/' },
+  ig: { name: 'Instagram', url: 'https://www.instagram.com/explore/tags/rozdanie/' },
+};
+
+/** Strona źródłowa konkursu: „ek”, „zg”, „fk”, „ak”, „ig”, „web” albo „manual”. */
+export function siteOf(c) {
+  if (!c) return '';
+  if (c.manual) return 'manual';
+  if (c.site) return c.site;
+  if (c.origin === 'ig' || c.origin === 'web') return c.origin;
+  const p = String(c.id || '').split(':')[0];
+  return SITES[p] ? p : 'web';
+}
+
+/** Wszystkie strony, na których jest opisany konkurs (źródło + „też na…”). */
+export const sitesOf = (c) => [siteOf(c), ...((c && Array.isArray(c.also) ? c.also : []).map((a) => a && a.site).filter(Boolean))];
+
+/**
+ * Wyniki zakończonego konkursu: data ogłoszenia (z opisu, wpisana ręcznie albo szacunkowo 3 dni po końcu)
+ * i czy już minęła („są wyniki”).
+ */
+export function resultsInfo(c, it = {}, today = todayISO()) {
+  const known = resultsOf(c, it);
+  const date = known || (isISODate(c && c.end) ? addDays(c.end, 3) : null);
+  return { date, estimated: !known, ready: Boolean(date && date <= today) };
+}
+
+/** Najważniejsze konkursy (złote tło): wartościowa nagroda albo pasujące do zainteresowań. */
+export const isImportant = (info, interests = []) => isValuable(info) || interests.length > 0;
+
+/**
+ * Konkursy z katalogu + dodane ręcznie + zapamiętane zgłoszenia, których nie ma już w katalogu.
+ * Powtórzenia tego samego konkursu z innych stron (`dup`) są pominięte – chyba że masz przy nich zapisany status.
+ */
 export function allContests(catalog, state) {
   const list = [];
   const seen = new Set();
+  const items = (state && state.items) || {};
   for (const c of (catalog && catalog.contests) || []) {
     if (!c || typeof c.id !== 'string' || seen.has(c.id)) continue;
+    if (c.dup && !items[c.id]) continue;
     seen.add(c.id);
     list.push(c);
   }
@@ -601,7 +641,7 @@ export function pickNotifications(contests, state, today) {
       const rd = resultsOf(c, it) || (isISODate(c.end) ? addDays(c.end, 3) : null);
       if (rd === today) out.results.push({ c });
     }
-    if (c.firstSeen === today && !hidden && st !== 'skipped' && (dl === null || dl >= 0)) {
+    if (c.firstSeen === today && !c.seed && !hidden && st !== 'skipped' && (dl === null || dl >= 0)) {
       const info = prizeInfo(c);
       if (interests.length && (purchase ? n.newPurchase : n.newInterests)) out.newInterests.push({ c, odds, info, interests, purchase });
       else if (purchase) continue;
