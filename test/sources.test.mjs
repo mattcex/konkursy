@@ -175,6 +175,12 @@ test('powtórzenia z różnych stron: jeden wpis z „też na…”', () => {
   assert.equal(sameContest({ title: 'Konkurs Tuborg w Żabce (18+)', end: '2026-12-10' }, { title: 'Konkurs Warka w Żabce (18+)', end: '2026-12-10' }), false);
   assert.equal(sameContest({ title: 'Wielka loteria LOTTO', end: '2027-01-23' }, { title: 'Wielka loteria LOTTO', end: '2027-03-23' }), false);
   assert.equal(sameContest({ title: 'Inny tytuł', url: 'https://swietazmilka.pl/konkurs', end: '2026-12-14' }, { title: 'Zupełnie inny', url: 'https://www.swietazmilka.pl/konkurs/', end: '2026-12-14' }), true);
+  // Sama domena konkursu wystarcza przy tym samym terminie – ale nie profil na Facebooku ani różne posty.
+  assert.equal(sameContest({ title: 'Konkurs Ben&Jerry’s w Żabce', url: 'https://konkursbj.pl/', end: '2026-12-10' }, { title: 'Najlepsze wieczory zaczynają się od Ben&Jerry’s', url: 'https://konkursbj.pl', end: '2026-12-10' }), true);
+  assert.equal(sameContest({ title: 'A b', url: 'https://www.facebook.com/', end: '2026-12-10' }, { title: 'C d', url: 'https://facebook.com', end: '2026-12-10' }), false);
+  assert.equal(sameContest({ title: 'Mikołajki pełne ciepła', url: 'https://www.facebook.com/photo/?fbid=1&set=a.1', end: '2026-12-02' }, { title: 'Gdyby kawa mogła mówić', url: 'https://www.facebook.com/photo/?fbid=2&set=a.1', end: '2026-12-02' }), false);
+  // „P&G” to słowo, a nie dwie litery – inny konkurs niż z Pluxee.
+  assert.equal(sameContest({ title: 'Konkurs Spełniaj świąteczne marzenia z Pluxee', end: '2026-12-23' }, { title: 'Konkurs "Spełnij świąteczne marzenia z P&G" Kaufland', end: '2026-12-23' }), false);
 
   const list = [
     { id: 'ak:1', site: 'ak', title: 'Wielka loteria LOTTO!', end: '2027-01-23', firstSeen: '2026-12-02', src: 'https://aktualnekonkursy.pl/ad/1' },

@@ -5,12 +5,13 @@
 import { diffDays, isISODate } from '../site/logic.js';
 
 const PRIORITY = { ek: 0, zg: 1, fk: 2, ak: 3, web: 4 };
+const SOCIAL = /^(facebook\.com|instagram\.com|tiktok\.com|youtube\.com|youtu\.be|x\.com|twitter\.com|linktr\.ee|google\.com|fb\.me)$/;
 const AGGREGATORS = /(^|\.)(e-konkursy\.info|zgarniajto\.pl|fajnekonkursy\.pl|aktualnekonkursy\.pl)$/;
 
 const STOP = new Set(
   (
     'konkurs konkursu konkursie konkursy loteria loterii loterie loterią promocja promocji promocyjny promocyjna promocyjne ' +
-    'akcja akcji sklepach sklepie sklepu sieci w we z ze na i oraz do dla od o po za u the a an of ' +
+    'akcja akcji sklepach sklepie sklepu sieci w we z ze na i oraz do dla od o po za u sie the a an of ' +
     'swiateczny swiateczna swiateczne swiatecznie zimowy zimowa zimowe jesienna jesienny edycja wygraj wygrywaj nagrody nagroda'
   ).split(' '),
 );
@@ -25,7 +26,7 @@ export function titleTokens(title) {
         .normalize('NFD')
         .replace(/\p{M}/gu, '')
         .replace(/&[a-z#0-9]+;/g, ' ')
-        .replace(/[’'`]/g, '')
+        .replace(/[’'`&]/g, '') // „P&G” → „pg”, „Ben&Jerry’s” → „benjerrys”
         .split(/[^a-z0-9]+/)
         .filter((w) => w.length >= 2 && !STOP.has(w) && !/^(19|20)\d\d$/.test(w) && w !== '18')
         .map((w) => w.slice(0, 6)), // rdzeń: „biedronka” = „biedronce”, „rossmann” = „rossmannie”
@@ -60,7 +61,8 @@ export function sameContest(a, b, weight = () => 1) {
   const gap = Math.abs(diffDays(a.end, b.end));
   if (gap > 3) return false;
   const ua = urlKey(a.url);
-  if (ua && ua === urlKey(b.url) && ua.includes('/')) return true;
+  // Ta sama strona organizatora; sama domena (np. konkursbj.pl) tylko przy tym samym terminie i nie dla portali społecznościowych.
+  if (ua && ua === urlKey(b.url) && (ua.includes('/') || (gap <= 1 && !SOCIAL.test(ua)))) return true;
   const ta = a._tokens || titleTokens(a.title);
   const tb = b._tokens || titleTokens(b.title);
   if (!ta.length || !tb.length) return false;

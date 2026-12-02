@@ -637,7 +637,7 @@ function itemEl(r) {
   if (prizes) push(h('span', null, tn('meta.prizes', prizes)));
   const pf = platformName(c.platform);
   if (pf) push(h('span', null, pf));
-  const site = siteName(r.sites[0]);
+  const site = r.sites[0] === 'ig' && c.platform === 'instagram' ? '' : siteName(r.sites[0]);
   if (site) push(h('span', { class: 'meta-site', title: r.sites.length > 1 ? t('meta.alsoOn', { list: r.sites.slice(1).map(siteName).join(', ') }) : t('meta.siteTitle') }, site, r.sites.length > 1 ? ` +${r.sites.length - 1}` : ''));
   if (isDone && it.at) push(h('span', null, t('meta.enteredOn', { d: fmtDay(it.at) })));
   const res = L.resultsOf(c, it);
@@ -659,9 +659,11 @@ function itemEl(r) {
 
   // Złote tło: najważniejsze otwarte konkursy (wartościowa nagroda albo Twoje zainteresowania)
   // i Twoje zgłoszenia, których wyniki już powinny być.
+  // W widoku sekcji konkursy z Twoich zainteresowań mają własną, zieloną sekcję – złote są tam tylko wartościowe.
   const checkResult = st === 'submitted' && r.res && r.res.ready;
-  const gold = (r.important && !isDone && (dl === null || dl >= 0)) || checkResult;
-  const top = r.prize.tier === 'top' || r.interests.length > 0 || checkResult;
+  const important = sectionsShown ? L.isValuable(r.prize) : r.important;
+  const gold = (important && !isDone && (dl === null || dl >= 0)) || checkResult;
+  const top = r.prize.tier === 'top' || (!sectionsShown && r.interests.length > 0) || checkResult;
   // Zakończone: zamiast „X dni temu” – kiedy są (albo będą) wyniki.
   const due = r.res
     ? h(
@@ -910,8 +912,11 @@ function renderStats(all) {
   $('#stats').replaceChildren(...stats);
 }
 
+let sectionsShown = false; // lista podzielona na sekcje („Dla Ciebie”, rodzaje nagród)
+
 function renderList() {
   const all = rows();
+  sectionsShown = false;
   const list = sortRows(all.filter((r) => inTab(r, ui.tab) && matches(r)));
   const root = $('#list');
   const empty = t(`empty.${ui.tab}`);
@@ -928,6 +933,7 @@ function renderList() {
   const paid = split ? list.filter((r) => r.purchase) : [];
   const free = split ? list.filter((r) => !r.purchase) : list;
   if (grouped && (ui.tab === 'open' || ui.tab === 'todo') && ui.cat === 'all' && (ui.sort === 'deadline' || ui.sort === 'odds' || ui.sort === 'important') && free.length) {
+    sectionsShown = true;
     // Najpierw „Dla Ciebie” (zainteresowania), potem sekcje według rodzaju nagrody: wyjazdy, sprzęt, bony, pozostałe
     const mine = free.filter((r) => r.interests.length);
     if (mine.length) {
