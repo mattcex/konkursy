@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-02T11:38:36.861Z",
+ "updatedAt": "2026-12-02T11:41:53.867Z",
  "since": "2026-11-20",
  "source": "e-konkursy.info + zgarniajto.pl + fajnekonkursy.pl + aktualnekonkursy.pl + data/curated.json + Instagram (Apify)",
  "igFetchedAt": "2026-12-02",
- "count": 1014,
+ "count": 1104,
  "contests": [
   {
    "cats": [
@@ -12844,7 +12844,13 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-nivea-black-white-w-rossmann-misja-zakupowa/"
+    }
+   ]
   },
   {
    "cats": [
@@ -12965,6 +12971,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-zmien-gotowanie-w-wygrywanie-z-cirio/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/wygrywanie-z-cirio/"
@@ -13929,6 +13939,177 @@
   },
   {
    "cats": [
+    "intermarche",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-bryza-woolite-i-calgon-w-intermarche",
+   "title": "Konkurs Bryza, Woolite i Calgon w Intermarche",
+   "org": "Los Mejores",
+   "url": "https://www.wyczyscnagrody.pl/akcje/111.html",
+   "src": "https://zgarniajto.pl/konkurs-bryza-woolite-i-calgon-w-intermarche/",
+   "platform": "www",
+   "start": "2026-11-19",
+   "end": "2026-12-02",
+   "results": null,
+   "task": "Do wygrania pralka i suszarki Bosch oraz bony zakupowe Intermarche o wartości 200 zł.\n\n1. Kup w Intermarche dowolne produkty Bryza, Woolite i/lub Calgon za minimum 35 zł i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Co z Ekspertami Prania zyskujesz, że mistrzem się czujesz?, wysyłając zgłoszenie SMS-em pod numer 4321 (koszt wg taryfy operatora) wg wzoru eksperci.nr paragonu.odpowiedź",
+   "prizes": "– 1x pralka Bosch\n– 2x suszarka Bosch\n– 12x bon Intermarche o wartości 200 zł",
+   "prizeCount": 15,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-eksperci-prania-mistrzowie-wygrywania-intermarche"
+  },
+  {
+   "cats": [
+    "intermarche",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-finish-i-vanish-w-intermarche",
+   "title": "Konkurs Finish i Vanish w Intermarche",
+   "org": "Los Mejores",
+   "url": "https://www.wyczyscnagrody.pl/akcje/110.html",
+   "src": "https://zgarniajto.pl/konkurs-finish-i-vanish-w-intermarche/",
+   "platform": "www",
+   "start": "2026-11-19",
+   "end": "2026-12-02",
+   "results": null,
+   "task": "Do wygrania zmywarka i pralki Bosch oraz bony zakupowe Intermarche o wartości 600 zł.\n\n1. Kup w Intermarche dowolne produkty Finish i/lub Vanish za minimum 35 zł i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Gdy plamy znikają, czym Twoje święta zachwycają?, wysyłając zgłoszenie SMS-em pod numer 4321 (koszt wg taryfy operatora) wg wzoru finishvanish.nr paragonu.odpowiedź",
+   "prizes": "– 1x zmywarka Bosch\n– 2x pralka Bosch\n– 12x bon Intermarche o wartości 600 zł",
+   "prizeCount": 15,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-plamy-znikaja-swieta-zachwycaja-intermarche"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "rossmann"
+   ],
+   "id": "zg:konkurs-nivea-black-white-w-rossmann-misja-zakupowa",
+   "title": "Konkurs NIVEA Black & White w Rossmann (Misja Zakupowa)",
+   "org": "Rossmann",
+   "url": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-dlugotrwala-ochrona-twoj-wlasny-styl-%E2%80%9C-1572629819571609600.pdf",
+   "src": "https://zgarniajto.pl/konkurs-nivea-black-white-w-rossmann-misja-zakupowa/",
+   "platform": "www",
+   "start": "2026-11-19",
+   "end": "2026-12-02",
+   "results": null,
+   "task": "Do wygrania karty podarunkowe Modivo o wartości 100 lub 1000 zł.\n\n1. Kup w Rossmannie z aplikacją mobilną Rossmann dowolny produkt NIVEA Black & White (spośród wskazanych w Misji Zakupowej w aplikacji)\n2. Po dokonaniu zakupu w ramach Misji Zakupowej, pojawi się formularz umożliwiający, zgłoszenie się do konkursu\n3. Odpowiedz na pytanie: Ciemne ubrania, grubsze warstwy, szybkie tempo… Jak NIVEA Black & White pomaga Ci chronić stylizacje i zachować świeżość przez cały dzień?, wypełniając formularz w aplikacji",
+   "prizes": "– 10x karta podarunkowa Modivo o wartości 1000 zł\n– 200x karta podarunkowa Modivo o wartości 100 zł",
+   "prizeCount": 210,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-misja-zakupowa-dlugotrwala-ochrona-twoj-wlasny-styl-rossmann"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-zmien-gotowanie-w-wygrywanie-z-cirio",
+   "title": "Konkurs Zmień gotowanie w wygrywanie z Cirio",
+   "org": "Smolar",
+   "url": "https://www.konkurscirio.pl",
+   "src": "https://zgarniajto.pl/konkurs-zmien-gotowanie-w-wygrywanie-z-cirio/",
+   "platform": "www",
+   "start": "2026-10-19",
+   "end": "2026-12-02",
+   "results": null,
+   "task": "Do wygrania voucher Wakacje.pl o wartości 10 000 zł, air fryery Philips Ovi Ultra Dual Basket i zestawy produktów Cirio\n\n1. Kup w dowolnym sklepie dowolny produkt Cirio i zachowaj paragon\n2. Wykonaj zadanie: Ugotuj z Cirio, zrób zdjęcie i pokaż nam swoją potrawę!, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej",
+   "prizes": "– 1x voucher Wakacje.pl o wartości 10 000 zł\n– 6x air fryer Philips Ovi Ultra Dual Basket\n– 45x zestaw produktów Cirio",
+   "prizeCount": 52,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": true,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-zamien-gotowanie-w-wygrywanie-z-cirio"
+  },
+  {
+   "cats": [
     "konkursy-fotograficzne",
     "fotograficzne"
    ],
@@ -14130,7 +14311,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-bryza-woolite-i-calgon-w-intermarche/"
+    }
+   ]
   },
   {
    "cats": [
@@ -14369,6 +14556,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-finish-i-vanish-w-intermarche/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/sms/intermarche-plamy-znikaja/"
@@ -14851,7 +15042,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "zg:konkurs-zlota-grahamka-w-zabce"
   },
   {
    "cats": [
@@ -15201,6 +15393,138 @@
    "seenAt": "2026-12-01",
    "fetchedAt": "2026-12-01",
    "site": "ig"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-dudusie-w-zabce",
+   "title": "Konkurs Dudusie w Żabce",
+   "org": "Cedrob",
+   "url": "https://konkurs.dudusie.pl/",
+   "src": "https://zgarniajto.pl/konkurs-dudusie-w-zabce/",
+   "platform": "www",
+   "start": "2026-11-25",
+   "end": "2026-12-03",
+   "results": null,
+   "task": "Do wygrania voucher Wakacje.pl o wartości 5000 zł i słuchawki bezprzewodowe Marshall Milton.\n\n1. Kup w Żabce z aplikacją Żappka w terminie od 25 listopada do 1 grudnia 2026 dowolny produkt Dudusie (Smaczne paróweczki 200 g lub Delikatna szyneczka 100 g)\n2. Po zakupie w aplikacji pojawi się kod, umożliwiający zgłoszenie się do konkursu\n3. Odpowiedz na pytanie: Czym jest dla Ciebie najlepszy skład?, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej, w terminie od 25 listopada do 3 grudnia 2026.",
+   "prizes": "– 1x voucher Wakacje.pl o wartości 5000 zł\n– 7x słuchawki Marshall Milton ANC w kolorze czarnym",
+   "prizeCount": 8,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-harnas-w-zabce-18-2",
+   "title": "Konkurs Harnaś w Żabce (18+)",
+   "org": "Smolar",
+   "url": "https://www.konkurs-harnas.pl/",
+   "src": "https://zgarniajto.pl/konkurs-harnas-w-zabce-18-2/",
+   "platform": "www",
+   "start": "2026-11-18",
+   "end": "2026-12-03",
+   "results": null,
+   "task": "Do wygrania bluzy, czapki, koce i skarpetki Harnaś.\n\nKonkurs tylko dla osób pełnoletnich\n1. Kup w Żabce z aplikacją Żappka w terminie od 18 listopada do 1 grudnia 2026 dwa dowolne piwa Harnaś\n2. Po zakupie w aplikacji pojawi się kod, umożliwiający zgłoszenie się do konkursu\n3. Odpowiedz na pytanie: Jaką jedną nową rzecz chcesz zrobić w 2027 i dlaczego?, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej, w terminie od 18 listopada do 3 grudnia 2026.",
+   "prizes": "– 50x bluza Harnaś\n– 100x czapka Harnaś\n– 100x koc Harnaś\n– 100x skarpetki Harnaś",
+   "prizeCount": 350,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-zlota-grahamka-w-zabce",
+   "title": "Konkurs Złota Grahamka w Żabce",
+   "org": "Quality Prime",
+   "url": "https://www.zlotagrahamka.pl/",
+   "src": "https://zgarniajto.pl/konkurs-zlota-grahamka-w-zabce/",
+   "platform": "www",
+   "start": "2026-10-14",
+   "end": "2026-12-03",
+   "results": null,
+   "task": "Do wygrania złote zawieszki w kształcie grahamki, warsztaty z Michałem Wrzoskiem, pakiety Respo Dieta i Treningo Pro, roczne plany opieki dietetycznej Respo i merch Team Grahamka\n\n1. Kup w terminie od 14 października do 3 grudnia 2026 w Żabce z aplikacją Żappka minimum jedną grahamkę (każda grahamka to jeden kod i jedna szansa na zgłoszenie)\n2. Po zakupie w aplikacji pojawi się kod, umożliwiający zgłoszenie się do konkursu\n3. Odpowiedz na pytanie: Jaki jest Twój ulubiony sposób na grahamkę? Z czym najbardziej lubisz ją jeść?, wypełniając formularz na stronie konkursowej w terminie od 14 października do 3 grudnia 2026",
+   "prizes": "– 1x złota zawieszka w kształcie grahamki na łańcuszku z certyfikatem autentyczności o wartości 1000 zł + warsztaty kulinarne/spotkanie z Michałem Wrzoskiem dla 2 osób + Pakiet Respo Deita i Trening Pro na 12 miesięcy\n– 9x złota zawieszka w kształcie grahamki na łańcuszku z certyfikatem autentyczności o wartości 1000 zł + roczny plan opieki dietetycznej Respo\n– 40x limitowany merch Team Grahamka",
+   "prizeCount": 50,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/latwe/zlota-grahamka/"
+    }
+   ]
   },
   {
    "cats": [
@@ -15904,7 +16228,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "zg:konkurs-kupiec-na-wspolne-chwile"
   },
   {
    "cats": [
@@ -16422,6 +16747,53 @@
    "seenAt": "2026-11-28",
    "fetchedAt": "2026-11-28",
    "site": "ig"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-kupiec-na-wspolne-chwile",
+   "title": "Konkurs Kupiec na wspólne chwile",
+   "org": "Kupiec",
+   "url": "https://konkurs.kupiec.pl/",
+   "src": "https://zgarniajto.pl/konkurs-kupiec-na-wspolne-chwile/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2026-12-04",
+   "results": null,
+   "task": "Do wygrania nagrody pieniężne po 600 zł.\n\n1. Kup w dowolnym sklepie dwa dowolne produkty promocyjne Kupiec (lista w regulaminie) i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Jak nagroda pomogłaby Ci spędzić niezapomniane wspólne chwile z rodziną?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 20x nagroda pieniężna w wysokości 600 zł",
+   "prizeCount": 20,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/latwe/na-wspolne-chwile/"
+    }
+   ]
   },
   {
    "cats": [
@@ -17446,6 +17818,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-gotowy-przepis-na-czyste-swieta-w-e-leclerc/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/przepis-na-czyste-swieta/"
     }
@@ -18325,6 +18701,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-monster-w-dino-18/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/monster-dino-2026/"
@@ -20277,6 +20657,92 @@
   },
   {
    "cats": [
+    "e-leclerc",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-gotowy-przepis-na-czyste-swieta-w-e-leclerc",
+   "title": "Konkurs Gotowy przepis na czyste święta w E.Leclerc",
+   "org": "Los Mejores",
+   "url": "https://www.wyczyscnagrody.pl/akcje/112.html",
+   "src": "https://zgarniajto.pl/konkurs-gotowy-przepis-na-czyste-swieta-w-e-leclerc/",
+   "platform": "www",
+   "start": "2026-11-24",
+   "end": "2026-12-06",
+   "results": null,
+   "task": "Do wygrania mikser planetarny KitchenAid, pralki Bosch i air fryery Philips OVI Dual Basket.\n\n1. Kup w E.Leclerc dowolne produkty spośród marek: Bryza, Woolite, Air Wick, Cillit Bang i/lub Calgon za minimum 35 zł i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Jaki jest gotowy przepis na czyste święta?, wysyłając zgłoszenie SMS-em pod numer 4321 (koszt wg taryfy operatora) wg wzoru czyste.nr paragonu.odpowiedź",
+   "prizes": "– 1x mikser planetarny KitchenAid Artisan\n– 3x pralka Bosch\n– 10x air fryer Philips OVI Dual Basket",
+   "prizeCount": 14,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-gotowy-przepis-na-czyste-swieta-e-leclerc"
+  },
+  {
+   "cats": [
+    "dino",
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-monster-w-dino-18",
+   "title": "Loteria Monster w Dino (18+)",
+   "org": "Fortis",
+   "url": "https://rozegrajto.pl/",
+   "src": "https://zgarniajto.pl/loteria-monster-w-dino-18/",
+   "platform": "www",
+   "start": "2026-11-09",
+   "end": "2026-12-06",
+   "results": null,
+   "task": "Do wygrania od razu fotele i biurka gamingowe, akcesoria komputerowe, lodówki i pufy Monster oraz bony towarowe Dino.\n\n1. Kup w Dino dwa dowolne napoje Monster Energy i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w losowaniu nagród głównych",
+   "prizes": "– 4x zestaw gamingowy: komputer + fotel gamingowy + biurko gamingowe + myszka z klawiaturą + lodówka Monster + podkładka pod mysz + słuchawki + pufa\n– 4x fotel gamingowy (nagrody natychmiastowe)\n– 4x biurko gamingowe (nagrody natychmiastowe)\n– 50x lodówka Monster (nagrody natychmiastowe)\n– 20x pufa Monster (nagrody natychmiastowe)\n– 50x słuchawki Monster (nagrody natychmiastowe)\n– 400x podkładka pod mysz komputerową (nagrody natychmiastowe)\n– 500x bon towarowy Dino o wartości 100 zł (nagrody natychmiastowe)",
+   "prizeCount": 1032,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-monster-w-dino-18"
+  },
+  {
+   "cats": [
     "konkursy-plastyczne",
     "plastyczne"
    ],
@@ -20401,6 +20867,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-aviko-w-lidlu/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/chrupnij-aviko/"
@@ -21153,6 +21623,49 @@
   },
   {
    "cats": [
+    "lidl",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-aviko-w-lidlu",
+   "title": "Konkurs Aviko w Lidlu",
+   "org": "Brand Espresso",
+   "url": "https://konkursyaviko.pl/",
+   "src": "https://zgarniajto.pl/konkurs-aviko-w-lidlu/",
+   "platform": "www",
+   "start": "2026-11-16",
+   "end": "2026-12-07",
+   "results": null,
+   "task": "Do wygrania air fryery Philips OVI Dual Basket i karty podarunkowe Lidl o wartości 50 zł.\n\n1. Kup w Lidlu opakowanie Aviko Airfryer Super Crunch Zig Zag 600 g i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Który z produktów z asortymentu Lidl będzie idealnie pasował do nowych frytek Airfryer Super Crunch Zig Zag i dlaczego?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 25x air fryer Philips OVI Dual Basket\n– 50x karta podarunkowa Lidl o wartości 50 zł",
+   "prizeCount": 75,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-chrupnij-aviko-w-lidlu"
+  },
+  {
+   "cats": [
     "konkursy-social-media",
     "konkursy-na-facebooku"
    ],
@@ -21685,6 +22198,48 @@
   },
   {
    "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-monster-race-zabka-triki-strefa-gier",
+   "title": "Konkurs Monster Race Żabka Triki (Strefa Gier)",
+   "org": "Żabka Polska",
+   "url": "https://zappka.app/wp-content/uploads/2026/11/Regulamin-Monster-Race.pdf",
+   "src": "https://zgarniajto.pl/konkurs-monster-race-zabka-triki-strefa-gier/",
+   "platform": "www",
+   "start": "2026-11-11",
+   "end": "2026-12-08",
+   "results": null,
+   "task": "Co tydzień do wygrania dron, zabawkowy Monster Truck, rowery górskie, głośniki, koszulki polo i kuponu na Monster Mega 558 ml za 1 żappsa.\n\nKonkurs tylko dla osób pełnoletnich\n1. Kup w Żabce z aplikacją Żappka dowolny napój Monster Energy (lista produktów w regulaminie)\n2. Zagraj w grę zręcznościową Wyścigi w Pokoju Gier Monster Energy, i walcz o najwyższe miejsce w rankingu – co tydzień osoby z najlepszymi wynikami wygrywają. Do rozgrywki wymagany jest kontroler Triki.",
+   "prizes": "– 4x dron Monster (co tydzień 1 nagroda za 1. miejsce w rankingu)\n– 8x rower górski (co tydzień 2 nagrody za 2. i 3. miejsce w rankingu)\n– 4x zabawkowy Monster Truck BIG (co tydzień 1 nagroda za 4. miejsce w rankingu)\n– 24x głośnik Monster (co tydzień 6 nagród za miejsca od 5. do 11. w rankingu)\n– 96x koszulka polo Monster (co tydzień 24 nagrody za miejsca od 12. do 36. w rankingu)\n– 652x kupon do odbioru puszki Monster Mega 558 ml za 1 żappsa (co tydzień 163 nagrody za miejsca od 37. do 200. w rankingu)",
+   "prizeCount": 788,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
     "konkursy-social-media"
    ],
    "id": "ek:konkurs-altedecor",
@@ -21759,7 +22314,13 @@
    "firstSeen": "2026-11-27",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-himalaya-w-rossmann-misja-zakupowa/"
+    }
+   ]
   },
   {
    "cats": [
@@ -21800,6 +22361,10 @@
    "fetchedAt": "2026-11-30",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-neboa-glossy-hair-w-rossmann/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/glossy-hair/"
@@ -21845,6 +22410,10 @@
    "fetchedAt": "2026-12-02",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-perwoll-w-rossmann-moc-7-korzysci/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/moc-korzysci-perwoll/"
@@ -22137,6 +22706,135 @@
   },
   {
    "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "rossmann"
+   ],
+   "id": "zg:konkurs-himalaya-w-rossmann-misja-zakupowa",
+   "title": "Konkurs Himalaya w Rossmann (Misja Zakupowa)",
+   "org": "Rossmann",
+   "url": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-%E2%80%93-naturalna-sila-widoczne-efekty%E2%80%9D-1575255827101556736.pdf",
+   "src": "https://zgarniajto.pl/konkurs-himalaya-w-rossmann-misja-zakupowa/",
+   "platform": "www",
+   "start": "2026-11-26",
+   "end": "2026-12-09",
+   "results": null,
+   "task": "Do wygrania karty podarunkowe APART o wartości 2500 zł oraz e-karty podarunkowe Rossmann o wartości 100 zł.\n\n1. Kup w Rossmannie z aplikacją mobilną Rossmann dwa dowolne produkty promocyjne Himalaya (spośród wskazanych w Misji Zakupowej w aplikacji)\n2. Po dokonaniu zakupu w ramach Misji Zakupowej, pojawi się formularz umożliwiający, zgłoszenie się do konkursu\n3. Odpowiedz na pytanie: Co jest dla Ciebie najważniejsze przy wyborze pasty do zębów?, wypełniając formularz w aplikacji",
+   "prizes": "– 4x karta podarunkowa APART o wartości 2500 zł\n– 50x e-karta podarunkowa Rossmann o wartości 100 zł",
+   "prizeCount": 54,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-himalaya-naturalna-sila-widoczne-efekty-rossmann"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "rossmann"
+   ],
+   "id": "zg:konkurs-neboa-glossy-hair-w-rossmann",
+   "title": "Konkurs Neboa Glossy Hair w Rossmann",
+   "org": "Smolar",
+   "url": "https://konkursneboa.smolar.pl/",
+   "src": "https://zgarniajto.pl/konkurs-neboa-glossy-hair-w-rossmann/",
+   "platform": "www",
+   "start": "2026-11-26",
+   "end": "2026-12-09",
+   "results": null,
+   "task": "Do wygrania multistylery Dyson Airwrap.\n\n1. Kup w Rossmannie dwa dowolne produkty Neboa i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Co dodaje Ci blasku na co dzień?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 50x multistyler Dyson Airwrap",
+   "prizeCount": 50,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-neboa-glossy-hair-rossman1"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne",
+    "rossmann"
+   ],
+   "id": "zg:loteria-perwoll-w-rossmann-moc-7-korzysci",
+   "title": "Loteria Perwoll w Rossmann – Moc 7 korzyści",
+   "org": "Albedo Marketing",
+   "url": "https://www.moc7korzysci.pl/",
+   "src": "https://zgarniajto.pl/loteria-perwoll-w-rossmann-moc-7-korzysci/",
+   "platform": "www",
+   "start": "2026-11-26",
+   "end": "2026-12-09",
+   "results": null,
+   "task": "Codziennie do wygrania od razu 100 mystery boxów od Perwoll.\n\n1. Kup w Rossmannie dowolny płyn do płukania Perwoll Renew 7 i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś",
+   "prizes": "– 1x Mystery Box nr 1 (maska LED do twarzy + Perwoll 7 Renew)\n– 14x Mystery Box nr 2 (parownica do ubrań Philips STH5020/4 + Perwoll 7 Renew)\n– 42x Mystery Box nr 3 (kubek termiczny Kambukka Olympus 300 ml + Perwoll 7 Renew)\n– 140x Mystery Box nr 4 (golarka do tkanin Philips seria 500 + Perwoll 7 Renew)\n– 70x Mystery Box nr 5 (różowa wiskozowa apaszka z wzorem + Perwoll 7 Renew)\n– 70x Mystery Box nr 6 (zapach do samochodu Rituals + Perwoll 7 Renew)\n– 14x Mystery Box nr 7 (kamienny dyfuzor do olejków eterycznych Miya Home + Perwoll 7 Renew)\n– 14x Mystery Box nr 8 (patyczki zapachowe Rituals + Perwoll 7 Renew)\n– 140x Mystery Box nr 9 (rolka do ubrań Steamery Lint Brush + Perwoll 7 Renew)\n– 280x Mystery Box nr 10 (zestaw 3 spinek typu klamra w kształcie kwiatów + Perwoll 7 Renew)\n– 140x Mystery Box nr 11 (satynowa gumka do włosów + Perwoll 7 Renew)\n– 42x Mystery Box nr 12 (karta podarunkowa Rossmann 100 zł + Perwoll 7 Renew)\n– 140x Mystery Box nr 13 (karta podarunkowa Rossmann 50 zł + Perwoll 7 Renew)\n– 294x Mystery Box nr 14 (karta podarunkowa Rossmann 20 zł + Perwoll 7 Renew)",
+   "prizeCount": 1401,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-moc-7-korzysci-z-perwoll-rossmann"
+  },
+  {
+   "cats": [
     "inne-konkursy"
    ],
    "id": "ak:24885",
@@ -22254,6 +22952,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-ben-jerrys-w-zabce/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/wieczory-benjerrys/"
     }
@@ -22296,7 +22998,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-warka-w-zabce-posmakuj-wygranej-18/"
+    }
+   ]
   },
   {
    "cats": [
@@ -22609,6 +23317,134 @@
    "seenAt": "2026-11-29",
    "fetchedAt": "2026-11-29",
    "site": "ig"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-ben-jerrys-w-zabce",
+   "title": "Konkurs Ben&Jerry’s w Żabce",
+   "org": "Smolar",
+   "url": "https://konkursbj.pl/",
+   "src": "https://zgarniajto.pl/konkurs-ben-jerrys-w-zabce/",
+   "platform": "www",
+   "start": "2026-12-02",
+   "end": "2026-12-10",
+   "results": null,
+   "task": "Do wygrania projektor Epson oraz poduszki i koce Ben&Jerry’s.\n\n1. Kup w Żabce z aplikacją Żappka w terminie od 2 do 8 grudnia 2026 dowolne opakowanie lodów Ben & Jerry’s 427-465ml\n2. Po zakupie w aplikacji pojawi się kod, umożliwiający zgłoszenie się do konkursu\n3. Odpowiedz na pytanie: Z jakim filmem kojarzą Ci się lody Ben&Jerry’s i dlaczego?, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej, w terminie od 2 do 10 grudnia 2026.",
+   "prizes": "– 1x projektor Epson\n– 50x poduszka i koc Ben&Jerry’s",
+   "prizeCount": 51,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-najlepsze-wieczory-zaczynaja-sie-od-benjerrys-zabka1"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-tuborg-w-zabce-18",
+   "title": "Konkurs Tuborg w Żabce (18+)",
+   "org": "Smolar",
+   "url": "https://www.konkurs-tuborg.pl/",
+   "src": "https://zgarniajto.pl/konkurs-tuborg-w-zabce-18/",
+   "platform": "www",
+   "start": "2026-12-02",
+   "end": "2026-12-10",
+   "results": null,
+   "task": "Do wygrania małe lodówki Klarstein z oznakowaniem marki Tuborg.\n\nKonkurs tylko dla osób pełnoletnich\n1. Kup w Żabce z aplikacją Żappka w terminie od 2 do 8 grudnia 2026 dwa dowolne piwa Tuborg\n2. Po zakupie w aplikacji pojawi się kod, umożliwiający zgłoszenie się do konkursu\n3. Odpowiedz na pytanie: Opisz swój sposób na oswojenie zimy, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej, w terminie od 2 do 10 grudnia 2026.",
+   "prizes": "– 15x mała lodówka Klarstein z oznakowaniem marki Tuborg",
+   "prizeCount": 15,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-warka-w-zabce-posmakuj-wygranej-18",
+   "title": "Konkurs Warka w Żabce – Posmakuj wygranej (18+)",
+   "org": "Studio REC",
+   "url": "https://konkurswarka.pl/",
+   "src": "https://zgarniajto.pl/konkurs-warka-w-zabce-posmakuj-wygranej-18/",
+   "platform": "www",
+   "start": "2026-12-02",
+   "end": "2026-12-10",
+   "results": null,
+   "task": "Do wygrania 10 000 zł, zestawy kufli Warka i bony zakupowe Żabka o wartości 50 zł.\n\nKonkurs tylko dla osób pełnoletnich\n1. Kup w Żabce z aplikacją Żappka w terminie od 2 do 8 grudnia 2026 dwa dowolne piwa Warka\n2. Po zakupie w aplikacji pojawi się kod, umożliwiający zgłoszenie się do konkursu\n3. Odpowiedz na pytanie: Kto zasługuje na uznanie w Twojej drużynie i dlaczego?, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej, w terminie od 2 do 10 grudnia 2026.",
+   "prizes": "– 1x nagroda pieniężna w wysokości 10 000 zł\n– 40x zestaw dwóch kufli Warka\n– 200x bon zakupowy Żabka o wartości 50 zł",
+   "prizeCount": 241,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-posmakuj-wygranej-warka-zabka-18"
   },
   {
    "cats": [
@@ -23067,6 +23903,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/jesienna-loteria-chata-polska-2026/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/jesienna-chata-2026/"
     }
@@ -23109,7 +23949,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-doritos-loaded/"
+    }
+   ]
   },
   {
    "cats": [
@@ -23150,6 +23996,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-gotuj-po-mistrzowsku-z-indykpol/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/indykpol-po-mistrzowsku/"
@@ -23796,7 +24646,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "zg:konkurs-slynne-mr-roslinne-2"
   },
   {
    "cats": [
@@ -24248,6 +25099,180 @@
   },
   {
    "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:jesienna-loteria-chata-polska-2026",
+   "title": "Jesienna loteria Chata Polska 2026",
+   "org": "Nofsza",
+   "url": "https://www.chatapolska.pl/jesien-pelna-nagrod33-rusza-nowa-loteria-chaty-polskiej,3335.html",
+   "src": "https://zgarniajto.pl/jesienna-loteria-chata-polska-2026/",
+   "platform": "www",
+   "start": "2026-10-22",
+   "end": "2026-12-13",
+   "results": null,
+   "task": "Do wygrania voucher Wakacje.pl o wartości 15 000 zł, Thermomix TM7, ekspres do kawy DeLongi, mopy elektryczne Dyson, smartwatche Garmin i bony zakupowe Chata Polska.\n\n1. Zrób dowolne zakupy w Chata Polska za minimum 30 zł (z wyłączeniem produktów wykluczonych – szczegóły w regulaminie)\n2. Jeśli chcesz grać o nagrody główne, wśród zakupów za 30 zł, musi znaleźć się przynajmniej jeden produkt Partnera akcji (lista marek partnerskich w regulaminie)\n3. Po zakupie konkursowym, na odwrocie paragonu wpisz imię i numer telefonu, i wrzuć go do urny w Twoim sklepie",
+   "prizes": "– 1x voucher Wakacje.pl o wartości 15 000 zł\n– 1x Thermomix TM7\n– 1x ekspres do kawy DeLonghi Rivelia EXAM\n– 2x wysokoobrotowy mop elektryczny Dyson Clean+Wash Hygiene\n– 2x smartwatch Garmin Vivoactive 5\n– 30x bon zakupowy Chata Polska o wartości 200 zł (nagrody dodatkowe)",
+   "prizeCount": 37,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:jesienna-loteria-chata-polska"
+  },
+  {
+   "cats": [
+    "fotograficzne",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-doritos-loaded",
+   "title": "Konkurs Doritos Loaded",
+   "org": "Agencja Reklamowa Avanti",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/doritos/promotions/doritos-loaded",
+   "src": "https://zgarniajto.pl/konkurs-doritos-loaded/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2026-12-13",
+   "results": null,
+   "task": "Co tydzień do wygrania 5000 zł oraz dedykowane merche Doritos – bluzy, fartuchy kuchenne i torby oraz zapasy Doritos.\n\n1. Kup w dowolnym sklepie dowolne opakowanie Doritos i zachowaj dowód zakupu\n2. Przygotuj swoje autorskie danie z Doritos, i prześlij je za pośrednictwem formularza na platformie internetowej JOY PepsiCo",
+   "prizes": "– 6x nagroda pieniężna w wysokości 5 000 zł + dedykowany merch Doritos (bluza M, fartuch kuchenny i torba) + karton Doritos (co tydzień 1 nagroda)\n– 12x dedykowany merch Doritos (bluza M, fartuch kuchenny i torba) + karton Doritos (co tydzień 2 nagrody)",
+   "prizeCount": 18,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-doritos-loaded-pokaz-swoj-przepis-i-wygrywaj"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-slynne-mr-roslinne-2",
+   "title": "Konkurs Słynne MR Roślinne",
+   "org": "First Line Polska",
+   "url": "https://www.slynnykonkursmr.pl/",
+   "src": "https://zgarniajto.pl/konkurs-slynne-mr-roslinne-2/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2026-12-13",
+   "results": null,
+   "task": "Do wygrania 5 nagród po 10 000 zł na „Wasze Rodzinne Święta”, mini piekarniki i tostery Ariete oraz drewniane deski do krojenia Brabantia.\n\n1. Kup w dowolnym sklepie dowolny produkt Słynne MR i zachowaj dowód zakupu.\n2. Zarejestruj dowód zakupu w formularzu zgłoszeniowym na stronie konkursowej.\n3. Odpowiedz na zadanie konkursowe: Opisz swoją rodzinną tradycję gotowania.",
+   "prizes": "– 5x nagroda pieniężna 10 000 zł na „Wasze Rodzinne Święta”\n– 50x mini piekarnik Ariete\n– 100x toster Ariete\n– 100x drewniana deska do krojenia Brabantia",
+   "prizeCount": 255,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/kreatywne/nasza-slynna-tradycja/"
+    }
+   ]
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-gotuj-po-mistrzowsku-z-indykpol",
+   "title": "Loteria Gotuj po mistrzowsku z Indykpol",
+   "org": "Aktywacje",
+   "url": "https://www.gotowaniezindykpol.pl/",
+   "src": "https://zgarniajto.pl/loteria-gotuj-po-mistrzowsku-z-indykpol/",
+   "platform": "www",
+   "start": "2026-10-19",
+   "end": "2026-12-13",
+   "results": null,
+   "task": "Do wygrania od razu torby zakupowe, a w finale dwuosobowe warsztaty z Jakubem Kuroniem\n\n1. Kup w dowolnym sklepie dowolne opakowanie mięsa paczkowanego Indykpol i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w losowaniu nagród głównych",
+   "prizes": "– 8x jednodniowe warsztaty kulinarne dla dwóch osób prowadzone przez Jakuba Kuronia\n– 332x torba zakupowa (nagrody natychmiastowe)",
+   "prizeCount": 340,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-gotuj-po-mistrzowsku-z-indykpol"
+  },
+  {
+   "cats": [
     "konkursy-fotograficzne",
     "fotograficzne"
    ],
@@ -24416,6 +25441,10 @@
    "fetchedAt": "2026-12-02",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-swieta-z-milka-w-dino/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/swieta-z-milka/"
@@ -24747,6 +25776,91 @@
   },
   {
    "cats": [
+    "netto",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-staropolanka-w-netto-wybrane-sklepy",
+   "title": "Konkurs Staropolanka w Netto (wybrane sklepy)",
+   "org": "Uzdrowiska Kłodzkie S.A.- Grupa PGU",
+   "url": "https://www.facebook.com/photo/?fbid=1593411609491087&set=a.624913353007589",
+   "src": "https://zgarniajto.pl/konkurs-staropolanka-w-netto-wybrane-sklepy/",
+   "platform": "facebook",
+   "start": "2026-11-13",
+   "end": "2026-12-14",
+   "results": null,
+   "task": "Do wygrania weekendowy pobyt dla dwojga w Willa Mała Pieniawa oraz gadżety od Staropolanka.\n\n1. Kup w wybranych sklepach Netto (lista w załączniku do regulaminu) minimum 6 butelek 1,5l wody Staropolanka 2000 i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Opisz w kreatywny sposób swoją idealną przygodę, podczas której towarzyszy Ci Staropolanka 2000, publikując zgłoszenie pod postem konkursowym na profilu Staropolanka na Facebooku. Pamiętaj aby polubić post konkursowy",
+   "prizes": "– 1x voucher na weekendowy pobyt dla dwojga w Willa Mała Pieniawa\n– 5x zestaw gadżetów Staropolanka",
+   "prizeCount": 6,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "dino",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-swieta-z-milka-w-dino",
+   "title": "Konkurs Święta z Milka w Dino",
+   "org": "Karlsbad",
+   "url": "https://swietazmilka.pl/",
+   "src": "https://zgarniajto.pl/konkurs-swieta-z-milka-w-dino/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-14",
+   "results": null,
+   "task": "Codziennie do wygrania telewizor Samsung z rocznym dostępem do platformy Netflix, a w finale bony Dino o wartości 500 zł\n\n1. Kup w Dino dowolne produkty Milka za minimum 20 zł (z wyłączeniem lodów, jogurtów, serków, mlecznych kanapek Milka oraz mlecznych napojów czekoladowych Milka) i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Z kim lubisz spędzać Święta?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 14x telewizor Samsung model QE75Q 75” + roczny abonament do platformy Netflix w formie kart podarunkowych o wartości 480 zł (codziennie 1 nagroda)\n– 50x bony towarowe Dino o wartości 500 zł",
+   "prizeCount": 64,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-swieta-z-milka-dino1"
+  },
+  {
+   "cats": [
     "konkursy-filmowe",
     "filmowe"
    ],
@@ -24823,7 +25937,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-bp-stacja-z-nagrodami/"
+    }
+   ]
   },
   {
    "cats": [
@@ -24956,6 +26076,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-gilette-ucl-w-hebe/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/hebe-gillette-ucl/"
     }
@@ -24998,7 +26122,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-tyskie-w-zabce-kolej-przejsc-na-ty-18/"
+    }
+   ]
   },
   {
    "cats": [
@@ -25039,6 +26169,10 @@
    "fetchedAt": "2026-12-02",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-oral-b-w-hebe/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/oral-b-hebe-2026/"
@@ -25799,6 +26933,220 @@
   },
   {
    "cats": [
+    "bp",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-bp-stacja-z-nagrodami",
+   "title": "Konkurs BP Stacja z nagrodami",
+   "org": "Albedo Marketing",
+   "url": "https://bpstacjaznagrodami.pl/",
+   "src": "https://zgarniajto.pl/konkurs-bp-stacja-z-nagrodami/",
+   "platform": "www",
+   "start": "2026-10-14",
+   "end": "2026-12-15",
+   "results": null,
+   "task": "Co tydzień do wygrania karta podarunkowa BP o wartości 10 000 zł oraz kody rabatowe o wartości 150 zł na zakupy na BP.\n\n1. Zrób na stacji BP z aplikacją BPme dowolne zakupy za minimum 20 zł (zatankuj paliwo, zrób zakupy na stacji lub wydaj je na myjni BP), i zapłać za nie kartą Mastercard\n2. Odpowiedz na pytanie konkursowe opublikowane w danym etapie tygodniowym",
+   "prizes": "– 9x karta podarunkowa BP o wartości 10 000 zł (co tydzień 1 nagroda)\n– 1000x kod rabatowy o wartości 150 zł do wykorzystania na stacjach BP (co tydzień 100 nagród, a w ostatnim etapie 200 nagród)",
+   "prizeCount": 1009,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:bp-stacja-z-nagrodami"
+  },
+  {
+   "cats": [
+    "hebe",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-gilette-ucl-w-hebe",
+   "title": "Konkurs Gilette UCL w Hebe",
+   "org": "Pelargos",
+   "url": "https://www.everydayme.pl/konkursy/gillette-hebe-konkurs-2026",
+   "src": "https://zgarniajto.pl/konkurs-gilette-ucl-w-hebe/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "results": null,
+   "task": "Do wygrania podwójne bilety na mecze Ligi Mistrzów, zegarki oraz gadżety kibica\n\n1. Kup w Hebe dowolne produkty Gillette za minimum 80 zł i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Opisz swój sposób na mistrzowskie golenie, wypełniając formularz na platformie everydayme.pl",
+   "prizes": "– 1x podwójny bilet na mecz Slavia Praha – Aston Villa w dniu 27.01.2027 w Pradze w Czechach\n– 2x podwójny bilet na mecz LASK – Porto w dniu 27.01.2027 w Linz w Austrii\n– 10x zegarek Jacques Lemans Size 39 10ATM CL-103A\n– 150x torba kibica\n– 290x czapka kibica",
+   "prizeCount": 453,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-gillette-ucl-z-hebe1"
+  },
+  {
+   "cats": [
+    "hebe",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-oral-b-w-hebe",
+   "title": "Konkurs Oral-B w Hebe",
+   "org": "Pelargos",
+   "url": "https://www.everydayme.pl/konkursy/konkurs-oral-b-hebe-2026",
+   "src": "https://zgarniajto.pl/konkurs-oral-b-w-hebe/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "results": null,
+   "task": "Do wygrania szczoteczki elektryczne Oral-B iO10 oraz e-karty podarunkowe Hebe o wartości 100 zł\n\n1. Kup w Hebe dowolne produkty Oral-B za minimum 40 zł i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Gdyby zdrowy uśmiech miał swój przepis, jakie 3 składniki by się w nim znalazły?, wypełniając formularz na platformie everydayme.pl",
+   "prizes": "– 10x szczoteczka elektryczna Oral‑B iO10\n– 50x e-karta podarunkowa Hebe o wartości 100 zł",
+   "prizeCount": 60,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-oral-b-w-hebe1"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-tyskie-w-zabce-kolej-przejsc-na-ty-18",
+   "title": "Konkurs Tyskie w Żabce – Kolej przejść na TY (18+)",
+   "org": "ASPE",
+   "url": "https://kolejnaty.pl/",
+   "src": "https://zgarniajto.pl/konkurs-tyskie-w-zabce-kolej-przejsc-na-ty-18/",
+   "platform": "www",
+   "start": "2026-12-02",
+   "end": "2026-12-15",
+   "results": null,
+   "task": "Co 6 minut między 6:00 a 22:59 do wygrania bon do Żabki 50 zł, a w finale dwuosobowe wyjazdy do Szwajcarii z przejazdem legendarnym pociągiem.\n\nKonkurs tylko dla osób pełnoletnich\n1. Kup w Żabce z aplikacją Żappka w terminie od 2 do 15 grudnia 2026 dwa dowolne piwa Tyskie\n2. Po zakupie w aplikacji pojawi się kod, umożliwiający zgłoszenie się do konkursu\n3. Zagraj w grę zręcznościową, starając się uzyskać jak najlepszy wynik w grze -co 6 minut gracz z najlepszym wynikiem w danym etapie wygrywa bon do Żabki o wartości 50 zł.\n4. Jeśli chcesz dodatkowo zagrać o nagrodę główną, odpowiedz na pytanie: Opisz wymarzony moment z alpejskiej podróży, w którym przejdziecie na TY ze współpasażerami, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej, po zakończeniu rozgrywki zręcznościowej",
+   "prizes": "– 2x dwuosobowy wyjazd do Szwajcarii z przelotami, zakwaterowaniem i przejazdem legendarnym pociągiem widokowym + nagroda pieniężna w wysokości 6000 zł na dodatkowe wydatki\n– 2380x bon Żabka o wartości 50 zł (co 6 minut między 6:00 a 22:59 jedna nagroda dla najlepszego wyniku w etapie)",
+   "prizeCount": 2382,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-kolej-przejsc-na-ty-tyskie-zabka-18"
+  },
+  {
+   "cats": [
+    "biedronka",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczny-konkurs-hellmanns-w-biedronce",
+   "title": "Świąteczny konkurs Hellmann’s w Biedronce",
+   "org": "RITF advnet Polska",
+   "url": "https://biedronka.promocjaunilever.pl/",
+   "src": "https://zgarniajto.pl/swiateczny-konkurs-hellmanns-w-biedronce/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "results": null,
+   "task": "Do wygrania zestawy SMEG, piece do pizzy Tefal i bony Biedronka o wartości 100 zł\n\n1. Kup w Biedronce dowolne produkty Hellmann’s za minimum 10 zł i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Moje Święta smakują najlepiej, gdy na stole pojawia się…?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 5x zestaw SMEG (toster i czajnik)\n– 10x piec do pizzy Tefal\n– 100x bon Biedronka o wartości 100 zł",
+   "prizeCount": 115,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
     "konkursy-plastyczne",
     "plastyczne"
    ],
@@ -25963,6 +27311,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-coccolino-w-kaufland-przytul-sie-do-wygranej-z-misiem/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/przytul-sie-do-wygranej/"
     },
@@ -26009,7 +27361,13 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-poczuj-magie-wygranej-18/"
+    }
+   ]
   },
   {
    "cats": [
@@ -26099,6 +27457,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/zimowa-loteria-woseba-w-intermarche/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/woseba-rozgrzej-zime/"
@@ -26362,6 +27724,182 @@
   },
   {
    "cats": [
+    "kaufland",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-coccolino-w-kaufland-przytul-sie-do-wygranej-z-misiem",
+   "title": "Konkurs Coccolino w Kaufland – Przytul się do wygranej z misiem",
+   "org": "Smolar",
+   "url": "https://www.promocjeunilever.pl/coccolino",
+   "src": "https://zgarniajto.pl/konkurs-coccolino-w-kaufland-przytul-sie-do-wygranej-z-misiem/",
+   "platform": "www",
+   "start": "2026-11-26",
+   "end": "2026-12-16",
+   "results": null,
+   "task": "Do wygrania pralki Samsung EcoBubble i zestawy produktów Coccolino\n\n1. Kup w Kauflandzie dwa dowolne produkty do płukania Coccolino i zachowaj paragon\n2. Dokończ zdanie: Zapach prania zimą kojarzy mi się z…, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej",
+   "prizes": "– 5x pralka Samsung EcoBubble\n– 50x zestaw produktów Coccolino",
+   "prizeCount": 55,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-coccolino-przytul-sie-do-wygranej-z-misiem-kaufland1"
+  },
+  {
+   "cats": [
+    "abc",
+    "delikatesy-centrum",
+    "duzy-ben",
+    "euro-sklep",
+    "groszek",
+    "gry-zrecznosciowe",
+    "konkursy-promocyjne",
+    "promocyjne"
+   ],
+   "id": "zg:konkurs-poczuj-magie-wygranej-18",
+   "title": "Konkurs Poczuj Magię Wygranej (18+)",
+   "org": "ASPE",
+   "url": "https://poczujmagiewygranej.pl/",
+   "src": "https://zgarniajto.pl/konkurs-poczuj-magie-wygranej-18/",
+   "platform": "www",
+   "start": "2026-11-19",
+   "end": "2026-12-16",
+   "results": null,
+   "task": "Codziennie do wygrania nagrody pieniężne po 100 zł, a w finale Playstation 5, iPhone 17 Pro, Dyson AirWrap i kamera Osmo 360 II.\n\nKonkurs tylko dla osób pełnoletnich\n1. Kup w ABC, Delikatesy Centrum, Duży Ben, Groszek, Gama lub Euro Sklep trzy dowolne piwa spośród marek: Tyskie, Lech, Kozel, Peroni, Pilsner Urquell i/lub Książęce i zachowaj dowód zakupu\n2. Zagraj w grę zręcznościową w grze o nagrody pieniężne, a po dokonaniu rozgrywki, wybierz nagrodę główną o którą chcesz grać, i odpowiedz na pytanie: Jak zamieniłbyś zwykły dzień w taki, który zapamiętasz na długo?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 3x konsola PlayStation 5\n– 3x smartfon iPhone 17 Pro\n– 3x kamera sportowa OSMO 360 II\n– 3x lokówko-suszarka Dyson Airwrap\n– 196x nagroda pieniężna w wysokości 100 zł (codziennie między 8:00 a 22:00 do wygrania jedna nagroda dla najlepszego wyniku w grze zręcznościowej)",
+   "prizeCount": 208,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-poczuj-magie-wygranej-182"
+  },
+  {
+   "cats": [
+    "biedronka",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-rozkosznie-z-wedel-w-biedronce",
+   "title": "Konkurs Rozkosznie z Wedel w Biedronce",
+   "org": "2012",
+   "url": "https://rozkoszniezwedlem.pl/",
+   "src": "https://zgarniajto.pl/konkurs-rozkosznie-z-wedel-w-biedronce/",
+   "platform": "www",
+   "start": "2026-11-16",
+   "end": "2026-12-16",
+   "results": null,
+   "task": "Do wygrania urządzenia Thermomix TM7, e-bony Biedronka o wartości 200 zł i zestawy czekolad Wedel.\n\n1. Kup w Biedronce dowolną czekoladę E.Wedel i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Jakim deserem z czekolady jest Twoja ulubiona osoba i dlaczego?\n, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 5x Thermomix TM7\n– 150x e-bon Biedronka o wartości 200 zł\n– 200x zestaw 10 czekolad E.Wedel Klasyczna Gorzka 64% 90 g",
+   "prizeCount": 355,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "intermarche",
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:zimowa-loteria-woseba-w-intermarche",
+   "title": "Zimowa loteria Woseba w Intermarche",
+   "org": "Smolar",
+   "url": "https://loteriawoseba.pl/",
+   "src": "https://zgarniajto.pl/zimowa-loteria-woseba-w-intermarche/",
+   "platform": "www",
+   "start": "2026-12-03",
+   "end": "2026-12-16",
+   "results": null,
+   "task": "Do wygrania od razu średnie walizki i plecaki podróżne Puccini, a co tydzień 10 000 zł i ekspresy ciśnieniowe DeLonghi.\n\n1. Kup w Intermarche dowolną kawę Woseba i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w najbliższym losowaniu nagród tygodniowych",
+   "prizes": "– 2x nagroda pieniężna w wysokości 10 000 zł (co tydzień 1 nagroda)\n– 6x ekspres ciśnieniowy DeLonghi ECAM290 + zestaw kaw ziarnistych Woseba (co tydzień 3 nagrody)\n– 20x walizka Puccini średnia (nagrody natychmiastowe)\n– 20x plecak podróżny Puccini (nagrody natychmiastowe)",
+   "prizeCount": 48,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-woseba-rozgrzej-zime-smakiem-wygranej-intermarche"
+  },
+  {
+   "cats": [
     "konkursy-fotograficzne",
     "fotograficzne"
    ],
@@ -26483,7 +28021,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-zimowy-jarmark-nagrod-w-zabce/"
+    }
+   ]
   },
   {
    "cats": [
@@ -26726,6 +28270,91 @@
   },
   {
    "cats": [
+    "biedronka",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-schweppes-canada-dry-i-dr-pepper-biedronka",
+   "title": "Konkurs Schweppes, Canada Dry i Dr Pepper Biedronka",
+   "org": "H2O",
+   "url": "https://schweppespolska.pl/konkurs/",
+   "src": "https://zgarniajto.pl/konkurs-schweppes-canada-dry-i-dr-pepper-biedronka/",
+   "platform": "www",
+   "start": "2026-11-26",
+   "end": "2026-12-17",
+   "results": null,
+   "task": "Co tydzień do wygrania projektor Samsung, głośniki JBL Party 320, czytniki e-booków Kindle i karty podarunkowe Biedronka\n\n1. Kup w Biedronce dwa dowolne napoje Schweppes, Canada Dry i/lub Dr Pepper i zachowaj paragon\n2. Odpowiedz na pytanie: Jak wygląda Wasz idealny jesienny wieczór, kiedy każdy z Was lubi coś innego?, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej",
+   "prizes": "– 3x projektor Samsung The Freestyle Gen.2 (po 1 nagrodzie na każdy etap)\n– 15x głośnik JBL Party 320 (po 5 nagród na każdy etap)\n– 30x czytnik e-booków Kindle 6″ (po 10 nagród na każdy etap)\n– 90x karta podarunkowa Biedronka o wartości 100 zł (po 30 nagród na każdy etap)",
+   "prizeCount": 138,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:konkurs-zimowy-jarmark-nagrod-w-zabce",
+   "title": "Konkurs Zimowy jarmark nagród w Żabce",
+   "org": "Avanti",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/swiateczna-gra",
+   "src": "https://zgarniajto.pl/konkurs-zimowy-jarmark-nagrod-w-zabce/",
+   "platform": "www",
+   "start": "2026-12-02",
+   "end": "2026-12-17",
+   "results": null,
+   "task": "Do wygrania deskorolki, głośniki mobilne, kaski, walizki, plecaki, kubki termiczne, kurtki, bluzy i vouchery sportowe.\n\n1. Kup w Żabce z aplikacją Żappka w terminie od 2 do 15 grudnia 2026 dwa dowolne produkty Lay’s, Cheetos, Doritos, Pepsi, Lipton Ice Tea, Mountain Dew, 7UP i/lub Mirinda (lista produktów w regulaminie)\n2. Po zakupie w aplikacji pojawi się kod, umożliwiający zgłoszenie się do konkursu\n3. Zarejestruj kod z aplikacji na stronie konkursowej na platformie JOY PepsiCo, i zagraj w grę zręcznościową w terminie od 2 do 17 grudnia 2026, starając się uzyskać jak najlepszy wynik w grze – gracze z najlepszymi wynikami zgarniają nagrody",
+   "prizes": "– 90x drewnaiana gra z logo Lay’s + deskorolka z logo Lay’s (nagrody w dniach 02-04.12.2026)\n– 90x jeansowa kurtka z logo Pepsi + głośnik bezprzewodowy JBL Grip z logo Pepsi (nagrody w dniach 05-07.12.2026)\n– 60x bluza hoodie z logo Doritos + kierownica gamingowa Tracer SimRacer Manual Gearbox 6 in 1 (nagrody w dniach 08-09.12.2026)\n– 60x kask z logo Mountain Dew + voucher do sklepu Scootive.pl o wartości 800 zł + bidon z logo Mountain Dew (nagrody w dniach 10-11.12.2026)\n– 90x maskotka Cheester + walizka podręczna z logo Cheetos (nagrody w dniach 12-14.12.2026)\n– 90x plecak podróżny z logo Lipton + kubek Stanley Quencher® H2.O FlowState™ 0.89L Blue Dream Stone (nagrody w dniach 15-17.12.2026)",
+   "prizeCount": 480,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-pepsi-lays-zimowy-jarmark-nagrod-swiateczna-gra-zabka-etapy-dzienne"
+  },
+  {
+   "cats": [
     "konkursy-fotograficzne",
     "fotograficzne"
    ],
@@ -26930,7 +28559,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "zg:loteria-coca-cola-i-sodexo-2026"
   },
   {
    "cats": [
@@ -27133,6 +28763,53 @@
    "seenAt": "2026-11-28",
    "fetchedAt": "2026-11-28",
    "site": "ig"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-coca-cola-i-sodexo-2026",
+   "title": "Loteria Coca-Cola i Sodexo 2026",
+   "org": "Fortis",
+   "url": "https://pysznenagrody.pl/",
+   "src": "https://zgarniajto.pl/loteria-coca-cola-i-sodexo-2026/",
+   "platform": "www",
+   "start": "2026-11-07",
+   "end": "2026-12-18",
+   "results": null,
+   "task": "Do wygrania od razu karty podarunkowe Allegro i Booksy o wartości 50 zł, a w finale airfryer, oczyszczacz powietrza i odkurzacz marki Dreame.\n\n1. Kup w dowolnej Restauracji Eat by Sodexo (lista punktów na stronie loterii) dowolne danie z menu restauracji + napój Coca-Cola, Fanta lub Sprite o dowolnej pojemności i zachowaj paragon\n2. Zarejestruj dowód zakupu na stronie loterii, i sprawdź od razu czy wygrałeś kartę podarunkową Booksy lub Allegro\n3. Każde prawidłowe zgłoszenie weźmie udział w losowaniu nagród głównych",
+   "prizes": "– 1x airfryer Dreame DZ30\n– 1x oczyszczacz powietrza Dreame H40\n– 1x odkurzacz Dreame R20 Ultra Aqua\n– 21x karta podarunkowa Allegro o wartości 50 zł (nagrody natychmiastowe)\n– 21x karta podarunkowa Booksy o wartości 50 zł (nagrody natychmiastowe)",
+   "prizeCount": 45,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/loterie/coca-cola-sodexo-2026/"
+    }
+   ]
   },
   {
    "cats": [
@@ -27375,6 +29052,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-wedel-w-chorten/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/na-chlodne-dni/"
     }
@@ -27577,6 +29258,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-blackdecker-2026/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/kup-blackdecker/"
     }
@@ -27621,6 +29306,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-zwrotnica-blika/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/zwrotnica-blika/"
@@ -28086,6 +29775,174 @@
   },
   {
    "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-wedel-w-chorten",
+   "title": "Konkurs Wedel w Chorten",
+   "org": "Amooco",
+   "url": "https://wedelzprzyjemnoscia.pl/",
+   "src": "https://zgarniajto.pl/konkurs-wedel-w-chorten/",
+   "platform": "www",
+   "start": "2026-11-09",
+   "end": "2026-12-20",
+   "results": null,
+   "task": "Do wygrania nagrody pieniężne po 10 000 zł, karty podarunkowe Zalando o wartości 500 zł i karty podarunkowe Allegro o wartości 100 zł.\n\n1. Kup w Chorten dowolne produkty E.Wedel za minimum 20 zł (z wyłączeniem produktów na wagę) i zachowaj dowód zakupu\n2. Dokończ zdanie: Mój sposób na chłodne dni to…, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 2x nagroda pieniężna w wysokości 10 000 zł\n– 25x karta podarunkowa Zalando o wartości 500 zł\n– 50x karta podarunkowa Allegro o wartości 100 zł",
+   "prizeCount": 77,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-na-chlodne-dni-wedel-z-przyjemnoscia-chorten"
+  },
+  {
+   "cats": [
+    "aldi",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-zubr-w-aldi-quiz-wiedzy-18",
+   "title": "Konkurs Żubr w Aldi – quiz wiedzy (18+)",
+   "org": "NAV agency",
+   "url": "https://zostangosciemzubra.pl/",
+   "src": "https://zgarniajto.pl/konkurs-zubr-w-aldi-quiz-wiedzy-18/",
+   "platform": "www",
+   "start": "2026-11-30",
+   "end": "2026-12-20",
+   "results": null,
+   "task": "Codziennie do wygrania bluza Żubra, a w finale vouchery do Hotelu w Białowieży\n\nKonkurs tylko dla osób pełnoletnich\n1. Kup w Aldi i zachowaj dowód zakupu\n2. Zagraj w grę typu quiz – i sprawdź swoją wiedzę o Żubrze, wypełniając formularz na stronie konkursowej – gracz z najlepszym wynikiem dnia wygrywa bluzę. Osoby z najlepszymi wynikami w rankingu generalnym, otrzymają nagrody główne",
+   "prizes": "– 4x e-voucher na pobyt w hotelu Żubrówka w Białowieży o wartości 2000 zł\n– 21x bluza Żubr",
+   "prizeCount": 25,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-blackdecker-2026",
+   "title": "Loteria BLACK+DECKER 2026",
+   "org": "Karlsbad",
+   "url": "https://www.blackanddecker.eu/pl/promo/",
+   "src": "https://zgarniajto.pl/loteria-blackdecker-2026/",
+   "platform": "www",
+   "start": "2026-11-01",
+   "end": "2026-12-20",
+   "results": null,
+   "task": "Co tydzień do wygrania odkurzacze pionowe BLACK+DECKER, a w finale rodzinny wyjazd do Disney Worl w Orlando na Florydzie w Stanach Zjednoczonych.\n\n1. Kup w dowolnym punkcie sprzedaży w terminie od 1 listopada do 20 grudnia 2026 dowolny produkt promocyjny BLACK+DECKER (lista w regulaminie i na stronie loterii) i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii w terminie od 1 listopada do 27 grudnia 2026",
+   "prizes": "– 1x sześciodniowa wycieczka dla 4 osób do Disney World w Orlando na Florydzie w Stanach Zjednoczonych\n– 56x odkurzacz pionowy BLACK+DECKER model BSV520BRP-QW (co tydzień 7 nagród)",
+   "prizeCount": 57,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-kup-produkt-blackdecker-i-wygraj-wakacje-marzen-dla-calej-rodziny"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-zwrotnica-blika",
+   "title": "Loteria Zwrotnica Blika",
+   "org": "Polski Standard Płatności",
+   "url": "https://www.zwrotnicablika.pl/",
+   "src": "https://zgarniajto.pl/loteria-zwrotnica-blika/",
+   "platform": "www",
+   "start": "2026-09-28",
+   "end": "2026-12-20",
+   "results": null,
+   "task": "Co tydzień do wygrania 350 nagród po 1000 zł\n\n1. Zarejestruj się wypełniając formularz zgłoszeniowy na stronie loterii\n2. Dokonał wpłaty rejestracyjnej 1 zł na konto Fundacji Uniwersytet Dzieci\n3. Płać Blikiem w internecie i sklepie stacjonarnym – każda transakcja to szansa na nagrodę, jeśli wygrasz otrzymasz informację na adres mailowy podany podczas rejestracji",
+   "prizes": "– 4200x nagroda pieniężna w wysokości 1000 zł (po 350 nagród na każdy etap)",
+   "prizeCount": 4200,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-zwrotnica-blika"
+  },
+  {
+   "cats": [
     "konkursy-filmowe",
     "filmowe"
    ],
@@ -28164,6 +30021,10 @@
    "fetchedAt": "2026-11-29",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-pampers-premium-care-w-biedronce/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/milosc-sen-zabawa/"
@@ -28330,7 +30191,13 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczna-loteria-blix/"
+    }
+   ]
   },
   {
    "cats": [
@@ -28544,6 +30411,91 @@
   },
   {
    "cats": [
+    "biedronka",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-pampers-premium-care-w-biedronce",
+   "title": "Konkurs Pampers Premium Care w Biedronce",
+   "org": "Pelargos",
+   "url": "https://www.everydayme.pl/konkursy/pampers-biedronka",
+   "src": "https://zgarniajto.pl/konkurs-pampers-premium-care-w-biedronce/",
+   "platform": "www",
+   "start": "2026-11-23",
+   "end": "2026-12-21",
+   "results": null,
+   "task": "Do wygrania miesięczne lub roczny zapas pieluszek Pampers Premium Care.\n\n1. Kup w Biedronce dowolne pieluszki Pampers Premium Care i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Co znaczy dla Ciebie i Twojego dziecka ochrona skóry?, wypełniając formularz na stronei konkursowej na platformie everydayme.pl",
+   "prizes": "– 1x roczny zapas pieluszek Pampers Premium Care\n– 100x miesięczny zapas pieluszek Pampers Premium Care",
+   "prizeCount": 101,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-milosc-sen-zabawa-biedronka"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczna-loteria-blix",
+   "title": "Świąteczna loteria Blix",
+   "org": "Smolar",
+   "url": "https://www.smolar.pl/loteria-blix",
+   "src": "https://zgarniajto.pl/swiateczna-loteria-blix/",
+   "platform": "www",
+   "start": "2026-11-10",
+   "end": "2026-12-21",
+   "results": null,
+   "task": "Do wygrania od razu nagrody pieniężne 20, 50, 100, 500 i 1000 zł, a w finale 25 000 zł.\n\n1. Zarejestruj lub zaloguj się w aplikacji Blix\n2. Dołącz do loterii, wypełniając formularz zgłoszeniowy w sekcji loterii w aplikacji mobilnej\n3. Codziennie otwieraj aplikację Blix, zakręć wirtualnym kołem, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową\n4. Każde prawidłowe zgłoszenie weźmie udział w losowaniu nagrody głównej",
+   "prizes": "– 1x nagroda loteriiw wysokości 25 000 zł\n– 3x nagroda pieniężna w wysokości 1 000 zł\n– 6x nagroda pieniężna w wysokości 500 zł\n– 210x nagroda pieniężna w wysokości 100 zł\n– 420x nagroda pieniężna w wysokości 50 zł\n– 840x nagroda pieniężna w wysokości 20 zł",
+   "prizeCount": 1480,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-swiateczna-blix1"
+  },
+  {
+   "cats": [
     "konkursy-social-media",
     "konkursy-na-facebooku"
    ],
@@ -28748,6 +30700,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-ariel-w-kauflandzie/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/odswiez-swoja-garderobe/"
     }
@@ -28876,6 +30832,10 @@
    "fetchedAt": "2026-11-30",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-misja-miami-w-rtv-euro-agd/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/misja-miami/"
@@ -29006,6 +30966,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-spelniaj-swiateczne-marzenia-z-pluxee/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/swiateczne-marzenia-pg/"
     }
@@ -29091,6 +31055,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-beskidzkie-przekaski-chrupomania/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/chrupomania/"
     },
@@ -29140,6 +31108,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-knorr-i-hellmanns-podaruj-sobie-chrupiace-swieta/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/chrupiace-swieta/"
     },
@@ -29188,6 +31160,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-swieta-lsniace-czystoscia-w-kaufland/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/sms/swieta-lsniace-czystoscia/"
@@ -29629,6 +31605,345 @@
   },
   {
    "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-ariel-w-kauflandzie",
+   "title": "Konkurs Ariel w Kauflandzie",
+   "org": "Pelargos",
+   "url": "https://www.everydayme.pl/konkursy/garderoba",
+   "src": "https://zgarniajto.pl/konkurs-ariel-w-kauflandzie/",
+   "platform": "www",
+   "start": "2026-11-26",
+   "end": "2026-12-23",
+   "results": null,
+   "task": "Do wygrania karty podarunkowe Pluxee o wartości 1000 zł\n\n1. Kup w Kauflandzie dowolny proszek, kapsułki lub płyn do prania Ariel za minimum 50 zł i zachowaj paragon\n2. Odpowiedz na pytanie: Gdyby Twoje ulubione ubranie mogło opowiedzieć swoją historię, co by powiedziało?, wysyłając zgłoszenie za pośrednictwem formularza na platformie everydayme.pl",
+   "prizes": "– 15x karta podarunkowa Pluxee o wartości 1000 zł",
+   "prizeCount": 15,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-ariel-w-kauflandzie"
+  },
+  {
+   "cats": [
+    "gry-zrecznosciowe",
+    "konkursy-promocyjne",
+    "internetowe"
+   ],
+   "id": "zg:konkurs-graj-o-kaske-na-swieta-z-grzeski-gra-zrecznosciowa",
+   "title": "Konkurs Graj o kaskę na święta z Grześki (gra zręcznościowa)",
+   "org": "NAV agency",
+   "url": "https://kalendarzadwentowy.grzeski.pl/",
+   "src": "https://zgarniajto.pl/konkurs-graj-o-kaske-na-swieta-z-grzeski-gra-zrecznosciowa/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-23",
+   "results": null,
+   "task": "Codziennie do wygrania 250 zł i 5 nagród po 50 zł\n\nZagraj w grę zręcznościową polegającą na łapaniu świątecznych produktów Grześki – za każdy złapany świąteczny produkt Grześki otrzymasz punkt, jeśli złapiesz świąteczne obowiązki tracisz jedno z „trzech żyć”, podobnie jeśli nie złapiesz do worka produktu świątecznego Grześki.\nStaraj się uzyskać jak najlepszy wynik w grze – codziennie masz możliwość rozegrania jednej gry w rankingu na Twój numer telefonu i mail. Osoby z najlepszymi wynikami wygrywają każdego dnia. Do wzięcia udziału w grze nie jest wymagany zakup produktu promocyjnego.",
+   "prizes": "– 24x nagroda pieniężna w wysokości 250 zł (codziennie 1 nagroda dla najlepszego wyniku w rozgrywce)\n– 120x nagroda pieniężna w wysokości 50 zl (codziennie 5 nagród dla kolejnych 5 miejsc w rozrgrywce)",
+   "prizeCount": 144,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-graj-o-kaske-na-swieta1"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-misja-miami-w-rtv-euro-agd",
+   "title": "Konkurs Misja Miami w RTV Euro AGD",
+   "org": "Grezly",
+   "url": "https://misjamiami.pl/pl/home",
+   "src": "https://zgarniajto.pl/konkurs-misja-miami-w-rtv-euro-agd/",
+   "platform": "www",
+   "start": "2026-11-19",
+   "end": "2026-12-23",
+   "results": null,
+   "task": "Do wygrania wyjazd do Miami dla dwóch osób, smartfony, telewizory, ekspres do kawy i klawiatury gamingowe.\n\n1. Zrób dowolne zakupy w sklepie stacjonarnym RTV Euro AGD za minimum 100 zł i zachowaj paragon\n2. Odpowiedz na pytanie: Gdyby RTV EURO AGD mogło wyposażyć Cię na jedną niezapomnianą miejską przygodę, co zabierasz ze sobą i dlaczego?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 1x wycieczka do Miami dla dwóch osób\n– 1x telewizor TCL 98A400\n– 1x smartfon Samsung Galaxy Z Flip8 12/256 GB\n– 1x smartfon Huawei Pura 90s Pro 12/512 GB\n– 1x telewizor Sharp 65JT8765E\n– 1x ekspres do kawy Philips 6000 LatteGo Pro EP6551/11\n– 1x smartfon Motorola edge 70 max 8/256 GB\n– 1x telewizor Hisense 50E8S\n– 1x smartfon POCO X8 Pro 12/512 GB\n– 1x frytkownica beztłuszczowa Bosch MAFD661B7\n– 20x klawiatura REDRAGON K4PUC21N0 PRO",
+   "prizeCount": 30,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-misja-miami"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-spelniaj-swiateczne-marzenia-z-pluxee",
+   "title": "Konkurs Spełniaj świąteczne marzenia z Pluxee",
+   "org": "AdConcept",
+   "url": "https://swietazpluxee.pl/",
+   "src": "https://zgarniajto.pl/konkurs-spelniaj-swiateczne-marzenia-z-pluxee/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2026-12-23",
+   "results": null,
+   "task": "Do wygrania karty przedpłacone Pluxee o wartości 100, 1000 lub 20 000 zł.\n\n1. Wypełnij formularz rejestracyjny na stronie konkursowej (konkurs przeznaczony jest posiadaczy kont w Pluxee, posiadających przynajmniej jedną aktywną kartę Pluxee)\n2. Zrób dowolne zakupy w jednego z partnerów Pluxee, tj. w Media Markt, Pepco, Żabka, Frisco lub Dino i opłać je swoją kartą Pluxee\n2. Odpowiedz na pytanie: Każdy ma swój #PluxeeMoment. Jaki jest Twój?\nOpisz przepis na dobry dzień z Pluxee., wypełniając formularz na stronie konkursowej",
+   "prizes": "– 1x karta przedpłacona Pluxee o wartości 20 000 zł\n– 20x karta przedpłacona Pluxee o wartości 1 000 zł\n– 300x eVoucher Pluxee o wartości 100 zł",
+   "prizeCount": 321,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-spelnij-swiateczne-marzenia-z-pg-kaufland1"
+  },
+  {
+   "cats": [
+    "kaufland",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-spelnij-swiateczne-marzenia-z-pg-w-kaufland",
+   "title": "Konkurs Spełnij świąteczne marzenia z P&G w Kaufland",
+   "org": "Pelargos",
+   "url": "https://www.everydayme.pl/konkursy/laponia",
+   "src": "https://zgarniajto.pl/konkurs-spelnij-swiateczne-marzenia-z-pg-w-kaufland/",
+   "platform": "www",
+   "start": "2026-11-05",
+   "end": "2026-12-23",
+   "results": null,
+   "task": "Do wygrania wyjazd do Laponii oraz zestawy produktów P&G.\n\n1. Kup w Kauflandzie dwa dowolne zestawy prezentowe Gillette, Head & Shoulders, Pantene i/lub Old Spice i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Gdyby Mikołaj mógł spełnić jedno Twoje świąteczne marzenie, co by to było i dlaczego?, wypełniając formularz na platformie internetowej everydayme.pl",
+   "prizes": "– 1x voucher Rainbow Tours z przeznaczeniem na wyjazd do Laponii o wartości 30 000 zł\n– 20x zestaw produktów P&G",
+   "prizeCount": 21,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-spelnij-swiateczne-marzenia-z-pg-kaufland1"
+  },
+  {
+   "cats": [
+    "kaufland",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-swieta-lsniace-czystoscia-w-kaufland",
+   "title": "Konkurs Święta lśniące czystością w Kaufland",
+   "org": "Los Mejores",
+   "url": "https://www.wyczyscnagrody.pl/akcje/113.html",
+   "src": "https://zgarniajto.pl/konkurs-swieta-lsniace-czystoscia-w-kaufland/",
+   "platform": "www",
+   "start": "2026-11-26",
+   "end": "2026-12-23",
+   "results": null,
+   "task": "Do wygrania 10 000 zł, roboty sprzątające Bosch i karty podarunkowe Kaufland o wartości 400 zł\n\n1. Kup w Kauflandzie dowolne produkty Finish i/lub Vanish za minimum 35 zł i zachowaj paragon\n2. Odpowiedz na pytanie: Co sprawia, że święta lśnią czystością?, wysyłając zgłoszenie SMS-em pod numer 4321 (koszt wg taryfy operatora) wg wzoru czystosc.nr paragonu.odpowiedź",
+   "prizes": "– 1x nagroda pieniężna w wysokości 10 000 zł\n– 2x robot sprzątający Bosch\n– 20x karta podarunkowa Kaufland o wartości 400 zł",
+   "prizeCount": 23,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:swieta-lsniace-czystoscia-kaufland"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-beskidzkie-przekaski-chrupomania",
+   "title": "Loteria Beskidzkie Przekąski – Chrupomania",
+   "org": "Hagen",
+   "url": "https://chrupomania.pl/",
+   "src": "https://zgarniajto.pl/loteria-beskidzkie-przekaski-chrupomania/",
+   "platform": "www",
+   "start": "2026-10-01",
+   "end": "2026-12-23",
+   "results": null,
+   "task": "Do wygrania od razu bluzy, t-shirty i skarpetki Beskidzkie, a w finale nagrody pieniężne po 50 000 zł.\n\n1. Kup w dowolnym sklepie dwa dowolne produkty Beskidzkie Przekąski i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w losowaniu nagród głównych",
+   "prizes": "– 3x nagroda pieniężna w wysokości 50 000 zł\n– 400x bluza Beskidzkie x Pan Tu Nie Stał (nagrody natychmiastowe)\n– 440x t-shirt + skarpetki Beskidzkie x Pan Tu Nie Stał (nagrody natychmiastowe)",
+   "prizeCount": 843,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-chrupomania-beskidzkie1"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-knorr-i-hellmanns-podaruj-sobie-chrupiace-swieta",
+   "title": "Loteria Knorr i Hellmann’s – Podaruj sobie chrupiące Święta",
+   "org": "Smolar",
+   "url": "https://www.promocjeunilever.pl/knorrxmass/",
+   "src": "https://zgarniajto.pl/loteria-knorr-i-hellmanns-podaruj-sobie-chrupiace-swieta/",
+   "platform": "www",
+   "start": "2026-11-12",
+   "end": "2026-12-23",
+   "results": null,
+   "task": "Do wygrania od razu air fryery Philips OVI Ultra.\n\n1. Kup w dowolnym sklepie dwa dowolne produkty Knorr i/lub Hellmann’sk i zachowaj paragon\n2. Zarejestruj paragon na stronie loterii, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową",
+   "prizes": "– 30x Airfryer Philips OVI Ultra (nagrody natychmiastowe)",
+   "prizeCount": 30,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-podaruj-sobie-chrupiace-swieta"
+  },
+  {
+   "cats": [
     "konkursy-aktualne"
    ],
    "id": "ek:budowlany-kalendarz-adwentowy-buduj24pl",
@@ -29789,6 +32104,10 @@
    "fetchedAt": "2026-12-02",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-graj-o-kaske-na-swieta-z-grzeski-gra-zrecznosciowa/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/grzeski-graj-o-kaske/"
@@ -30758,7 +33077,13 @@
    "firstSeen": "2026-11-20",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-uratuj-swieta-z-pringles/"
+    }
+   ]
   },
   {
    "cats": [
@@ -30838,6 +33163,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-tesa-z-produktami-washi/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/tesa-z-washi/"
@@ -30973,6 +33302,132 @@
      "src": "https://aktualnekonkursy.pl/ad/konkursy-konsumenckie,2/loteria-sto-tysiecy,24842"
     }
    ]
+  },
+  {
+   "cats": [
+    "gry-zrecznosciowe",
+    "konkursy-promocyjne",
+    "promocyjne"
+   ],
+   "id": "zg:konkurs-uratuj-swieta-z-pringles",
+   "title": "Konkurs Uratuj święta z Pringles",
+   "org": "Kellogg’s",
+   "url": "http://xmas.pringles.com/",
+   "src": "https://zgarniajto.pl/konkurs-uratuj-swieta-z-pringles/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2026-12-27",
+   "results": null,
+   "task": "Do wygrania świąteczne swetry i zestawy skarpet Pringles.\n\n1. Kup w dowolnym sklepie dowolne opakowanie Pringles i zachowaj dowód zakupu\n2. Zarejestruj się na świątecznej platformie Kellogg’s, zgłoś dowód zakupu i wybierz drop o który chcesz grać\n3. Zagraj w grę zręcznościową starając się uzyskać jak najlepszy wynik w grze",
+   "prizes": "– 900x świąteczny sweter Pringles (5 różnych kolorów / rozmiary M i L) – po 300 nagród na etap\n– 900x zestaw skarpet Pringles (trzypaki w rozmiarach M i L) – po 300 nagród na etap",
+   "prizeCount": 1800,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-uratuj-swieta-z-pringles"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-olej-polski-i-polskie-mlyny",
+   "title": "Loteria Olej Polski i Polskie Młyny",
+   "org": "Smolar",
+   "url": "https://stotysiecy.pl/",
+   "src": "https://zgarniajto.pl/loteria-olej-polski-i-polskie-mlyny/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2026-12-27",
+   "results": null,
+   "task": "Codziennie do wygrania 10 nagród po 100 zł, a w finale 100 000 zł.\n\n1. Kup w dowolnym sklepie dowolny produkt Mąka Szymanowska typ 480 lub Olej Polski i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w losowaniu nagrody głównej",
+   "prizes": "– 1x nagroda pieniężna w wysokości 100 000 zł\n– 560x nagroda pieniężna w wysokości 100 zł (codziennie 10 nagród natychmiastowych)",
+   "prizeCount": 561,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-tesa-z-produktami-washi",
+   "title": "Loteria TESA z produktami Washi",
+   "org": "Smolar",
+   "url": "https://www.loteriatesa.pl/",
+   "src": "https://zgarniajto.pl/loteria-tesa-z-produktami-washi/",
+   "platform": "www",
+   "start": "2026-09-28",
+   "end": "2026-12-27",
+   "results": null,
+   "task": "Do wygrania szlifierka do gładzi, niwelatory lasery krzyżowe oraz odbiorniki radiowe Makita.\n\n1. Kup w dowolnym sklepie dowolne opakowanie taśm TESA Washi Precision Mask i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii",
+   "prizes": "– 1x szlifierka do gładzi Makita\n– 3x niwelator laser krzyżowy Makita\n– 5x odbiornik radiowy Makita",
+   "prizeCount": 9,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-tesa-z-produktami-washi1"
   },
   {
    "cats": [
@@ -31129,7 +33584,56 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-graj-o-szame-w-zabce-z-pepsi/"
+    }
+   ]
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne",
+    "zabka"
+   ],
+   "id": "zg:loteria-graj-o-szame-w-zabce-z-pepsi",
+   "title": "Loteria Graj o szamę w Żabce z Pepsi",
+   "org": "Agencja Reklamowa Avanti",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/graj-o-szame",
+   "src": "https://zgarniajto.pl/loteria-graj-o-szame-w-zabce-z-pepsi/",
+   "platform": "www",
+   "start": "2026-11-18",
+   "end": "2026-12-29",
+   "results": null,
+   "task": "Do wygrania od razu bony zakupowe Żabka o wartości 10 lub 20 zł.\n\n1. Kup w Żabce z aplikacją Żappka w terminie od 18 listopada do 29 grudnia 2026 promocyjną puszkę Pepsi lub Pepsi Zero i zachowaj ją wraz z zawleczką\n2. Zarejestruj kod spod zawleczki na platformie konkursowej JOY PepsiCo w terminie od 18 listopada do 29 grudnia 2026, i sprawdź od razu czy wygrałeś",
+   "prizes": "– 10000x bon Żabka* o wartości 20 zł\n– 40000x bon Żabka* o wartości 10 zł\n* bony można wykorzystać wyłącznie na wybrane produkty z oferty gastronomicznej Żabki (pizze, zapiekanki, tosty lub frytki)",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-graj-o-szame-w-zabce"
   },
   {
    "cats": [
@@ -31381,6 +33885,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczna-loteria-coca-cola-w-lidlu-2/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/odkryj-magie-swiat/"
     }
@@ -31629,6 +34137,49 @@
    "seenAt": "2026-11-28",
    "fetchedAt": "2026-11-25",
    "site": "ig"
+  },
+  {
+   "cats": [
+    "lidl",
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczna-loteria-coca-cola-w-lidlu-2",
+   "title": "Świąteczna loteria Coca-Cola w Lidlu",
+   "org": "Albedo Marketing",
+   "url": "https://www.coca-cola.com/pl/pl/offerings/loteria-lidl",
+   "src": "https://zgarniajto.pl/swiateczna-loteria-coca-cola-w-lidlu-2/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-30",
+   "results": null,
+   "task": "Do wygrania Christmas Box z prezentami o wartości 100 000 zł, konsole Nintendo Switch, projektory Samsung, oraz karty podarunkowe Lidl\n\n1. Kup w Lidlu dwa dowolne napoje Coca-Cola, Fanta, Sprite i/lub Kinley i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii (do 30 grudnia 2026 do godziny 12:00)",
+   "prizes": "– 1x Christmas Box napakowany prezentami o wartości 100 000 zł\n– 5x konsola Nintendo Switch 2\n– 5x projektor Samsung The Freestyle Gen.2\n– 150x karta podarunkowa Lidl o wartości 200 zł",
+   "prizeCount": 161,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-odkryj-magie-swiat-lidl"
   },
   {
    "cats": [
@@ -32042,6 +34593,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-bakoma-x-ksw/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/bakoma-ksw-2026/"
     }
@@ -32166,6 +34721,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-duracell-skanuj-i-wygraj-2026/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/z-zakupem/duracell-wygraj-2026/"
     }
@@ -32247,7 +34806,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczny-konkurs-lays-cheetos-doritos-i-star-w-kaufland-chrupnij-sobie-prezent/"
+    }
+   ]
   },
   {
    "cats": [
@@ -32536,6 +35101,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-play-netflix-2026/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/kreatywne/play-netflix-2026/"
     }
@@ -32756,7 +35325,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-swietuj-caly-rok-z-pepsi-i-lays-w-carrefour/"
+    }
+   ]
   },
   {
    "cats": [
@@ -32795,7 +35370,13 @@
    "firstSeen": "2026-12-02",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/konkurs-lays-i-pepsi-w-delikatesy-centrum-swietuj-pelna-para/"
+    }
+   ]
   },
   {
    "cats": [
@@ -33122,6 +35703,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/zimowy-konkurs-air-wick-w-auchan/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/sms/air-wick-zapachem-zimy/"
     },
@@ -33210,6 +35795,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczny-konkurs-frisco-pl/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/latwe/frisco-zyczenia/"
     }
@@ -33252,7 +35841,13 @@
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-01",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczna-loteria-coca-cola-w-biedronce-2/"
+    }
+   ]
   },
   {
    "cats": [
@@ -33293,6 +35888,10 @@
    "fetchedAt": "2026-11-30",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczna-loteria-ferrero-rocher-dodaj-swietom-zlotego-blasku/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/dodaj-swietom-blasku/"
@@ -33339,6 +35938,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-nivea-men-wygrana-na-twoich-zasadach/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/nivea-na-twoich-zasadach/"
     }
@@ -33383,6 +35986,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-pudliszki-2026-podjadaj-i-zgarniaj-nagrody/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/pudliszki-podjadaj/"
@@ -33971,7 +36578,8 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "zg:konkurs-g3-ferrari-kulinarne-wyzwanie-mistrza-3"
   },
   {
    "cats": [
@@ -34495,6 +37103,647 @@
   },
   {
    "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-bakoma-x-ksw",
+   "title": "Konkurs Bakoma x KSW",
+   "org": "Smolar",
+   "url": "https://dolaczdowalki.pl/",
+   "src": "https://zgarniajto.pl/konkurs-bakoma-x-ksw/",
+   "platform": "www",
+   "start": "2026-09-14",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania bilety na gale KSW w Polsce, rękawice, koszulki i plakaty z podpisami zawodników i kody na PPV Canal+ Sport na transmisję gali KSW\n\n1. Kup w dowolnym sklepie dwa dowolne produkty z serii Bakoma x KSW i zachowaj dowód zakupu\n2. Pokaż na zdjęciu lub opisz: Jak budujesz siłę mistrza z Bakoma?, przesyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej",
+   "prizes": "– 5x e-voucher na bilety VIP dla dwóch osób na galę KSW organizowaną na terenie Polski do 30.04.2027\n– 12x e-voucher na bilet dla jednej osoby na galę KSW organizowaną na terenie Polski do 30.04.2027\n– 10x rękawice z podpisami zawodnika/zawodników KSW\n– 15x koszulka z podpisami zawodnika/zawodników KSW\n– 20x plakat z podpisami zawodnika/zawodników KSW\n– 20x e-kod PPV Canal+ Sport na galę KSW",
+   "prizeCount": 82,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-bakoma-x-ksw1"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-duracell-skanuj-i-wygraj-2026",
+   "title": "Konkurs Duracell skanuj i wygraj 2026",
+   "org": "Nova Group",
+   "url": "https://duracellscanwin.com/pl-pl",
+   "src": "https://zgarniajto.pl/konkurs-duracell-skanuj-i-wygraj-2026/",
+   "platform": "www",
+   "start": "2026-08-15",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania podwójne bilety na mecz LALIGA Real Madryt – FC Barcelona z przelotami, zakwaterowaniem i kieszonkowym w wysokości 1000 zł.\n\n1. Kup w dowolnym punkcie sprzedaży dowolny produkt Duracell i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Niektóre chwile zasługują na doliczony czas. Którą z nich przedłużył(a)byś z energią Duracell i dlaczego?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 2x zestaw dwóch biletów na mecz LALIGA Real Madryt – FC Barcelona na Stadionie Santiago Bernabeu + przeloty + zakwaterowanie + nagroda pieniężna w wysokości 1000 zł",
+   "prizeCount": 2,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-duracell-skanuj-i-wygraj-2026"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-g3-ferrari-kulinarne-wyzwanie-mistrza-3",
+   "title": "Konkurs G3 Ferrari – Kulinarne Wyzwanie Mistrza 3",
+   "org": "Comtel Group",
+   "url": "https://www.kulinarnewyzwaniemistrza.pl/",
+   "src": "https://zgarniajto.pl/konkurs-g3-ferrari-kulinarne-wyzwanie-mistrza-3/",
+   "platform": "www",
+   "start": "2026-10-22",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania ekspresy do kawy G3 Ferrari i książki z autografem Emiliano Castagna.\n\n1. Kup w RTV Euro AGD lub Media Expert dowolny produkt promocyjny G3 Ferrari (lista produktów w regulaminie) i zachowaj dowód zakupu\n2. Odpowiedz na pytanie:Podziel się przepisem na swoje ulubione danie zainspirowane kuchnią włoską i zdradź nam swój sekretny składnik lub autorski patent, który nadaje mu wyjątkowy smak!, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 3x ekspres do kawy G3 Ferrari Duchessa\n– 5x książka „Druga książka Mieszu, mieszu. 365 dni z włoską kuchnią Emiliano” + fartuch kuchenny G3 Ferrari",
+   "prizeCount": 8,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/kreatywne/wyzwanie-mistrza-3/"
+    }
+   ]
+  },
+  {
+   "cats": [
+    "delikatesy-centrum",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-lays-i-pepsi-w-delikatesy-centrum-swietuj-pelna-para",
+   "title": "Konkurs Lay’s i Pepsi w Delikatesy Centrum – Świętuj pełną parą",
+   "org": "Agencja Reklamowa Avanti",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/pelna-para",
+   "src": "https://zgarniajto.pl/konkurs-lays-i-pepsi-w-delikatesy-centrum-swietuj-pelna-para/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Codziennie do wygrania 25 nagród po 100 zł, a w finale vouchery Wakacje.pl o wartości 10 000 zł.\n\n1. Kup w Delikatesy Centrum dowolną przekąskę spośród marek: Lay’s, Cheetos, Star lub Doritos w zestawie z dowolnym napojem spośród marek: Pepsi, Mirinda, 7UP, Mountain Dew, Lipton Ice Tea, Rockstar, Krystaliczne Źródło lub Aqua Carpatia i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Gdybyś mógł przenieść świąteczne spotkanie w dowolne miejsce na świecie, gdzie i jak świętowałbyś z Pepsi i Lay’s?, wysyłając zgłoszenie za pośrednictwem formularza na stronie konkursowej na platformie JOY PepsiCo",
+   "prizes": "– 4x voucher Wakacje.pl o wartości 10 000 zł (po 1 nagrodzie na każdy etap konkursu – szczegóły w regulaminie)\n– 775x nagroda pieniężna w wysokości 100 zł (codziennie 25 nagród)",
+   "prizeCount": 779,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-swietuj-pelna-para-z-pepsi-i-lays-delikatesy-centrum-etapy-dzienne-i-tygodniowe"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-play-netflix-2026",
+   "title": "Konkurs Play & Netflix 2026",
+   "org": "Plej",
+   "url": "https://www.play.pl/konkursnetflix?id=info-block-list",
+   "src": "https://zgarniajto.pl/konkurs-play-netflix-2026/",
+   "platform": "www",
+   "start": "2026-11-05",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania voucher Wakacje.pl o wartości 10 000 zł oraz tablety Apple iPad Air 11″.\n\n1. W okresie trwania konkursu zawrzyj nową umowę w Play na internet światłowodowy z Netflix Plan podstawowy na 24 miesiące\n2. Odpowiedz na pytanie: Do jakiego serialowego świata z Netflixa wybrał(a)byś się na wymarzone wakacje i dlaczego?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 1x voucher Wakacje.pl o wartości 10 000 zł\n– 5x tablet Apple iPad Air 11″ 8 gen. 2026 256 GB Wi-Fi",
+   "prizeCount": 6,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-play-x-netflix-20261"
+  },
+  {
+   "cats": [
+    "internetowe",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-samsung-wallet-z-visa-i-pko-bank-polski-grudzien",
+   "title": "Konkurs Samsung Wallet z Visa i PKO Bank Polski (grudzień)",
+   "org": "Smolar",
+   "url": "https://www.facebook.com/photo/?fbid=1623679773124423&set=a.697436499082093",
+   "src": "https://zgarniajto.pl/konkurs-samsung-wallet-z-visa-i-pko-bank-polski-grudzien/",
+   "platform": "facebook",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania smartfony Samsung Galaxy Z Fold8, Galaxy Z Flip8, smartwatche Galaxy Watch8 i Galaxy Watch6, słuchawki Galaxy Buds FE i bezprzewodowe ładowarki\n\nKonkurs dla posiadaczy smartfonów Samsung, z aktywną usługą portfela Samsung Wallet, posiadających dowolną kartę Visa wydaną do rachunku bankowego w PKO Banku Polskim\n1. Dodaj kartę Visa, wydaną do konta w PKO Banku Polskim do portfela Samsung Wallet\n2. Potwierdź udział w sekcji „Promocje” w aplikacji Samsung Wallet\n3. Wykonaj minimum 10 dowolnych płatności kartą Visa PKO Banku Polskiego, podpiętą do Samsung Wallet\n4. Odpowiedz na pytanie: Jaki wymarzony podarunek sprawiłbyś bliskiej osobie na święta korzystając z możliwości karty Visa PKO Banku Polskiego dodanej do Samsung Wallet?, publikując odpowiedź pod postem konkursowym na Instagramie lub Facebooku na profilu Samsung i oznacz odpowiedź hashtagiem #Samsung",
+   "prizes": "– 3x Samsung Galaxy Z Fold8\n– 5x smartfon Samsung Galaxy Z Flip8\n– 20x smartwatch Samsung Galaxy Watch8 40mm\n– 50x smartwatch Samsung Galaxy Watch6 Classic 47mm\n– 125x słuchawki Samsung Galaxy Buds FE\n– 50x bezprzewodowa ładowarka Samsung Wireless Charger Duo",
+   "prizeCount": 253,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "carrefour",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-swietuj-caly-rok-z-pepsi-i-lays-w-carrefour",
+   "title": "Konkurs Świętuj cały rok z Pepsi i Lay’s w Carrefour",
+   "org": "Agencja Reklamowa Avanti",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/swietuj-caly-rok",
+   "src": "https://zgarniajto.pl/konkurs-swietuj-caly-rok-z-pepsi-i-lays-w-carrefour/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Codziennie do wygrania bony Carrefour o wartości 200 zł, a w finale 3 nagrody po 30 000 zł\n\n1. Kup w Carrefour dowolny produkt Pepsi i dowolny produkt Lay’s i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Gdyby każdy dzień mógł być okazją do\nświętowania, jakie nietypowe święto ustanowisz?, wypełniając formularz na platformie konkursowej JOY PepsiCo",
+   "prizes": "– 3x nagroda pieniężna w wysokości 30 000 zł\n– 310x e-karta podarunkowa Carrefour o wartości 200 zł (codziennie 10 nagród)",
+   "prizeCount": 313,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-swietuj-caly-rok-z-pepsi-i-lays-carrefour-etapy-dzienne"
+  },
+  {
+   "cats": [
+    "gry-zrecznosciowe",
+    "konkursy-promocyjne",
+    "orlen",
+    "promocyjne"
+   ],
+   "id": "zg:konkurs-tiger-na-stacjach-orlen-gra-zrecznosciowa",
+   "title": "Konkurs Tiger na stacjach ORLEN (gra zręcznościowa)",
+   "org": "Aktywacje",
+   "url": "https://pitstoptiger.pl/",
+   "src": "https://zgarniajto.pl/konkurs-tiger-na-stacjach-orlen-gra-zrecznosciowa/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania karty podarunkowe Orlen o wartości 1000 zł, smartwatche Huawei, torby podróżne, odkurzacze samochodowe, wideorejestratory i klocki Lego\n\n1. Kup na stacji ORLEN dowolnego hot-doga w zestawie z dowolnym napojem Tiger i odbierz z paragonem wydruk z kodem konkursowym, zachowaj go\n2. Zarejestruj kod z wydruku na stronie konkursowej i zagraj w grę zręcznościową, polegającą na jak najlepszym przygotowaniu samochodu do przejechania trasy. Uczestnik wybiera trasę, rodzaj opon oraz paliwa, a następnie musi zatankować odpowiednią ilość paliwa i napompować 4 opony do odpowiedniej wartości – osoby z najlepszymi wynikami w danym etapie wygrywają nagrody",
+   "prizes": "– 30x karta podarunkowa Orlen o wartości 1000 zł (po 6 nagród na każdy etap)\n– 20x smartwatch Huawei Watch Fit 3 (po 4 nagrody na każdy etap)\n– 20x torba podróżna (po 4 nagrody na każdy etap)\n– 20x odkurzacz samochodowy Karcher (po 4 nagrody na każdy etap)\n– 20x wideorejestrator samochodowy NAVITEL (po 4 nagrody na każdy etap)\n– 20x klocki Lego City F1 Pit stop (po nagrody na każdy etap)",
+   "prizeCount": 130,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-nivea-men-wygrana-na-twoich-zasadach",
+   "title": "Loteria NIVEA Men – Wygrana na Twoich zasadach",
+   "org": "GoldenSubmarine",
+   "url": "https://www.nivea.pl/articles/engage/wygrana",
+   "src": "https://zgarniajto.pl/loteria-nivea-men-wygrana-na-twoich-zasadach/",
+   "platform": "www",
+   "start": "2026-10-30",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Co tydzień do wygrania karty podarunkowe RTV Euro AGD o wartości 100 lub 2500 zł oraz zestawy kosmetyków NIVEA Men.\n\n1. Kup w dowolnym sklepie dowolny produkt NIVEA Men i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii",
+   "prizes": "– 36x karta podarunkowa RTV Euro AGD o wartości 2500 zł (co tydzień 4 nagrody)\n– 315x karta podarunkowa RTV Euro AGD o wartości 100 zł (co tydzień 35 nagród)\n– 495x zestaw kosmetyków NIVEA Men (co tydzień 55 nagród)",
+   "prizeCount": 846,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-nivea-men-wygrana-na-twoich-zasadach1"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-pudliszki-2026-podjadaj-i-zgarniaj-nagrody",
+   "title": "Loteria Pudliszki 2026 – Podjadaj i zgarniaj nagrody",
+   "org": "Albedo Marketing",
+   "url": "https://www.kraftheinz.com/pl-PL/pudliszki/loteria",
+   "src": "https://zgarniajto.pl/loteria-pudliszki-2026-podjadaj-i-zgarniaj-nagrody/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Co tydzień do wygrania czytniki e-booków inkBOOK Solaris 6 z e-bookiem z przepisami Pudliszki, co miesiąc nagrody pieniężne po 2000 zł, a w finale 60 000 zł.\n\n1. Kup w dowolnym sklepie trzy dowolne produkty Pudliszki i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii",
+   "prizes": "– 1x nagroda pieniężna w wysokości 60 000 zł\n– 20x nagroda pieniężna w wysokości 2 000 zł (co miesiąc 10 nagród)\n– 360x czytnik e-booków inkBOOK Solaris 6″, 32GB + e-book zawierający świąteczne przepisy kulinarne przygotowane przez markę Pudliszki (co tydzień 40 nagród)",
+   "prizeCount": 381,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-pudliszki-podjadaj-i-zgarniaj-nagrody"
+  },
+  {
+   "cats": [
+    "biedronka",
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczna-loteria-coca-cola-w-biedronce-2",
+   "title": "Świąteczna loteria Coca-Cola w Biedronce",
+   "org": "",
+   "url": "https://zadbajomagie.pl/",
+   "src": "https://zgarniajto.pl/swiateczna-loteria-coca-cola-w-biedronce-2/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania 100 000 zł, a dodatkowo zbieraj punkty za zakup produktów Coca-Cola i wymieniaj je na nagrody gwarantowane\n\n1. Kup w Biedronce dowolny produkt Coca-Cola, Fanta, Sprite, Kinley, Fuzetea lub Cappy i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii i graj o 100 000 zł\nDodatkowo dołącz do programu lojalnościowego Zacznij od Coca-Cola i zbieraj punkty za zakup produktów Coca-Cola w Biedronce. Za każdy produkt otrzymasz 1 punkt. Zbierz określoną ilość punktów i wymień je na nagrodę gwarantowaną. Punkty w programie sumują się po każdorazowej rejestracji paragonu na dany numer telefonu. Nagrody gwarantowane są dostępne do wyczerpania zapasów lub do 31 grudnia 2026.",
+   "prizes": "– 1x nagroda pieniężna w wysokości 100 000 zł\n– 300x puzzle (za 25 punktów)\n– 400x gra planszowa chińczyk (za 20 punktów)\n– 500x torba bawełniana (za 15 punktów)\n– 600x mini figurka na telefon (za 15 punktów)\n– 7000x bon Biedronka o wartości 20 zł (za 10 punktów)",
+   "prizeCount": 8801,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-coca-cola-w-biedronce-wygraj-100-000-zl"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczna-loteria-ferrero-rocher-dodaj-swietom-zlotego-blasku",
+   "title": "Świąteczna loteria Ferrero Rocher – Dodaj świętom złotego blasku",
+   "org": "Content Invest",
+   "url": "https://www.blask.ferrerorocher.pl/",
+   "src": "https://zgarniajto.pl/swiateczna-loteria-ferrero-rocher-dodaj-swietom-zlotego-blasku/",
+   "platform": "www",
+   "start": "2026-11-27",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania od razu piramidy z pralinami Ferrero Rocher i złote patery deserowe.\n\n1. Kup w dowolnym sklepie dowolne opakowanie Ferrero Rocher (lista produktów w regulaminie) i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu, i sprawdź od razu czy wygrałeś",
+   "prizes": "– 6x piramida Ferrero Rocher 96 szt. o wadze 1200 g\n– 120x patera deserowa Alessi",
+   "prizeCount": 126,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-ferrero-dodaj-swietom-zlotego-blasku2"
+  },
+  {
+   "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczny-konkurs-frisco-pl",
+   "title": "Świąteczny konkurs Frisco.pl",
+   "org": "NAV agency",
+   "url": "https://www.frisco.pl/swiateczne-zakupy",
+   "src": "https://zgarniajto.pl/swiateczny-konkurs-frisco-pl/",
+   "platform": "www",
+   "start": "2026-11-16",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania vouchery wakacyjne o wartości 20 000 zł, vouchery Booksy 1000 zł, vouchery Suntago 600 zł, vouchery Katalog Marzeń i zestawy biletów do Cinema City.\n\n1. Zrób dowolne zakupy na Frisco.pl, kupując minimum jeden produkt oznaczony etykietą konkursową\n2. Po odebraniu zamówienia uzyskasz dostęp do formularza konkursowego, w którym należy dokończyć zdanie: W Nowym Roku życzymy Ci…",
+   "prizes": "– 5x voucher wakacyjny o wartości 20 000 zł\n– 20x e-karta podarunkowa Booksy o wartości 1000 zł\n– 30x voucher do parku wodnego Suntago o wartości 600 zł\n– 200x voucher Katalog Marzeń o wartości 150 zł\n– 600x zestaw czterech biletów do Cinema City",
+   "prizeCount": 855,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-zyczenia-warte-spelnienia"
+  },
+  {
+   "cats": [
+    "kaufland",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczny-konkurs-lays-cheetos-doritos-i-star-w-kaufland-chrupnij-sobie-prezent",
+   "title": "Świąteczny konkurs Lay’s, Cheetos, Doritos i Star w Kaufland – Chrupnij sobie prezent",
+   "org": "Agencja Reklamowa Avanti",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/lays/promotions/chrupnij-prezent",
+   "src": "https://zgarniajto.pl/swiateczny-konkurs-lays-cheetos-doritos-i-star-w-kaufland-chrupnij-sobie-prezent/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania vouchery Wakacje.pl o wartości 10 000 zł oraz e-karty podarunkowe Kaufland o wartości 200 zł\n\n1. Kup w Kauflandzie dowolne produkty Lay’s, Cheetos, Star i/lub Doritos za minimum 20 zł i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Wymyśl najbardziej absurdalną wymówkę, dlaczego wszystkie świąteczne chipsy zniknęły przed Wigilią, wypełniając formularz na platformie konkursowej JOY PepsiCo",
+   "prizes": "– 10x voucher Wakacje.pl o wartości 10 000 zł\n– 150x e-karta podarunkowa Kaufland o wartości 200 zł",
+   "prizeCount": 160,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-lays-cheetos-doritos-star-chrupnij-sobie-prezent-kaufland"
+  },
+  {
+   "cats": [
+    "auchan",
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:zimowy-konkurs-air-wick-w-auchan",
+   "title": "Zimowy konkurs Air Wick w Auchan",
+   "org": "Los Mejores",
+   "url": "https://www.wyczyscnagrody.pl/akcje/114.html",
+   "src": "https://zgarniajto.pl/zimowy-konkurs-air-wick-w-auchan/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "results": null,
+   "task": "Do wygrania nagrody pieniężne po 10 000 zł, karty podarunkowe Pluxee 1500 zł i zestawy zimowych produktów Air Wick.\n\n1. Kup w Auchan dowolne produkty Air Wick za minimum 35 zł i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Jakim zimowym zapachem lubisz otulać swój dom?, wysyłając zgłoszenie SMS-em pod numer 4321 (koszt wg taryfy operatora) wg wzoru zapachzimy.numer paragonu.odpowiedź",
+   "prizes": "– 3x nagroda pieniężna w wysokości 10 000 zł\n– 10x karta podarunkowa Pluxee o wartości 1500 zł\n– 25x zestaw zimowych produktów Air Wick",
+   "prizeCount": 38,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:konkurs-zapachem-zimy-dom-otulimy-auchan"
+  },
+  {
+   "cats": [
     "konkursy-konsumenckie",
     "konkursy-promocyjne"
    ],
@@ -34616,6 +37865,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-nutella-dziel-sie-miloscia-na-swieta-2026/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/dziel-sie-miloscia/"
@@ -34744,6 +37997,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-davidoff-cafe-wygraj-wyjazd-do-monako/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/davidoff-monako/"
     },
@@ -34836,6 +38093,90 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
+   "seed": true,
+   "dup": "ek:konkurs-nutella-dziel-sie-miloscia-na-swieta"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-davidoff-cafe-wygraj-wyjazd-do-monako",
+   "title": "Loteria Davidoff Café – Wygraj wyjazd do Monako",
+   "org": "Advalue",
+   "url": "https://loteriadavidoff.pl/",
+   "src": "https://zgarniajto.pl/loteria-davidoff-cafe-wygraj-wyjazd-do-monako/",
+   "platform": "www",
+   "start": "2026-11-09",
+   "end": "2027-01-03",
+   "results": null,
+   "task": "Do wygrania od razu nagrody pieniężne po 1000 zł, a w finale dwuosobowy wyjazd do Monako wraz z kolacją w prestiżowym lokalu.\n\n1. Kup w dowolnym sklepie dowolną kawę Davidoff Café i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś 1000 zł\n3. Każde prawidłowe zgłoszenie weźmie udział w losowaniu nagrody głównej",
+   "prizes": "– 1x voucher na wyjazd do Monako dla dwóch osób wraz z kolacją w restauracji z gwiazdką Michelin* o wartości 50 000 zł (*W przypadku braku możliwości rezerwacji w restauracji z gwiazdką Michelin, Organizator zapewnia kolację w równie prestiżowym lokalu)\n– 100x nagroda pieniężna w wysokości 1000 zł",
+   "prizeCount": 101,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:wygraj-wyjazd-do-monako-w-loterii-davidoff"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-nutella-dziel-sie-miloscia-na-swieta-2026",
+   "title": "Loteria Nutella – Dziel się miłością na święta 2026",
+   "org": "Hand Made",
+   "url": "https://www.nutella.com/pl/pl/xp/nutelladzielsiemiloscianaswieta2026/",
+   "src": "https://zgarniajto.pl/loteria-nutella-dziel-sie-miloscia-na-swieta-2026/",
+   "platform": "www",
+   "start": "2026-11-16",
+   "end": "2027-01-03",
+   "results": null,
+   "task": "Do wygrania od razu vouchery Wakacje.pl o wartości 10 000 zł oraz zestawy świątecznych swetrów Nutella.\n\n1. Kup w dowolnym sklepie dowolny produkt Nutella i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś",
+   "prizes": "– 10x voucher Wakacje.pl o wartości 10 000 zł (nagrody natychmiastowe)\n– 200x zestaw dwóch swetrów Nutella (nagrody natychmiastowe)",
+   "prizeCount": 210,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
    "seed": true,
    "dup": "ek:konkurs-nutella-dziel-sie-miloscia-na-swieta"
   },
@@ -35075,7 +38416,55 @@
    "firstSeen": "2026-11-30",
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-11-30",
-   "site": "ek"
+   "site": "ek",
+   "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/jesienna-loteria-mastercard-w-alior-bank/"
+    }
+   ]
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:jesienna-loteria-mastercard-w-alior-bank",
+   "title": "Jesienna loteria Mastercard w Alior Bank",
+   "org": "IQ Marketing",
+   "url": "https://loteriaalior.pl/",
+   "src": "https://zgarniajto.pl/jesienna-loteria-mastercard-w-alior-bank/",
+   "platform": "www",
+   "start": "2026-11-27",
+   "end": "2027-01-07",
+   "results": null,
+   "task": "Codziennie do wygrania e-karty podarunkowe Ikea, codziennie Playstation 5, co tydzień Thermomix, a w finale 100 000 zł.\n\nLoteria dla klientów Alior Banku posiadających kartę debetową lub kredytową Mastercard wydaną do konta\n1. Wypełnij formularz rejestracyjny na stronie loterii, podając swoje dane osobowe i cztery ostatnie numery Twojej karty płatniczej Mastercard wydaną do konta w Alior Bank\n2. Wykonaj przynajmniej jedną transakcję na kwotę minimum 10 zł, aby wziąć udział w loterii. Dodatkowo możesz otrzymać po 1 losieza codzienne logowanie do aplikacji Alior Mobile oraz za jedną transakcję kartą stokenizowaną.\n3. Zwiększaj swoje szanse, zdobywając losy za płatności kartami Mastercard. Każda transakcja za minimum 10 zł to jeden los. Każdego dnia możesz otrzymać maksymalnie 10 losów za transakcje kartą.",
+   "prizes": "– 1x karta przedpłacona Edenred o wartości 100 000 zł\n– 6x Thermomix TM7 (co tydzień 1 nagroda)\n– 42x konsola Sony PlayStation 5 (codziennie 1 nagroda)\n– 1050x e-karta podarunkowa IKEA o wartości 200 zł (codziennie 25 nagród)",
+   "prizeCount": 1099,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:wygraj-w-jesiennej-loterii-z-alior-bank-i-mastercard"
   },
   {
    "cats": [
@@ -35251,6 +38640,47 @@
   },
   {
    "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-grzechu-warta-tim-moda-2026",
+   "title": "Loteria Grzechu warta TIM Moda 2026",
+   "org": "Nofsza",
+   "url": "https://www.loteriagrzechuwarta.pl/",
+   "src": "https://zgarniajto.pl/loteria-grzechu-warta-tim-moda-2026/",
+   "platform": "www",
+   "start": "2026-06-11",
+   "end": "2027-01-08",
+   "results": null,
+   "task": "Do wygrania od razu bony TIM Moda o wartości 50, 100, 200 lub 500 zł i projektory mobilne, w losowaniach miesięcznych odkurzacze, air fryery i czajniki, a w finale Toyota Aygo X.\n\n1. Kup w w TIM Moda dowolne produkty za minimum 200 zł brutto i zachowaj dowód zakupu\n2. Zarejestruj zakup na stronie loterii, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w najbliższym losowaniu nagród miesięcznych\n4. Dokonaj minimum 4 zgłoszeń w loterii, aby zagrać o nagrodę główną",
+   "prizes": "– 1x samochód Toyota Aygo X-MC 2026\n– 2x zestaw: Frytkownica beztłuszczowa PHILIPS Ovi Smart 2.0 XXL HD9880/90 Air Fryer (Wi-Fi) + czajnik PHILIPS HD9396/90\n– 2x robot sprzątający MOVA P10 Pro Ultra\n– 3x ekspres PHILIPS LatteGo EP2334/10 (Silent Brew)\n– 5x bon zakupowy TIM Moda o wartości 500 zł (nagrody natychmiastowe)\n– 10x bon zakupowy TIM Moda o wartości 200 zł (nagrody natychmiastowe)\n– 20x bon zakupowy TIM Moda o wartości 100 zł (nagrody natychmiastowe)\n– 40x bon zakupowy TIM Moda o wartości 50 zł (nagrody natychmiastowe)\n– 30x projektor HY 300 (nagrody natychmiastowe)",
+   "prizeCount": 113,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
     "konkursy-promocyjne"
    ],
    "id": "ek:loteria-swiateczna-pheymbox-w-rossmannie",
@@ -35288,6 +38718,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-swiateczna-pheym-box/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/pheym-box-rossmann/"
@@ -35334,6 +38768,49 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
+   "seed": true,
+   "dup": "ek:loteria-swiateczna-pheymbox-w-rossmannie"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne",
+    "rossmann"
+   ],
+   "id": "zg:loteria-swiateczna-pheym-box",
+   "title": "Loteria świąteczna pheym.box",
+   "org": "Smolar",
+   "url": "https://www.pheym-loteria.pl/",
+   "src": "https://zgarniajto.pl/loteria-swiateczna-pheym-box/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2027-01-10",
+   "results": null,
+   "task": "Do wygrania smartfony iPhone 17 PRO, multistylery Dyson i e-karty podarunkowe Rossmann.\n\n1. Kup w Rossmannie wybrany zestaw promocyjny pheym.box (lista produktów w regulaminie) i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w losowaniu nagród głównych",
+   "prizes": "– 4x smartfon iPhone 17 PRO\n– 4x multistyler Dyson Airwrap i.d.\n– 100x e-karta podarunkowa Rossmann o wartości 100 zł (nagrody natychmiastowe)",
+   "prizeCount": 108,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
    "seed": true,
    "dup": "ek:loteria-swiateczna-pheymbox-w-rossmannie"
   },
@@ -35502,6 +38979,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczna-loteria-coca-cola-2026/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/swietuj-z-coca-cola/"
@@ -35676,6 +39157,48 @@
   },
   {
    "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczna-loteria-coca-cola-2026",
+   "title": "Świąteczna loteria Coca-Cola 2026",
+   "org": "Fortis",
+   "url": "https://www.coca-cola.com/pl/pl/offerings/christmas/ncp",
+   "src": "https://zgarniajto.pl/swiateczna-loteria-coca-cola-2026/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2027-01-11",
+   "results": null,
+   "task": "Do wygrania luksusowe pobyty w górach, sprzęt elektroniczny, karty podarunkowe do Allegro, Homla i home & you, upominki od Coca-Cola i bilety do Parku Rozrywki Mandoria.\n\n1. Kupuj napoje Coca-Cola, Fanta, Sprite, Kinley, Fuzetea i Cappy i zachowuj dowody zakupu\n2. Rejestruj kody spod nakrętek lub zawleczek w aplikacji mobilnej Coca-Cola lub na stronie coca-cola.com, i wymieniaj je na tokeny w świątecznej loterii\n3. Wymieniaj tokeny na losy w grze o nagrody natychmiastowe lub w grze o nagrody główne. Tokeny można wymieniać do 11 stycznia 2027 do godziny 12:00.",
+   "prizes": "– 2x czteroosobowy (2 dorosłych + 2 dzieci) pobyt w Hotelu Arłamów + karta przedpłacona o wartości 500 zł\n– 10x projektor Samsung The Freestyle Gen.2\n– 10x airfryer Philips Ovi Stacked Dual Basket\n– 35x jedwabna piżama męska + brelok do kluczy\n– 36x jedwabna piżama damska + brelok do kluczy\n– 71x karta podarunkowa Homla o wartości 100 zł\n– 250x czteroosobowy voucher do Parku Rozrywki Mandoria\n– 300x karta podarunkowa Allegro o wartości 20 zł\n– 1000x karta podarunkowa Home & You o wartości 50 zł\n– 1500x kod/los uprawniający do kolejnego zgłoszenia w loterii",
+   "prizeCount": 3214,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-swietuj-z-coca-cola-wygraj-rodzinny-pobyt-w-hotelu-arlamow-i-ponad-3000-nagrod"
+  },
+  {
+   "cats": [
     "konkursy-filmowe",
     "filmowe"
    ],
@@ -35756,6 +39279,47 @@
   },
   {
    "cats": [
+    "bp",
+    "internetowe"
+   ],
+   "id": "zg:konkurs-wild-bean-challenge-z-bpme-gra-zrecznosciowa",
+   "title": "Konkurs Wild Bean Challenge z BPme (gra zręcznościowa)",
+   "org": "Good Game",
+   "url": "https://wildbeanchallenge.pl/",
+   "src": "https://zgarniajto.pl/konkurs-wild-bean-challenge-z-bpme-gra-zrecznosciowa/",
+   "platform": "www",
+   "start": "2026-11-04",
+   "end": "2027-01-12",
+   "results": null,
+   "task": "Codziennie do wygrania kupony na kawę lub hot-doga za 1 grosz, a gracz z najlepszym wynikiem otrzyma 150 000 punktów BPmedo wydania na BP.\n\n1. Zarejestruj się w grze podając numer karty BPme\n2. W ciągu 30 sekund przygotuj 6 napojów w grze zręcznościowej – staraj się wypełnić kubki napojów Wild Bean Cafe zgodnie z wyznaczonym limitem, w trybie ekspres nalewasz napój 4x szybciej. W przypadku przelania napoju ponad kreskę, nie otrzymasz punktów w rozgrywce. Codziennie masz 20 szans w grze.\nCodziennie 50 osób z najlepszymi wynikami wygrywa kupon na kawę 300 ml lub hot-doga XXL za 1 grosz, a osoba z najlepszym wynikiem w całej rozgrywce wygrywa 150 000 punktów BPme o wartości 1500 zł do wykorzystania na stacjach BP.",
+   "prizes": "– 1x doładowanie salda konta BPme ilością 150 000 punktów o wartości 1500 zł\n– codziennie: 50x kupon na kawę 300 ml lub hot-doga XXL za 1 grosz do odbioru z oferty Wild Bean Cafe na stacjach BP\n– 100000x pakiet trzech kuponów (dla pierwszych 100 000 zgłoszeń): 100 punktów bonusowych BPme za zakup minimum 25 litrów paliwa na stacjach BP + 100 punktów bonusowych BPme za każdą kupioną w okresie trwania promocji kawę (oferta wielorazowa) + dodatkowe espresso lub syrop do kawy za 1 grosz (oferta wielorazowa)",
+   "prizeCount": 51,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
     "konkursy-promocyjne"
    ],
    "id": "ek:loteria-tankuj-kupuj-i-wygrywaj-mol-move",
@@ -35793,6 +39357,10 @@
    "fetchedAt": "2026-11-30",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/zimowa-loteria-mol-move-3/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/zimowa-mol/"
@@ -35839,6 +39407,49 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
+   "seed": true,
+   "dup": "ek:loteria-tankuj-kupuj-i-wygrywaj-mol-move"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne",
+    "mol"
+   ],
+   "id": "zg:zimowa-loteria-mol-move-3",
+   "title": "Zimowa loteria MOL Move",
+   "org": "Nofsza",
+   "url": "https://loteria.molmove.pl/",
+   "src": "https://zgarniajto.pl/zimowa-loteria-mol-move-3/",
+   "platform": "www",
+   "start": "2026-11-17",
+   "end": "2027-01-14",
+   "results": null,
+   "task": "Codziennie do wygrania karty podarunkowe MOL o wartości 500 zł, a co tydzień konsole PlayStation 5 z grą GTA VI.\n\n1. Dołącz do loterii, wypełniając formularz rejestracyjny w aplikacji MOL Move\n2. Kup minimum 1 litr dowolnego paliwa lub zrób zakupy na stacji MOL (z wyłączeniem produktów wykluczonych z loterii – szczegóły w regulaminie) i odbierz 1 los w losowaniu dziennym i tygodniowym",
+   "prizes": "– 27x konsola Sony PlayStation 5 Slim Digital Edition 825GB E-chassis + dwa kontrolery Dualsense + gra Grand Theft Auto VI (co tydzień 3 nagrody)\n– 177x e-karta podarunkowa MOL o wartości 500 zł (codziennie 3 nagrody)",
+   "prizeCount": 204,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
    "seed": true,
    "dup": "ek:loteria-tankuj-kupuj-i-wygrywaj-mol-move"
   },
@@ -36382,6 +39993,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/swiateczna-loteria-gwiazdka-z-topazem-2026/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/gwiazdka-z-topazem/"
     }
@@ -36646,6 +40261,95 @@
   },
   {
    "cats": [
+    "abc",
+    "delikatesy-centrum",
+    "duzy-ben",
+    "euro-sklep",
+    "groszek",
+    "lewiatan",
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-zimowe-wygrywanie-heineken-desperados-i-birra-moretti-18",
+   "title": "Loteria Zimowe wygrywanie Heineken, Desperados i Birra Moretti (18+)",
+   "org": "Nofsza",
+   "url": "https://www.zimowewygrywanie.pl/",
+   "src": "https://zgarniajto.pl/loteria-zimowe-wygrywanie-heineken-desperados-i-birra-moretti-18/",
+   "platform": "www",
+   "start": "2026-11-23",
+   "end": "2027-01-17",
+   "results": null,
+   "task": "Codziennie między 10:00 a 22:00 średnio co 30 minut do wygrania 50 zł.\n\nLoteria tylko dla osób pełnoletnich\n1. Kup w jednym ze sklepów sieci biorących udział w promocji dowolne piwo spośród marek: Heineken, Desperados lub Birra Moretti w dowolnym wariancie smakowym i opakowaniu i zachowaj dowód zakupu. Lista sieci pod tym adresem.\n2. Zarejestruj dowód zakupu na stronie loterii i odbierz e-zdrapki (ilość zależna od rodzaju zakupionego piwa):\n– za zakup Heineken w butelkach 330 ml / Desperados Mixado / Birra Moretti otrzymasz 5 e-zdrapek\n– za zakup Heineken pozostałe warianty / Desperados pozostałe warianty otrzymasz 1 e-zdrapkę\n3. Zetrzyj wirtualną warstwę ścieralną otrzymanych zdrapek i sprawdź od razu, czy wygrałeś – nagrody padają w godzinach między 10:00 a 22:00 w przedziałąch 30-minutowych",
+   "prizes": "– 1344x nagroda pieniężna w wysokości 50 zł (nagrody natychmiastowe)",
+   "prizeCount": 1344,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:swiateczna-loteria-gwiazdka-z-topazem-2026",
+   "title": "Świąteczna loteria Gwiazdka z Topazem 2026",
+   "org": "Nofsza",
+   "url": "https://loteriatopaz.pl/",
+   "src": "https://zgarniajto.pl/swiateczna-loteria-gwiazdka-z-topazem-2026/",
+   "platform": "www",
+   "start": "2026-11-23",
+   "end": "2027-01-17",
+   "results": null,
+   "task": "Do wygrania od razu ponad 5000 produktów za 1 grosz, doładowania punktowe na karcie klienta, dodatkowe szanse w grze o nagrodę główną, a w finale samochód Cherry Tiggo 4.\n\n1. Zrób dowolne zakupy w Topaz za minimum 50 zł i odbierz w kasie zdrapkę lub wydruk z kodem. Zdrapki/kody otrzymasz za każde pełne 50 zł wydane na zakupy (z wyłączeniem produktów wykluczonych). Ponadto w wybranych sklepach otrzymasz też zdrapki/kody za każde pełne 20 zł wydane na produkty marek partnerskich (szczegóły i lista sklepów objętych promocją partnerów w regulaminie)\n2. Zetrzyj warstwę ścieralną i sprawdź, czy wygrałeś nagrodę natychmiastową\n3. Zarejestruj kod ze zdrapki lub wydruku na stronie loterii, aby wziąć udział w losowaniu nagrody głównej – pamiętaj o zachowaniu kuponu lub wydruku oraz dowodu zakupu",
+   "prizes": "– 1x samochód Cherry Tiggo 4\n– 2000x rabat na zakupy w Topaz o wartości 20 zł (nagrody natychmiastowe)\n– 2000x doładowanie konta lojalnościowego Topaz ilością 1000 punktów (nagrody natychmiastowe)\n– 23000x produkt spożywczy za 1 grosz (nagrody natychmiastowe)\n– 58000x dodatkowe szanse w losowaniu nagrody głównej (nagrody natychmiastowe)",
+   "prizeCount": 4001,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-swiateczna-gwiazdka-z-topazem"
+  },
+  {
+   "cats": [
     "konkursy-literackie",
     "literackie"
    ],
@@ -36896,6 +40600,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/wielka-loteria-lotto/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/wielka-lotto/"
     },
@@ -36945,6 +40653,48 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
+   "seed": true,
+   "dup": "ek:wielka-loteria-lotto-181"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:wielka-loteria-lotto",
+   "title": "Wielka Loteria LOTTO",
+   "org": "Totalizator Sportowy",
+   "url": "https://www.loterialotto.pl/",
+   "src": "https://zgarniajto.pl/wielka-loteria-lotto/",
+   "platform": "www",
+   "start": "2026-12-01",
+   "end": "2027-01-23",
+   "results": null,
+   "task": "Do wygrania milion złotych na mieszkanie, bony Wakacje.pl o wartości 100 000 zł, samochód Toyota Yaris Cross oraz nagrody pieniężne 200, 500 lub 1000 zł, vouchery na gry Lotto oraz dodatkowe szanse i losy\n\n1. Kup w dowolnym punkcie sprzedaży dowolne produkty LOTTO za minimum 15 zł i odbierz kupon promocyjny\n2. Zeskanuj kod QR lub wpisz kod z kuponu na stronie loterii, i sprawdź od razu czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w najbliższym losowaniu samochodu, losowaniu w grze o bony wakacje.pl oraz losowaniu finałowym w grze o mieszkanie",
+   "prizes": "– 1x nagroda pieniężna w wysokości 1 000 000 zł z przeznaczeniem na zakup mieszkania lub spłatę kredytu hipotecznego\n– 2x voucher Wakacje.pl o wartości 100 000 zł\n– 1x samochód Toyota Yaris Cross Active 1.5 Hybrid Dynamic Force FWD116 KMe-CVT w kolorze Pure White + nagroda pieniężna w wysokości 4000 zł z przeznaczeniem na zakup ubezpieczenia OC\n– 200x nagroda pieniężna w wysokości 1000 zł\n– 400x nagroda pieniężna w wysokości 500 zł\n– 4001x nagroda pieniężna w wysokości 200 zł\n– 250000x voucher na dwa Zakłady proste gry liczbowej Lotto metodą chybił trafił o wartości 10 zł\n– 17328249x dodatkowa szansa w losowaniu lub losowaniach\n– 2166155x dodatkowy los",
+   "prizeCount": 4605,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
    "seed": true,
    "dup": "ek:wielka-loteria-lotto-181"
   },
@@ -37234,7 +40984,55 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
-   "seed": true
+   "seed": true,
+   "dup": "zg:loteria-inpost-2026-ruszaj-tropem-nagrod"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-inpost-2026-ruszaj-tropem-nagrod",
+   "title": "Loteria InPost 2026 – Ruszaj tropem nagród",
+   "org": "Unique One",
+   "url": "https://inpost.pl/aktualnosci-dolacz-do-loterii-inpost-i-graj-o-nagrody",
+   "src": "https://zgarniajto.pl/loteria-inpost-2026-ruszaj-tropem-nagrod/",
+   "platform": "www",
+   "start": "2026-10-21",
+   "end": "2027-01-28",
+   "results": null,
+   "task": "Do wygrania ponad 10 milionów nagród natychmiastowych – nagrody rzeczowe, vouchery i kody na usługi InPost, a w losowaniach aż 10 samochodów Mini Cooper C.\n\n1. Zgłoś się do loterii, dokonując rejestracji i akceptacji warunków w aplikacji mobilnej InPost\n2. Aby grać o samochód, rób zakupy z Von Halskim w apce InPost, i otwieraj InBoxy po pierwszym zakupie z Von Halskim, aby zdobyć dodatkowe losy (każdy nabyty InBox po pierwszym zakupie z Von Halskim daje dodatkowy los w losowaniu samochodów)\n3. Aby grać o nagrody natychmiastowe, otwieraj InBoxy za 100 InCoinów w apce InPost, i sprawdzaj od razu, czy wygrałeś",
+   "prizes": "– 10x samochód Mini Cooper C (po 1 nagrodzie na każde losowanie)\n– 1x pobyt w Apartamencie Golden z prywatnym jacuzzi w Termach Warmińskich\n– 1x Pobyt rodzinny 2+1 w pokoju Standard w Termach Warmińskich\n– 1x Pobyt rodzinny 2+1 w pokoju De-Lux w Termach Warmińskich\n– 2x voucher na zakupy w Hoomla o wartości 5000 zł\n– 2x zegarek sportowy Garmin Forerunner 970 Carbon Grey\n– 2x zegarek sportowy Garmin Forerunner 570 42 mm Cloud Blue\n– 2x zegarek sportowy Garmin Forerunner 570 47 mm Slate Grey\n– 3x voucher 2 500 zł na pobyt w Termy Karkonosze Resort & Spa\n– 3x voucher 2 500 zł na pobyt w Szczawnica Park Resort & Spa\n– 4x zegarek sportowy Garmin Forerunner 70 Black\n– 5x bon o wartości 5000 zł na zakupy ze stylistą + dostęp do Answear Club Premium\n– 5x automatyczny ekspres do kawy KitchenAid KF4 Porcelain\n– 5x Mikser planetarny KitchenAid Artisan 5/195 Spearmint\n– 5x voucher 1 000 zł na wynajem samochodów w aplikacji Traficar\n– 6x voucher eSky.pl o wartości 20 000 zł\n– 6x dostęp 6-miesięczny do planowania diety i treningu z planem Respo MAX\n– 6x dostęp 6-miesięczny do planowania diety i treningu z planem Respo PRO\n– 6x całodzienny bilet rodzinny 2+2 do Strefy Wodnej Term Warmińskich\n– 10x voucher 1 000 zł na zakupy w ANIA KRUK\n– 10x zniżka 500 zł na oferty w Katalogu Marzeń\n– 10x voucher 500 zł na zakupy w House\n– 15x rok za darmo w Audioteka Klub!\n– 20x szczoteczka soniczna Philips Sonicare DiamondClean 9900 Prestige\n– 25x voucher 200 zł na zakupy w Homla\n– 30x podwójna Karta Roczna Platinum do Parku Rozrywki Majaland\n– 30x dwuosobowe zaproszenie na RestaurantWeek\n– 30x pistolet do masażu Medivon ViPrime\n– 30x elektryczna bańka antycellulitowa Medivon Halley\n– 40x bezprzewodowy kołnierz masujący Shiatsu Medivon Puffy\n– 100x rok dostępu do planu Fitatu® Premium+AI\n– 100x elektryczna maszynka do golenia Philips OneBlade Intimate\n– 250x voucher 100 zł na zakupy w Health Labs Care\n– 300x voucher 100 zł do wydania na stacjach z kartą BPme\n– 300x voucher 50 zł na przejazdy z…",
+   "prizeCount": 1375,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "also": [
+    {
+     "site": "fk",
+     "src": "https://fajnekonkursy.pl/loterie/inpost-tropem-nagrod/"
+    }
+   ]
   },
   {
    "cats": [
@@ -37998,6 +41796,47 @@
   },
   {
    "cats": [
+    "promocyjne",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:konkurs-loyd",
+   "title": "Konkurs LOYD",
+   "org": "Smolar",
+   "url": "https://www.konkursloyd.pl/",
+   "src": "https://zgarniajto.pl/konkurs-loyd/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2027-02-02",
+   "results": null,
+   "task": "Do wygrania nagrody pieniężne o wartości 200, 1000 lub 10 000 zł oraz zestawy herbat LOYD.\n\n1. Kup w dowolnym sklepie dowolną herbatę LOYD i zachowaj paragon\n2. Dokończ zdanie: Moja chwila staje się magiczna, gdy…, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 3x nagroda pieniężna w wysokości 10 000 zł\n– 8x nagroda pieniężna w wysokości 1 000 zł\n– 50x nagroda pieniężna w wysokości 200 zł\n– 100x zestaw herbat LOYD",
+   "prizeCount": 161,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true
+  },
+  {
+   "cats": [
     "konkursy-social-media",
     "konkursy-instagram"
    ],
@@ -38449,6 +42288,47 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
+   "seed": true
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-kucharek",
+   "title": "Loteria Kucharek",
+   "org": "Fortuna PS",
+   "url": "https://loteria-kucharek.pl/",
+   "src": "https://zgarniajto.pl/loteria-kucharek/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2027-02-14",
+   "results": null,
+   "task": "Codziennie do wygrania 10 nagród natychmiastowych po 100 zł, co tydzień 10 nagród po 1000 zł, a w finale 100 000 zł\n\n1. Kup w dowolnym sklepie dowolny produkt marki Kucharek i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i sprawdź od razu, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w najbliższym losowaniu nagrody tygodniowej",
+   "prizes": "– 1x nagroda pieniężna w wysokości 100 000 zł\n– 150x nagroda pieniężna w wysokości 1 000 zł (co tydzień 10 nagród)\n– 1050x nagroda pieniężna w wysokości 100 zł (codziennie 10 nagród natychmiastowych)",
+   "prizeCount": 1201,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
    "seed": true
   },
   {
@@ -39252,6 +43132,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-lidl-opinie-2026/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/lidl-edycja-nr-9/"
     }
@@ -39296,6 +43180,10 @@
    "fetchedAt": "2026-12-01",
    "site": "ek",
    "also": [
+    {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-melitta-originals/"
+    },
     {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/melitta-originals-2026/"
@@ -39564,6 +43452,91 @@
    "site": "fk",
    "seed": true,
    "dup": "ek:vi-ogolnopolski-konkurs-poetycki-o-jablko-damiany1"
+  },
+  {
+   "cats": [
+    "lidl",
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-lidl-opinie-2026",
+   "title": "Loteria Lidl Opinie 2026",
+   "org": "Smolar",
+   "url": "https://www.lidl.pl/c/ankieta-twoja-opinia/s10008609",
+   "src": "https://zgarniajto.pl/loteria-lidl-opinie-2026/",
+   "platform": "www",
+   "start": "2026-03-01",
+   "end": "2027-02-28",
+   "results": null,
+   "task": "Co tydzień do wygrania 10 kart podarunkowych o wartości 100 zł, a co miesiąc karta podarunkowa o wartości 5000 zł!\n\n1. Zrób dowolne zakupy w Lidlu i zachowaj paragon\n2. Wypełnij ankietę zakupową, rejestrując paragon na stronie loterii",
+   "prizes": "– 12x elektroniczna karta podarunkowa Lidl o wartości 5000 zł (co miesiąc 1 nagroda)\n– 520x elektroniczna karta podarunkowa Lidl o wartości 100 zł (co tydzień 10 nagród)",
+   "prizeCount": 532,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-lidl-edycja-9-twoja-opinia1"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-melitta-originals",
+   "title": "Loteria Melitta Originals",
+   "org": "Smolar",
+   "url": "https://promocja.melitta.pl/",
+   "src": "https://zgarniajto.pl/loteria-melitta-originals/",
+   "platform": "www",
+   "start": "2026-09-29",
+   "end": "2027-02-28",
+   "results": null,
+   "task": "Do wygrania od razu zestawy dwóch kubków Melitta i kilogramowe opakowania kawy, co miesiąc ekspres Melitta oraz koszulki i piłki Real Madryt, a w finale wyjazd do Hiszpanii dla dwóch osób i bilety na mecz Real Madryt\n\n1. Kup w dowolnym sklepie dowolną kawę Melitta Originals i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i sprawdź od razu czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w najbliższym losowaniu nagród miesięcznych oraz losowaniu finałowym",
+   "prizes": "– 1x voucher na wyjazd do Hiszpanii dla dwóch osób wraz z biletami na mecz piłkarski z udziałem Real Madryt CF z noclegiem i przelotem\n– 5x ekspres do kawy Melitta Barista SE (co miesiąc 1 nagroda)\n– 5x koszulka Real Madryt (co miesiąc 1 nagroda)\n– 5x piłka Real Madryt (co miesiąc 1 nagroda)\n– 500x kawa Melitta Originals 1kg (nagrody natychmiastowe)\n– 150x zestaw dwóch kubków (nagrody natychmiastowe)",
+   "prizeCount": 666,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-melitta-originals2"
   },
   {
    "cats": [
@@ -40069,6 +44042,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/wielka-loteria-dawtona/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/wielka-dawtona/"
     },
@@ -40118,6 +44095,48 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
+   "seed": true,
+   "dup": "ek:wielka-loteria-dawtona"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:wielka-loteria-dawtona",
+   "title": "Wielka loteria Dawtona",
+   "org": "Smolar",
+   "url": "https://loteriadawtona.pl/",
+   "src": "https://zgarniajto.pl/wielka-loteria-dawtona/",
+   "platform": "www",
+   "start": "2026-11-16",
+   "end": "2027-03-28",
+   "results": null,
+   "task": "Codziennie do wygrania od razu 1000 zł, co tydzień 5000 zł, a co miesiąc 20 000 zł\n\n1. W okresie trwania loterii, kup w dowolnym sklepie trzy dowolne produkty Dawtona i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i sprawdź od razu, czy wygrałeś nagrodę natychmiastową\n3. Każde prawidłowe zgłoszenie weźmie udział w najbliższym losowaniu nagrody tygodniowej oraz najbliższym losowaniu nagrody miesięcznej",
+   "prizes": "– 5x nagroda pieniężna w wysokości 20 000 zł (co miesiąc 1 nagroda)\n– 19x nagroda pieniężna w wysokości 5 000 zł (co tydzień 1 nagroda)\n– 133x nagroda pieniężna w wysokości 1 000 zł (codziennie 1 nagroda natychmiastowa)",
+   "prizeCount": 157,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
    "seed": true,
    "dup": "ek:wielka-loteria-dawtona"
   },
@@ -40367,6 +44386,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-kasia-i-kitchenaid/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/kasia-2026-2027/"
     },
@@ -40416,6 +44439,48 @@
    "seenAt": "2026-12-02",
    "fetchedAt": "2026-12-02",
    "site": "fk",
+   "seed": true,
+   "dup": "ek:loteria-kasia-202620271"
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-kasia-i-kitchenaid",
+   "title": "Loteria Kasia i KitchenAid",
+   "org": "Smolar",
+   "url": "https://www.mojeciasto.pl/loteria",
+   "src": "https://zgarniajto.pl/loteria-kasia-i-kitchenaid/",
+   "platform": "www",
+   "start": "2026-10-01",
+   "end": "2027-03-31",
+   "results": null,
+   "task": "Co tydzień do wygrania KitchenAid.\n\n1. Kup w dowolnym sklepie minimum dwa dowolne produkty Kasia: Kasia margaryna i/lub Kasia Crema i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii",
+   "prizes": "– 26x mikser planetarny KitchenAid (co tydzień 1 nagroda)",
+   "prizeCount": 26,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
    "seed": true,
    "dup": "ek:loteria-kasia-202620271"
   },
@@ -40744,6 +44809,10 @@
    "site": "ek",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/loteria-actimel-x-minecraft/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/actimel-minecraft/"
     }
@@ -40877,6 +44946,48 @@
      "src": "https://aktualnekonkursy.pl/ad/konkursy-fotograficzne,8/x-miedzynarodowe-biennale-fotografii-szkol-plastycznych,24875"
     }
    ]
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:loteria-actimel-x-minecraft",
+   "title": "Loteria Actimel x Minecraft",
+   "org": "NAV agency",
+   "url": "https://loteriaactimel.pl/",
+   "src": "https://zgarniajto.pl/loteria-actimel-x-minecraft/",
+   "platform": "www",
+   "start": "2026-11-02",
+   "end": "2027-04-30",
+   "results": null,
+   "task": "Do wygrania od razu maskotki Minecraft, co tydzień pad do konsoli Xbox, a w finale czteroosobowe wycieczki na Minecraft Experience w Danii\n\n1. Kup w dowolnym sklepie dowolne opakowanie Actimel i zachowaj dowód zakupu\n2. Zarejestruj dowód zakupu na stronie loterii, i od razu sprawdź, czy wygrałeś\n3. Każde prawidłowe zgłoszenie weźmie udział w najbliższym losowaniu nagrody tygodniowej oraz losowaniu finałowym",
+   "prizes": "– 6x wycieczka dla 4 osób na Minecraft Experience w Danii\n– 26x pad do konsoli Xbox (co tydzień 1 nagroda)\n– 2000x maskotka Minecraft (nagrody natychmiastowe)",
+   "prizeCount": 2032,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "ek:loteria-actimel-minecraft-wygraj-wycieczke-do-minecraft-experience1"
   },
   {
    "cats": [
@@ -41047,10 +45158,56 @@
    "site": "web",
    "also": [
     {
+     "site": "zg",
+     "src": "https://zgarniajto.pl/babelkowa-loteria-sodastream-3/"
+    },
+    {
      "site": "fk",
      "src": "https://fajnekonkursy.pl/loterie/babelkowa-sodastream/"
     }
    ]
+  },
+  {
+   "cats": [
+    "loterie",
+    "konkursy-promocyjne"
+   ],
+   "id": "zg:babelkowa-loteria-sodastream-3",
+   "title": "Bąbelkowa loteria Sodastream",
+   "org": "Smolar",
+   "url": "https://www.loteriasodastream.pl/",
+   "src": "https://zgarniajto.pl/babelkowa-loteria-sodastream-3/",
+   "platform": "www",
+   "start": "2026-11-16",
+   "end": "2027-05-15",
+   "results": null,
+   "task": "Do wygrania od razu butelki Sodastream oraz syropy smakowe, co dwa tygodnie saturator SodaStream, co miesiąc 3000 zł, a w finale 30 000 zł.\n\n1. Kup w Lidlu opakowanie Aviko Airfryer Super Crunch Zig Zag 600 g i zachowaj dowód zakupu\n2. Odpowiedz na pytanie: Który z produktów z asortymentu Lidl będzie idealnie pasował do nowych frytek Airfryer Super Crunch Zig Zag i dlaczego?, wypełniając formularz na stronie konkursowej",
+   "prizes": "– 1x nagroda pieniężna w wysokości 30 000 zł\n– 6x nagroda pieniężna w wysokości 3 000 zł (co miesiąc 1 nagroda)\n– 13x saturator Sodastream Fresh™ (co dwa tygodnie 1 nagroda)\n– 50x butelka termiczna Sodastream Fizz&Go (nagrody natychmiastowe)\n– 300x dwupak butelek Sodastream Fuse (nagrody natychmiastowe)\n– 350x butelka Sodastream z kolekcji My Only Bottle 0,5l (nagrody natychmiastowe)\n– 200x syrop smakowy Pepsi Sodastream (nagrody natychmiastowe)\n– 600x syrop smakowy Sodastream (nagrody natychmiastowe)",
+   "prizeCount": 1520,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-02",
+   "seenAt": "2026-12-02",
+   "fetchedAt": "2026-12-02",
+   "site": "zg",
+   "seed": true,
+   "dup": "web:sodastream-babelkowa-loteria"
   },
   {
    "cats": [
@@ -41312,6 +45469,8 @@
   "wygraj-z-festiwalem-kawy-tchibo": "2026-10-31",
   "xxi-rypinski-album-poetycki": "2026-10-01",
   "xxx-ogolnopolski-przeglad-fotograficzny-ponidzie1": "2026-11-15",
+  "zg:konkurs-brainer-zmien-smak-w-tytul-piosenki": "2026-11-02",
+  "zg:konkurs-wakacje-z-marka-kupiec": "2026-09-04",
   "zubrrrowka-zimowy-konkurs-zabka-18": "2026-11-12"
  }
 }
