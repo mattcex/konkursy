@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-16T01:21:45.089Z",
+ "updatedAt": "2026-12-16T16:02:19.657Z",
  "since": "2026-11-20",
  "source": "e-konkursy.info + data/curated.json + Instagram (Apify)",
  "igFetchedAt": "2026-12-16",
- "count": 1020,
+ "count": 1030,
  "contests": [
   {
    "cats": [
@@ -6920,7 +6920,7 @@
    "commentsAt": null,
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-16",
-   "fetchedAt": "2026-12-11"
+   "fetchedAt": "2026-12-16"
   },
   {
    "cats": [
@@ -7345,7 +7345,7 @@
    "commentsAt": null,
    "firstSeen": "2026-11-21",
    "seenAt": "2026-12-16",
-   "fetchedAt": "2026-12-11"
+   "fetchedAt": "2026-12-16"
   },
   {
    "cats": [
@@ -9358,7 +9358,7 @@
    "commentsAt": null,
    "firstSeen": "2026-11-25",
    "seenAt": "2026-12-16",
-   "fetchedAt": "2026-12-10"
+   "fetchedAt": "2026-12-16"
   },
   {
    "cats": [
@@ -12734,7 +12734,7 @@
   },
   {
    "cats": [
-    "konkursy-aktualne"
+    "konkursy-zakonczone"
    ],
    "id": "ek:wygraj-pakiety-ksiazek-wydawnictwa-marginesy-na-15-lat-booklipspl",
    "title": "Wygraj pakiety książek Wydawnictwa Marginesy na 15 lat Booklips.pl",
@@ -12767,8 +12767,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-06",
-   "fetchedAt": "2026-12-02"
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
   },
   {
    "cats": [
@@ -23510,6 +23510,45 @@
   },
   {
    "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:wygraj-darmowa-wyprawe-na-floryde-dla-2-osob",
+   "title": "Wygraj darmową wyprawę na Florydę dla 2 osób",
+   "org": "American Travel Sp. z o. o.",
+   "url": "https://www.facebook.com/odkryjameryke/posts/pfbid01Aja2bA6xXRAA1adU6FkSJomA9zgff2PPVXkEfLszgRsbEfoJpKmeGXYs4y8jxGPl",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-darmowa-wyprawe-na-floryde-dla-2-osob",
+   "platform": "facebook",
+   "start": "2026-12-06",
+   "end": "2026-12-16",
+   "results": "2026-12-20",
+   "task": "Polub profil, zaakceptuj regulamin i odpowiedz na pytanie CZEMU CHCESZ Z NAMI POLECIEĆ NA FLORYDĘ?\n\nNasza komisja wybierze 8 finalistów spośród zgłoszeń. W Wielkim Finale spotkają się w quizie online o Stanach Zjednoczonych i powalczą o wyjazd.\n\n• 6 grudnia – start przyjmowania zgłoszeń\n• 16 grudnia – koniec przyjmowania zgłoszeń o 23:59\n• 17 grudnia o godzinie 20:00 na Fejsie – ogłoszenie finalistów\n• 20 grudnia o godzinie 20:00 na Fejsie – WIELKI FINAŁ",
+   "prizes": "Nagroda główna to wycieczka na Florydę dla 2 osób w terminie 26.01.2027 - 04.02.2027. W przypadku wygranej dodatkowo przyznana zostanie nagroda pieniężna na pokrycie podatku dochodowego.",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
+   "cats": [
     "konkursy-social-media"
    ],
    "id": "ek:wygraj-smartwatch-hama-8900",
@@ -25614,6 +25653,196 @@
    "fetchedAt": "2026-12-14"
   },
   {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:krakow-wygraj-bilety-do-klubu-studio-na-koncert-tsa-lub-darii-ze-slaska",
+   "title": "Kraków: Wygraj bilety do klubu Studio na koncert TSA lub Darii ze Śląska",
+   "org": "krakow.pl",
+   "url": "https://krakow.pl/informacje/350242,1342,komunikat,wygraj_bilety_do_klubu_studio_.html",
+   "src": "https://www.e-konkursy.info/konkurs/krakow-wygraj-bilety-do-klubu-studio-na-koncert-tsa-lub-darii-ze-slaska",
+   "platform": "www",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "results": null,
+   "task": "Odpowiedzi ślijcie na adres: konkurs.mk@um.krakow.pl do piątku, 18 grudnia, do godz. 9.00. Do zgłoszenia należy dopisać formułę: „Akceptuję regulamin konkursu oraz zapoznałem / zapoznałam się z Obowiązkiem Administratora o przetwarzaniu danych osobowych”. W tytule dopiszcie DREAMTEAM.",
+   "prizes": "wejściówki",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Kraków",
+   "local": true,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:krakow-wygraj-bilety-do-klubu-zascianek-koncert-eabs",
+   "title": "Kraków: Wygraj bilety do klubu Zaścianek! koncert EABS",
+   "org": "krakow.pl",
+   "url": "https://krakow.pl/informacje/350257,1342,komunikat,wygraj_bilety_do_klubu_zascianek_.html",
+   "src": "https://www.e-konkursy.info/konkurs/krakow-wygraj-bilety-do-klubu-zascianek-koncert-eabs",
+   "platform": "www",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "results": null,
+   "task": "Wystarczy, że odpowiecie na pytanie:\nCzy jest jakiś gatunek muzyczny, którego kiedyś nie lubiłeś / nie lubiłaś, a dziś chętnie słuchasz?\nCo się zmieniło? Odpowiedzi ślijcie na adres: konkurs.mk@um.krakow.pl do piątku, 18 grudnia, do godz. 9.00. Do zgłoszenia należy dopisać formułę: „Akceptuję regulamin konkursu oraz zapoznałem / zapoznałam się z Obowiązkiem Administratora o przetwarzaniu danych osobowych”. W tytule dopiszcie EABS",
+   "prizes": "wejściówki",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Kraków",
+   "local": true,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:krakow-wygraj-bilety-do-klubu-zascianek-koncert-jelonek-do-godz-900",
+   "title": "Kraków: Wygraj bilety do klubu Zaścianek! koncert Jelonek! do godz. 9:00",
+   "org": "krakow.pl",
+   "url": "https://krakow.pl/informacje/350257,1342,komunikat,wygraj_bilety_do_klubu_zascianek_.html",
+   "src": "https://www.e-konkursy.info/konkurs/krakow-wygraj-bilety-do-klubu-zascianek-koncert-jelonek-do-godz-900",
+   "platform": "www",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "results": null,
+   "task": "Wystarczy, że odpowiecie na pytanie:\nJak wyglądałyby Twoje wymarzone święta w rytmie rocka?\n\nOdpowiedzi ślijcie na adres: konkurs.mk@um.krakow.pl do piątku, 18 grudnia, do godz. 9.00. Do zgłoszenia należy dopisać formułę: „Akceptuję regulamin konkursu oraz zapoznałem / zapoznałam się z Obowiązkiem Administratora o przetwarzaniu danych osobowych”. W tytule dopiszcie JELONEK.",
+   "prizes": "wejściówki",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Kraków",
+   "local": true,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:krakow-wygraj-bilety-do-teatru-groteska-na-spektakl-ja-balwan",
+   "title": "Kraków: Wygraj bilety do Teatru Groteska na spektakl \"Ja, Bałwan\"",
+   "org": "krakow.pl",
+   "url": "https://krakow.pl/informacje/350230,1342,komunikat,wygraj_bilety_do_teatru_groteska_.html",
+   "src": "https://www.e-konkursy.info/konkurs/krakow-wygraj-bilety-do-teatru-groteska-na-spektakl-ja-balwan",
+   "platform": "www",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "results": null,
+   "task": "Wystarczy, że odpowiecie na pytanie:\nGdybyś mógł / mogła zaprzyjaźnić się z dowolnym bohaterem z bajki, kto by to był i dlaczego?\n\nOdpowiedzi ślijcie na adres: konkurs.mk@um.krakow.pl do piątku, 18 grudnia, do godz. 9.00. Do zgłoszenia należy dopisać formułę: „Akceptuję regulamin konkursu oraz zapoznałem / zapoznałam się z Obowiązkiem Administratora o przetwarzaniu danych osobowych”. W tytule dopiszcie BAŁWAN.",
+   "prizes": "podwójne zaproszenie na spektakl \"Ja, Bałwan\" w Teatrze Groteska",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Kraków",
+   "local": true,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:wygraj-bilety-do-klubu-studio-koncert-daria-ze-slaska-do-godz-900",
+   "title": "Wygraj bilety do klubu Studio! koncert Daria ze Śląska! do godz. 9:00",
+   "org": "krakow.pl",
+   "url": "https://krakow.pl/informacje/350242,1342,komunikat,wygraj_bilety_do_klubu_studio_.html",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-bilety-do-klubu-studio-koncert-daria-ze-slaska-do-godz-900",
+   "platform": "www",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "results": null,
+   "task": "Wystarczy, że odpowiecie na pytanie: dlaczego to właśnie Ty powinieneś / powinnaś wygrać?\nOdpowiedzi ślijcie na adres: konkurs.mk@um.krakow.pl do piątku, 18 grudnia, do godz. 9.00. Do zgłoszenia należy dopisać formułę: „Akceptuję regulamin konkursu oraz zapoznałem / zapoznałam się z Obowiązkiem Administratora o przetwarzaniu danych osobowych”. W tytule dopiszcie DARIA.",
+   "prizes": "wejściówki",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": true,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
    "cats": [],
    "id": "ig:Dg-GbpKCS3X",
    "title": "Rozdanie @paulinaanstazja: Niech świąteczna magia trafi również do Was!",
@@ -27580,6 +27809,44 @@
   },
   {
    "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:krakow-wygraj-ksiazki-wydawnictwa-albatros-do-godz-2000",
+   "title": "Kraków: Wygraj książki wydawnictwa Albatros! do godz. 20:00",
+   "org": "krakow.pl",
+   "url": "https://krakow.pl/informacje/350272,1342,komunikat,wygraj_ksiazki_wydawnictwa_albatros_.html",
+   "src": "https://www.e-konkursy.info/konkurs/krakow-wygraj-ksiazki-wydawnictwa-albatros-do-godz-2000",
+   "platform": "www",
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "results": null,
+   "task": "Wystarczy, że odpowiecie na pytanie:\nGdybyś mógł / mogła zmienić zakończenie dowolnej znanej baśni, którą historię byś wybrał / wybrała i jak zakończyłaby się po Twojemu?\nOdpowiedzi ślijcie na adres: konkurs.mk@um.krakow.pl do niedzieli, 20 grudnia, do godz. 20.00. Do zgłoszenia należy dopisać formułę: „Akceptuję regulamin konkursu oraz zapoznałem się z Obowiązkiem Administratora o przetwarzaniu danych osobowych”. W tytule maila napiszcie: GRIMM. Zwycięzców o nagrodzie poinformujemy indywidualnie. Książkę odbierzecie osobiście, w Urzędzie Miasta Krakowa.",
+   "prizes": "książka",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Kraków",
+   "local": true,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
+   "cats": [
     "konkursy-promocyjne"
    ],
    "id": "ek:loteria-kup-produkt-blackdecker-i-wygraj-wakacje-marzen-dla-calej-rodziny",
@@ -27772,6 +28039,44 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-30",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
+   "id": "ek:wygraj-pakiet-ksiazek-z-serii-dlugi-londyn-alana-moore",
+   "title": "Wygraj pakiet książek z serii \"Długi Londyn\" Alana Moore",
+   "org": "booklips.pl",
+   "url": "https://booklips.pl/konkursy/ksiazkowe/15-lat-booklips-pl-do-wygrania-pakiety-ksiazek-z-serii-dlugi-londyn-alana-moorea/",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-pakiet-ksiazek-z-serii-dlugi-londyn-alana-moore",
+   "platform": "www",
+   "start": "2026-12-15",
+   "end": "2026-12-20",
+   "results": null,
+   "task": "Podaj również datę publikacji i nazwę czasopisma.\nOdpowiedzi przesyłajcie na adres mailowy redakcji: konkursy.booklips@gmail.com z dopiskiem w temacie „Książki Alana Moore’a na 15-lecie Booklips.pl”.",
+   "prizes": "3x pakiet 2 książek z serii „Długi Londyn” Alana Moore’a (tom 1: „Wielkie Kiedy”, tom 2: „Słyszę nowy świat”)",
+   "prizeCount": 3,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
    "seenAt": "2026-12-16",
    "fetchedAt": "2026-12-16"
   },
@@ -29720,6 +30025,44 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-10",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:konkurs-swietuj-z-milka-zabka",
+   "title": "Konkurs \"Świętuj z Milką\" Żabka",
+   "org": "Smolar Agencja Promocyjno – Reklamowa Sp. z o. o.",
+   "url": "https://www.milka-zabka.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-swietuj-z-milka-zabka",
+   "platform": "www",
+   "start": "2026-12-16",
+   "end": "2026-12-22",
+   "results": null,
+   "task": "UWAGA: zakupu produktów promocyjnych należy dokonać w terminie od 16/12 do 22/12, a zgłoszenia od 16/12 do 24/12.\nKup 2 czekolady Milka z użyciem aplikacji Żappka.\nPobierz kod z aplikacji i dokonaj zgłoszenia na stronie konkursowej poprzez wykonania zadania: opisz swoją ulubioną świąteczną tradycję.",
+   "prizes": "• 9x 5.000 zł (codziennie x 1)\n• 90x sweter Pan tu nie stał ( codziennie 10 sztuk)",
+   "prizeCount": 99,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
    "seenAt": "2026-12-16",
    "fetchedAt": "2026-12-16"
   },
@@ -31920,6 +32263,44 @@
    "firstSeen": "2026-11-30",
    "seenAt": "2026-12-04",
    "fetchedAt": "2026-11-30"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:loteria-odpal-swiateczne-odliczanie-z-coca-cola-zabka",
+   "title": "Loteria \"Odpal świąteczne odliczanie z Coca-Cola\" Żabka",
+   "org": "Albedo Marketing Sp. z o. o.",
+   "url": "https://www.coca-cola.com/pl/pl/offerings/zabka",
+   "src": "https://www.e-konkursy.info/konkurs/loteria-odpal-swiateczne-odliczanie-z-coca-cola-zabka",
+   "platform": "www",
+   "start": "2026-12-16",
+   "end": "2026-12-25",
+   "results": null,
+   "task": "• Kup min. 2 produkty promocyjne na jednym paragonie i przed płatnością zeskanuj aplikację Żappka (2 produkty = 1 kod; wielokrotność = odpowiednia liczba kodów)\n• Odbierz 8-znakowy kod w aplikacji Żappka (zakładka „Twoje kupony i nagrody”)\n• Zaloguj się na konto Coca-Cola i zarejestruj kod w formularzu na stronie loterii (każdy kod zgłaszasz osobno, zachowując wielkość liter; 1 uczestnik = 1 adres e-mail)\n• Dodatkowe info: Jedna osoba może wygrać maks. 1 nagrodę natychmiastową oraz nagrodę główną. Zwycięski los w bramce nie bierze udziału w losowaniu finałowym.",
+   "prizes": "Nagroda główna (losowanie 07.01.2027):\n\n• 1x 40 000 zł (+ 4 444 zł na podatek)\n​Nagrody natychmiastowe (457 bramek czasowych):\n\n• ​3x Apple iPhone 18 Pro 256 GB Burgund (+ 700 zł na podatek)\n• ​3x konsola Valve Steam Deck OLED 512 GB (+ 467 zł na podatek)\n• ​15x świąteczna figura „Disco Snowman” (+ 287 zł na podatek)\n• ​3x suszarko-lokówka Dyson Airwrap i.d. Straight+Wavy\n• ​3x pierścień Samsung Galaxy Ring (46 mm)\n• ​30x gogle narciarskie Coca-Cola\n• ​100x świąteczne etui na iPhone 18 Pro marki Burga\n• ​20x e-voucher Sephora o wartości 200 zł\n• ​30x koc świąteczny Coca-Cola\n• ​250x e-bon Żabka o wartości 10 zł",
+   "prizeCount": 1,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-16",
+   "seenAt": "2026-12-16",
+   "fetchedAt": "2026-12-16"
   },
   {
    "cats": [],
