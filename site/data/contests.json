@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-22T12:47:29.393Z",
+ "updatedAt": "2026-12-23T12:24:07.345Z",
  "since": "2026-11-20",
  "source": "e-konkursy.info + data/curated.json + Instagram (Apify)",
- "igFetchedAt": "2026-12-22",
- "count": 1079,
+ "igFetchedAt": "2026-12-23",
+ "count": 1074,
  "contests": [
   {
    "cats": [
@@ -40,7 +40,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -729,7 +729,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -2710,7 +2710,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -3628,7 +3628,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -4793,7 +4793,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -4832,7 +4832,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -4871,7 +4871,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -5297,7 +5297,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -5797,7 +5797,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -5993,7 +5993,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -6111,7 +6111,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -6151,7 +6151,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -6919,7 +6919,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -7266,7 +7266,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -7305,7 +7305,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -7344,7 +7344,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -7501,7 +7501,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -8273,8 +8273,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-23",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -8351,7 +8351,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -8662,7 +8662,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -9357,7 +9357,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -10402,8 +10402,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-28",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -10440,7 +10440,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -10595,7 +10595,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -10825,7 +10825,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -11332,7 +11332,7 @@
    "comments": 77,
    "commentsAt": "2026-11-21",
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21",
    "answers": [
     "Listopad 2006, Stary Rynek. Stoję w tłumie z zadartą głową, tata trzyma mnie za rękę, a punktualnie w południe koziołki wychodzą z wieży i zaczynają się trykać – i nie mam wątpliwości, że robią to tylko dla mnie 😄 Potem rogal świętomarciński dzielony na pół, lukier na rękawie kurtki i uśmiech, którego nie da się zetrzeć do wieczora. Minęło 20 lat, a kiedy słyszę hejnał z ratusza, uśmiecham się dokładnie tak samo – tylko zęby mam już własne, a nie mleczne 😁",
@@ -11840,7 +11840,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -13191,7 +13191,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -14035,8 +14035,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-16",
-   "fetchedAt": "2026-12-16"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -15807,8 +15807,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -16117,7 +16117,7 @@
    "comments": 3,
    "commentsAt": "2026-11-26",
    "firstSeen": "2026-11-26",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -16156,7 +16156,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -16387,7 +16387,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-30",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -16468,7 +16468,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -17587,7 +17587,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -17974,7 +17974,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-06",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -18401,565 +18401,6 @@
    "fetchedAt": "2026-12-13"
   },
   {
-   "cats": [],
-   "id": "ig:DgawXQ9oxRH",
-   "title": "Rozdanie @nika.januszkiewicz: Co musisz zrobić by wygrać?",
-   "org": "@nika.januszkiewicz",
-   "url": "https://www.instagram.com/p/DgawXQ9oxRH/",
-   "src": "https://www.instagram.com/p/DgawXQ9oxRH/",
-   "platform": "instagram",
-   "start": "2026-12-01",
-   "end": "2026-12-15",
-   "results": null,
-   "task": "świąteczne ROZDANIE o wartości prawie 500zł!\n\nCo musisz zrobić by wygrać?\n1. Oznacz 2 osoby w komentarzu, z którymi podzieliłbyś się tą paczką\n2. Polub i zapisz ten post\n3. Obserwuj mój profil\n\ni co ważne... Zwiększ swoje szanse poprzez aktywność na moich socialach\n\nRozdanie trwa do 14.12, a 15.12 pojawią się wyniki na moim instastory 🏻\n\nPowodzenia\n\n#rozdanie #wygraj #wygrajnagrody #swieta #swiatecznerozdamie giveaway",
-   "prizes": "• Co musisz zrobić by wygrać?",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 2
-   },
-   "comments": 322,
-   "commentsAt": "2026-12-10",
-   "origin": "ig",
-   "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-10",
-   "fetchedAt": "2026-12-02"
-  },
-  {
-   "cats": [],
-   "id": "ig:DghRHp0CI1h",
-   "title": "Rozdanie @aura.by.mom: M.in. mój ulubiony zestaw Rituals",
-   "org": "@aura.by.mom",
-   "url": "https://www.instagram.com/p/DghRHp0CI1h/",
-   "src": "https://www.instagram.com/p/DghRHp0CI1h/",
-   "platform": "instagram",
-   "start": "2026-12-04",
-   "end": "2026-12-15",
-   "results": "2026-12-16",
-   "task": "ŚWIĄTECZNE ROZDANIE!\n\nZ okazji zbliżających się Świąt przygotowałam dla Was małą niespodziankę! Chcę podzielić się odrobiną świątecznej radości, dlatego zapraszam Was do udziału w rozdaniu!\n\nDo zgarnięcia m.in. mój ulubiony zestaw Rituals\n\nCo zrobić, aby wziąć udział?\nZaobserwuj mój profil.\nPolub i repostuj ten post.\nUdostępnij post na swojej relacji.\nW komentarzu zaproś dwie osoby.\n\nRozdanie trwa do 15 grudnia do godz. 20:00.\nWyniki ogłoszę 16 grudnia!\n\nWażne informacje:\nRozdanie jest organizowane przeze mnie, nie jest sponsorowane, wspierane ani administrowane przez Instagram ani z nim powiązane. Koszt wysyłki na terenie Polski pokrywam ja.\n\nTrzymam za Was kciuki i życzę wszystkim powodzenia! Niech świąteczna magia będzie z Wami!",
-   "prizes": "• Do zgarnięcia m.in. mój ulubiony zestaw Rituals",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": true,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 2
-   },
-   "comments": 225,
-   "commentsAt": "2026-12-08",
-   "origin": "ig",
-   "firstSeen": "2026-12-08",
-   "seenAt": "2026-12-08",
-   "fetchedAt": "2026-12-08"
-  },
-  {
-   "cats": [],
-   "id": "ig:DghVUjuJw_B",
-   "title": "Konkurs @wawel_slodycze: Podziel się swoim pomysłem i wygraj 1 z 3 wyjątkowych zestawów, w których znajdziesz świą…",
-   "org": "@wawel_slodycze",
-   "url": "https://www.instagram.com/p/DghVUjuJw_B/",
-   "src": "https://www.instagram.com/p/DghVUjuJw_B/",
-   "platform": "instagram",
-   "start": "2026-12-04",
-   "end": "2026-12-15",
-   "results": null,
-   "task": "KONKURS: Zimowe spotkanie z Wawelem!\n\nCzasami, by stworzyć idealny zimowy wieczór, naprawdę nie trzeba wiele – wystarczy kubek gorącej herbaty, ulubione słodkości i ktoś, z kim najlepiej dzielić ten czas. A jak to wygląda u Ciebie?\n\nPodziel się swoim pomysłem i wygraj 1 z 3 wyjątkowych zestawów, w których znajdziesz świąteczne słodycze Wawel oraz limitowaną kolekcję autorskich ozdób choinkowych od Koko Cardboards !\n\nZADANIE KONKURSOWE:\nNapisz w komentarzu pod tym postem:\nOpisz w dokładnie dwóch zdaniach, kogo zaprosisz i jak razem spędzicie idealny zimowy wieczór ze słodyczami z Oferty Zimowej Wawel.\n\ni Ważne informacje:\nCzas trwania konkursu: 04.12 – 15.12.2026 r.\nFormat: dokładnie 2 zdania do 1000 znaków ze spacjami.\nKażdy uczestnik może dodać tylko 1 zgłoszenie z publicznego profilu na Instagramie.\n\nRozstrzygnięcie nastąpi 17.12.2026 r., a ze Zwycięzcami skontaktujemy się w wiadomości prywatnej!\nPełny regulamin konkursu znajdziesz pod linkiem w BIO naszego profilu.\n\nDaj się ponieść zimowej magii i napisz swój komentarz! Powodzenia!\n\n---\nKonkurs prowadzony jest na terytorium RP dla osób pełnoletnich. Konkurs nie jest w żaden sposób sponsorowany, wspierany ani administrowany przez Meta Platforms, Inc. (Instagram).",
-   "prizes": "• Podziel się swoim pomysłem i wygraj 1 z 3 wyjątkowych zestawów, w których znajdziesz świąteczne słodycze Wawel oraz limitowaną kolekcję autorskich ozdób choinkowych od Koko Cardboards !\n• Czasami, by stworzyć idealny zimowy wieczór, naprawdę nie trzeba wiele – wystarczy kubek gorącej herbaty, ulubione słodkości i ktoś, z kim najlepiej dzielić ten czas.",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": 294,
-   "commentsAt": "2026-12-08",
-   "origin": "ig",
-   "firstSeen": "2026-12-05",
-   "seenAt": "2026-12-08",
-   "fetchedAt": "2026-12-05"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgkHzH0nml1",
-   "title": "Konkurs @virtu_we_love_life: !",
-   "org": "@virtu_we_love_life",
-   "url": "https://www.instagram.com/p/DgkHzH0nml1/",
-   "src": "https://www.instagram.com/p/DgkHzH0nml1/",
-   "platform": "instagram",
-   "start": "2026-12-05",
-   "end": "2026-12-15",
-   "results": null,
-   "task": "Świąteczna zabawa z Virtu!\n\nA gdyby tak jeden z naszych pierogów przemówił ludzkim głosem? Co miałby do powiedzenia przy wigilijnym stole?\n\nMamy dla Was kreatywne wyzwanie i DWA ŚWIĄTECZNE BOXY od Virtu do wygrania!\n\nJak wziąć udział w zabawie?\n\n1 Wyobraź sobie, że jeden z pierogów Virtu przemówił ludzkim głosem. Co powiedziałby przy świątecznym stole? Napisz jego krótką wypowiedź w komentarzu!\n\n2 Oznacz 2 osoby, które chciałyby z nim porozmawiać.\n\n3 Udostępnij ten post na swojej tablicy.\n\nNa Wasze pomysły czekamy od 5 do 15 grudnia, do godz. 23:59! Dajcie się ponieść wyobraźni – jesteśmy bardzo ciekawi, co nasze pierogi mają Wam do powiedzenia!\n\nDwa najciekawsze komentarze nagrodzimy świątecznymi boxami Virtu, które umilą Wam przygotowania do Bożego Narodzenia!\n\nRegulamin konkursu: https://tiny.pl/ns5pqvt8m",
-   "prizes": "• Mamy dla Was kreatywne wyzwanie i DWA ŚWIĄTECZNE BOXY od Virtu do wygrania!",
-   "prizeCount": 1,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": true,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 2
-   },
-   "comments": 22,
-   "commentsAt": "2026-12-06",
-   "origin": "ig",
-   "firstSeen": "2026-12-06",
-   "seenAt": "2026-12-06",
-   "fetchedAt": "2026-12-06"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgmsmKRjZJ7",
-   "title": "Rozdanie @szydelgosia: Zestaw kosmetyków do ust @evelinecosmetics z linii Celebrity Nudes - błyszczyk, pomadka i…",
-   "org": "@szydelgosia",
-   "url": "https://www.instagram.com/p/DgmsmKRjZJ7/",
-   "src": "https://www.instagram.com/p/DgmsmKRjZJ7/",
-   "platform": "instagram",
-   "start": "2026-12-06",
-   "end": "2026-12-15",
-   "results": null,
-   "task": "Zapraszam na świąteczne rozdanie!\n\nNagroda 1:\n3 motki włóczki Drops Fiesta w kolorze 23\nzestaw kosmetyków do ust @evelinecosmetics z linii Celebrity Nudes - błyszczyk, pomadka i konturówka\n\nRozdanie trwa do 15.12 do końca dnia\n\n\nNagroda 1:\n2 motki włóczki Alize Bella Batik w kolorze 8096\nzestaw kosmetyków Eveline Cosmetics z linii Better Than Perfect - tubing mascara i kredka do oczu - oraz Grip - baza pod makijaż Glow Grip\n\nRozdanie trwa do 15.12 do końca dnia\n\n\nNagroda 1:\n3 motki włóczki Drops Fiesta w kolorze 151\nzestaw kosmetyków do ust Eveline Cosmetics z linii Celebrity Nudes - błyszczyk, pomadka i konturówka\n\nRozdanie trwa do 15.12 do końca dnia\n\n\nNagroda 1:\n3 motki włóczki Drops Fiesta w kolorze 152\nzestaw kosmetyków do ust Eveline Cosmetics z linii Celebrity Nudes - błyszczyk, pomadka i konturówka\n\nRozdanie trwa do 15.12 do końca dnia\n\n\nSzczegóły wszystkich nagród znajdziesz w ich opisach\n\nZasady rozdania powodzenia!",
-   "prizes": "• zestaw kosmetyków do ust @evelinecosmetics z linii Celebrity Nudes - błyszczyk, pomadka i konturówka\n• zestaw kosmetyków Eveline Cosmetics z linii Better Than Perfect - tubing mascara i kredka do oczu - oraz Grip - baza pod makijaż Glow Grip\n• zestaw kosmetyków do ust Eveline Cosmetics z linii Celebrity Nudes - błyszczyk, pomadka i konturówka",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": null,
-   "commentsAt": null,
-   "origin": "ig",
-   "firstSeen": "2026-12-08",
-   "seenAt": "2026-12-08",
-   "fetchedAt": "2026-12-08"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgnEyMaOuLz",
-   "title": "Konkurs @hairmeup_pl: Darmowa metamorfoza dla Ciebie albo bliskiej Ci osoby",
-   "org": "@hairmeup_pl",
-   "url": "https://www.instagram.com/p/DgnEyMaOuLz/",
-   "src": "https://www.instagram.com/p/DgnEyMaOuLz/",
-   "platform": "instagram",
-   "start": "2026-12-06",
-   "end": "2026-12-15",
-   "results": null,
-   "task": "Darmowa metamorfoza dla Ciebie albo bliskiej Ci osoby\n\nNa koniec roku chcemy coś od siebie podarować.\nUwielbiamy patrzeć na Wasz uśmiech, kiedy wstajecie z fotela i widzicie się w lustrze. Wydobywanie Waszego glow to najlepsza część naszej pracy\n\nDlatego jedna osoba dostanie od nas pełną metamorfozę wartości nawet 2000zł: indywidualnie dobrana koloryzacja + strzyżenie + Totalna rekonstrukcja Olaplex a do tego produkty od @olaplexpolska , które pomogą zadbać o włosy w domu.\n\nJak wziąć udział?\n\nObserwuj @hairmeup_pl i @olaplexpolska\nNapisz w komentarzu, dlaczego taka metamorfoza przydałaby się właśnie Tobie albo komuś bliskiemu.\nOznacz osobę której chcesz podarować metamorfozę lub kogoś kto też powinien wziąć udział w konkursie\n\nNa zgłoszenia czekamy do 15.12. Zwycięzcę wybierzemy do 7 dni od zakończenia i ogłosimy w komentarzu.\n\nKonkurs nie jest sponsorowany, administrowany ani w żaden sposób powiązany z Instagramem.",
-   "prizes": "",
-   "prizeCount": 1,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 1
-   },
-   "comments": 121,
-   "commentsAt": "2026-12-12",
-   "origin": "ig",
-   "firstSeen": "2026-12-12",
-   "seenAt": "2026-12-12",
-   "fetchedAt": "2026-12-12"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgpDp-etL3M",
-   "title": "Konkurs @schar_polska: Weź udział w konkursie i zgarnij jeden z 10 zestawów.",
-   "org": "@schar_polska",
-   "url": "https://www.instagram.com/p/DgpDp-etL3M/",
-   "src": "https://www.instagram.com/p/DgpDp-etL3M/",
-   "platform": "instagram",
-   "start": "2026-12-07",
-   "end": "2026-12-15",
-   "results": "2026-12-11",
-   "task": "W tym roku Mikołaj ma dla Ciebie coś, co przyda się przy świątecznych wypiekach.\nWeź udział w konkursie i zgarnij jeden z 10 zestawów. W każdym znajdziesz rękawicę kuchenną Schär oraz po jednym opakowaniu Mix B i Mix C.\n\nDo 10 grudnia do godziny 23:59 wykonaj dwa zadania - w jednym komentarzu pod tym postem.\nNapisz, który produkt Schär najbardziej lubisz w święta.\nWklej link do swojego ulubionego świątecznego przepisu ze strony Schär.\n\nW konkursie mogą wziąć udział osoby, które ukończyły 18 lat i mieszkają w Polsce.\nSpośród zgłoszeń pod tym postem wybierzemy 5 zwycięzców z Facebooka oraz 5 z Instagrama. Wyniki ogłosimy 11 grudnia 2026 r. i oznaczymy zwycięzców w komentarzach pod postem.\nJeśli wygrasz, prześlij nam swoje dane kontaktowe w wiadomości prywatnej najpóźniej do godziny 9:00 w dniu 15 grudnia 2026 r. Jeśli nie odezwiesz się w tym terminie, możemy wybrać inną osobę.\n\nPowodzenia i udanych wypieków!\n\nRegulamin konkursu znajdziesz w bio.",
-   "prizes": "• Weź udział w konkursie i zgarnij jeden z 10 zestawów.\n• Jeśli wygrasz, prześlij nam swoje dane kontaktowe w wiadomości prywatnej najpóźniej do godziny 9:00 w dniu 15 grudnia 2026 r. Jeśli nie odezwiesz się w tym terminie, możemy wybrać inną osobę.",
-   "prizeCount": 10,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": 114,
-   "commentsAt": "2026-12-12",
-   "origin": "ig",
-   "firstSeen": "2026-12-12",
-   "seenAt": "2026-12-12",
-   "fetchedAt": "2026-12-12"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgPq3LwRunp",
-   "title": "Konkurs @pokoj__zyczen: Nagrody trafią do zwycięzców jeszcze przed świętami!",
-   "org": "@pokoj__zyczen",
-   "url": "https://www.instagram.com/p/DgPq3LwRunp/",
-   "src": "https://www.instagram.com/p/DgPq3LwRunp/",
-   "platform": "instagram",
-   "start": "2026-11-27",
-   "end": "2026-12-15",
-   "results": "2026-12-15",
-   "task": "MAGICZNA ŚWIĄTECZNA POCZTA\n\nGdyby magia mogła spełnić jedno Twoje świąteczne życzenie, co by to było i dlaczego?\n\nOd 1 grudnia chwyć za pióro, zapisz swoją odpowiedź na karcie konkursowej i zostaw we wskazanym przez obsługę miejscu.\n\nTrzy najbardziej kreatywne odpowiedzi zostaną nagrodzone zesatawami LEGO, voucherami i gadżetami, a nagrody trafią do zwycięzców jeszcze przed świętami!\n\nCzas trwania konkursu: 1–15 grudnia\nOgłoszenie wyników: 17 grudnia\n\nREGULAMIN W BIO\n\nZapraszamy!\nPokój Życzeń\nul. Mazowiecka 10, Warszawa",
-   "prizes": "• Trzy najbardziej kreatywne odpowiedzi zostaną nagrodzone zesatawami LEGO, voucherami i gadżetami, a nagrody trafią do zwycięzców jeszcze przed świętami!",
-   "prizeCount": 1,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": 12,
-   "commentsAt": "2026-11-28",
-   "origin": "ig",
-   "firstSeen": "2026-11-28",
-   "seenAt": "2026-11-28",
-   "fetchedAt": "2026-11-28"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgsdhnuIWzO",
-   "title": "Rozdanie @d1olcia: IPhone 17e",
-   "org": "@d1olcia",
-   "url": "https://www.instagram.com/p/DgsdhnuIWzO/",
-   "src": "https://www.instagram.com/p/DgsdhnuIWzO/",
-   "platform": "instagram",
-   "start": "2026-12-08",
-   "end": "2026-12-15",
-   "endGuess": true,
-   "results": null,
-   "task": "ROZDANIE\n\nRazem z @social_vibeagency przygotowaliśmy dla Was wyjątkowe rozdanie, w którym do wygrania są świetne nagrody!\n\nDo wygrania:\niPhone 17e\nZestaw kosmetyków od Rituals\nZestaw kosmetyków od Rituals\n\nJak wziąć udział?\nZa0bserwuj wszystkie profile, które obserwuje profil @social_vibeagency\nW komentarzu pod tym postem napisz swoje imię.\n\nPamiętaj, że aktywność na profilach sponsorów zwiększa Twoje szanse na wygraną!\n\n• Rozdanie nie jest sponsorowane ani powiązane z Instagramem czy Facebookiem.\n\nWyniki zostaną ogłoszone w ciągu 2 dni od zakończenia rozdania na profilu @social_vibeagency\n\nUważajcie na fałszywe profile!\n\nPowodzenia!",
-   "prizes": "• iPhone 17e\n• Zestaw kosmetyków od Rituals",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 0
-   },
-   "comments": 742,
-   "commentsAt": "2026-12-09",
-   "origin": "ig",
-   "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-09",
-   "fetchedAt": "2026-12-09"
-  },
-  {
-   "cats": [],
-   "id": "ig:Dgse7ZBBoZo",
-   "title": "Konkurs @northcapepl: nagroda na zdjęciu w poście",
-   "org": "@northcapepl",
-   "url": "https://www.instagram.com/p/Dgse7ZBBoZo/",
-   "src": "https://www.instagram.com/p/Dgse7ZBBoZo/",
-   "platform": "instagram",
-   "start": "2026-12-08",
-   "end": "2026-12-15",
-   "endGuess": true,
-   "results": null,
-   "task": "UWAGAKONKURS\nDobry wieczór Kochani\nPamiętacie, jak w zeszłym roku wysyłaliśmy do zwycięzców świątecznego konkursu pocztówki z życzeniami\n\nOtwieramy świąteczny konkurs vol. 2 edycja 2026\n\nZasady są proste - spotkaliście się z nami gdzieś w roku 2026 Macie może z tego spotkania zdjęcie z nami\nA może wiąże się z tym spotkaniem, jakaś super historia\n\nPodzielcie się tym z nami w komentarzach, a my nagrodzimy wybrane 15 osób i prześlemy pocztą świąteczne pozdrowienia i niespodziankę\n\nCzas start, czekamy do północy",
-   "prizes": "",
-   "prizeCount": 1,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": 42,
-   "commentsAt": "2026-12-12",
-   "origin": "ig",
-   "firstSeen": "2026-12-12",
-   "seenAt": "2026-12-12",
-   "fetchedAt": "2026-12-12"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgsiATtt2n7",
-   "title": "Rozdanie @angelaradzipl: Co zrobić, żeby zgarnąć paczkę?",
-   "org": "@angelaradzipl",
-   "url": "https://www.instagram.com/p/DgsiATtt2n7/",
-   "src": "https://www.instagram.com/p/DgsiATtt2n7/",
-   "platform": "instagram",
-   "start": "2026-12-08",
-   "end": "2026-12-15",
-   "endGuess": true,
-   "results": null,
-   "task": "Rozdanie nr 14!\n\nOstatnia rolka wzbudziła w Was ogromne zainteresowanie, więc lecimy z kolejną paczką!\n\nCo jest w środku?\nkrem ceramidowy od @slaviacosmetics\nkrem Acne Remedium od @bielenda\nbłyszczyk od @evelinecosmetics\n\nCo zrobić, żeby zgarnąć paczkę?\n1 Polub ten film\n2 Udostępnij rolkę\n3 Oznacz osoby, które też chciałyby wziąć udział w rozdaniach\n4 Odpowiedz w komentarzu:\nDo jakiego kosmetyku wracasz od lat, choć przetestowałaś dziesiątki innych?\n\nKolejne rozdanie już niebawem\n\nAkcja nie jest sponsorowana ani organizowana przez Instagram.\n\n#prezent #paczkaprezentowa #świątecznaakcja #rozdanie #pielęgnacja pielęgnacjatwarzy ulubionekosmetyki kosmetyki skincare bielenda eveline ceramidy święta",
-   "prizes": "• Co zrobić, żeby zgarnąć paczkę?\n• Ostatnia rolka wzbudziła w Was ogromne zainteresowanie, więc lecimy z kolejną paczką!\n• Do jakiego kosmetyku wracasz od lat, choć przetestowałaś dziesiątki innych?",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": true,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": true,
-    "follow": false,
-    "tags": 1
-   },
-   "comments": 35,
-   "commentsAt": "2026-12-09",
-   "origin": "ig",
-   "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-09",
-   "fetchedAt": "2026-12-09"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgsJ_pvNOXn",
-   "title": "Konkurs @emonnari: 3 KARTY PODARUNKOWE MONNARI O WARTOŚCI 1000 ZŁ KAŻDA!",
-   "org": "@emonnari",
-   "url": "https://www.instagram.com/p/DgsJ_pvNOXn/",
-   "src": "https://www.instagram.com/p/DgsJ_pvNOXn/",
-   "platform": "instagram",
-   "start": "2026-12-08",
-   "end": "2026-12-15",
-   "results": "2026-12-18",
-   "task": "ŚWIĄTECZNY KONKURS MONNARI!\n\nŚwięta to czas spełniania marzeń, dlatego w tym roku przygotowaliśmy dla Was aż trzy wyjątkowe prezenty🏻\n\nDO WYGRANIA 3 KARTY PODARUNKOWE MONNARI O WARTOŚCI 1000 ZŁ KAŻDA!\n\nCo zrobić, żeby wygrać?\n1 Obserwować profil @emonnari\n2 Polubić post konkursowy\n3 Odpowiedzieć w komentarzu na pytanie: Jaki prezent od Monnari chciałabyś znaleźć pod choinką?\n4 Udostępnić post konkursowy na swojej relacji i oznaczyć @emonnari\n\nNa Wasze odpowiedzi czekamy do 15 grudnia!\nNagrodzimy trzy najciekawsze zgłoszenia, a wyniki ogłosimy do 18 grudnia.\n\nKto wie, może w tym roku to właśnie Monnari spełni Twoje świąteczne życzenie?\n\nRegulamin konkursu: https://emonnari.pl/regulamin-konkursu-swieta-z-monnari-,173.html",
-   "prizes": "• DO WYGRANIA 3 KARTY PODARUNKOWE MONNARI O WARTOŚCI 1000 ZŁ KAŻDA!\n• Co zrobić, żeby wygrać?",
-   "prizeCount": 3,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": true,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": 372,
-   "commentsAt": "2026-12-14",
-   "origin": "ig",
-   "firstSeen": "2026-12-14",
-   "seenAt": "2026-12-14",
-   "fetchedAt": "2026-12-14"
-  },
-  {
-   "cats": [],
-   "id": "ig:Dgsol28KcDN",
-   "title": "Rozdanie @magda_swat: Przygotowałam dla jednej z Was prezent o wartości ponad 1000 zł pełen kosmetycznych pereł…",
-   "org": "@magda_swat",
-   "url": "https://www.instagram.com/p/Dgsol28KcDN/",
-   "src": "https://www.instagram.com/p/Dgsol28KcDN/",
-   "platform": "instagram",
-   "start": "2026-12-08",
-   "end": "2026-12-15",
-   "endGuess": true,
-   "results": null,
-   "task": "Przygotowałam dla jednej z Was prezent o wartości ponad 1000 zł pełen kosmetycznych perełek, żebyście w tym świątecznym szaleństwie nie zapomniały również o sobie🏻\n\nTo moje małe podziękowanie za to, że tutaj jesteście.\n\nCo zrobić, żeby prezent trafił właśnie do Ciebie?\n\nObserwuj mój profil.\nPolub tę rolkę.\nPrześlij ją osobie, która również zasługuje na odrobinę rozpieszczania lub zapisz;)\nNapisz w komentarzu, co w te święta chciałabyś podarować sobie, czego nie można kupić za pieniądze.\n\nWyniki ogłoszę w niedzielę o godzinie 18:00!\n\nW końcu kto powiedział, że Mikołaj nie może przyjść trochę wcześniej?",
-   "prizes": "• Przygotowałam dla jednej z Was prezent o wartości ponad 1000 zł pełen kosmetycznych perełek, żebyście w tym świątecznym szaleństwie nie zapomniały również o sobie🏻",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": true,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 0
-   },
-   "comments": 127,
-   "commentsAt": "2026-12-14",
-   "origin": "ig",
-   "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-14",
-   "fetchedAt": "2026-12-09"
-  },
-  {
-   "cats": [],
-   "id": "ig:Dgu5w_9SfTT",
-   "title": "Konkurs @hama_polska: Przygotowaliśmy dla Was aż 8 nagród z różnych kategorii - każdy znajdzie tu coś dla siebi…",
-   "org": "@hama_polska",
-   "url": "https://www.instagram.com/p/Dgu5w_9SfTT/",
-   "src": "https://www.instagram.com/p/Dgu5w_9SfTT/",
-   "platform": "instagram",
-   "start": "2026-12-09",
-   "end": "2026-12-15",
-   "results": null,
-   "task": "#KONKURS ŚWIĄTECZNY Święta tuż-tuż, a my w Hama zamieniamy się w Świętego Mikołaja i rozdajemy prezenty! Szukasz idealnego upominku pod choinkę dla bliskiej osoby, a może w tym roku chcesz sprawić prezent samemu sobie? Masz szansę zgarnąć jedno z 8 akcesoriów Hama.\n\nCO MOŻNA WYGRAĆ?\nPrzygotowaliśmy dla Was aż 8 nagród z różnych kategorii - każdy znajdzie tu coś dla siebie:\n1x Hama smartwatch 8900\n2x Hama smartwatch 7020\n2x Hama słuchawki dokanałowe\n2x Hama powerbank 20 000 mAh\n1x inteligentna girlanda świetlna Hama\n\nCO ZROBIĆ, BY WYGRAĆ?\n1 W komentarzu pod tym postem odpowiedz na pytanie: Którą z tych nagród chcesz wygrać i dlaczego? Napisz też, czy będzie to prezent dla Ciebie, czy dla kogoś bliskiego\n\n2 Będzie nam BARDZO miło, jeśli zaobserwujesz profil @hama_polska\n\nSpośród wszystkich zgłoszeń wybierzemy i nagrodzimy 8 najciekawszych odpowiedzi.\n\nKonkurs startuje dziś 9.12.2026 potrwa do 15.12.2026 do godz. 23:59! Nie zwlekajcie - Mikołaj nie czeka!\n\nPowodzenia!\n\nKonkurs nie jest sponsorowany, wspierany ani zarządzany przez META.",
-   "prizes": "• Przygotowaliśmy dla Was aż 8 nagród z różnych kategorii - każdy znajdzie tu coś dla siebie:\n• 1x Hama smartwatch 8900\n• 2x Hama smartwatch 7020",
-   "prizeCount": 3,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 0
-   },
-   "comments": 650,
-   "commentsAt": "2026-12-14",
-   "origin": "ig",
-   "firstSeen": "2026-12-10",
-   "seenAt": "2026-12-14",
-   "fetchedAt": "2026-12-10"
-  },
-  {
-   "cats": [],
-   "id": "ig:DgxBBPjITsZ",
-   "title": "Konkurs @rowentapolska: 2 x prostownica powietrzna AIR KERASTRAIGHT 3-w-1.",
-   "org": "@rowentapolska",
-   "url": "https://www.instagram.com/p/DgxBBPjITsZ/",
-   "src": "https://www.instagram.com/p/DgxBBPjITsZ/",
-   "platform": "instagram",
-   "start": "2026-12-10",
-   "end": "2026-12-15",
-   "results": "2026-12-10",
-   "task": "Ze świątecznymi życzeniami... konkurs z nagrodami: 3 x kompaktowa suszarka BLUMIA, 2 x prostownica powietrzna AIR KERASTRAIGHT 3-w-1.\n\nW komentarzu pod tym postem odpowiedz na pytanie: jak wystylizujesz swoje włosy na świąteczne spotkanie z bliskimi?\nObserwuj nasz profil, by nie przegapić wyników!\n\nKonkurs trwa od 10.12 do 15.12.2026.\nRegulamin konkursu w bio.",
-   "prizes": "• Ze świątecznymi życzeniami... konkurs z nagrodami: 3 x kompaktowa suszarka BLUMIA, 2 x prostownica powietrzna AIR KERASTRAIGHT 3-w-1.",
-   "prizeCount": 5,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 0
-   },
-   "comments": 586,
-   "commentsAt": "2026-12-14",
-   "origin": "ig",
-   "firstSeen": "2026-12-11",
-   "seenAt": "2026-12-14",
-   "fetchedAt": "2026-12-11"
-  },
-  {
    "cats": [
     "konkursy-social-media"
    ],
@@ -19033,7 +18474,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-19",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -19302,7 +18743,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -19380,7 +18821,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -19535,7 +18976,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-01",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -21677,7 +21118,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-26",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -22803,7 +22244,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -23939,7 +23380,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -24291,7 +23732,7 @@
   },
   {
    "cats": [
-    "konkursy-aktualne"
+    "konkursy-zakonczone"
    ],
    "id": "ek:konkurs-z-najgorszymi-obawami",
    "title": "Konkurs z Najgorszymi obawami",
@@ -24324,8 +23765,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-12",
-   "seenAt": "2026-12-20",
-   "fetchedAt": "2026-12-17"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -24363,7 +23804,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -24554,7 +23995,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -24672,7 +24113,7 @@
    "comments": 115,
    "commentsAt": "2026-11-21",
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21",
    "answers": [
     "Ten weekend należy się mojej mamie, która przez lata pakowała walizki dla całej rodziny, a sama nigdy nie wyjechała tylko dla siebie. Chcę, żeby choć raz to ona obudziła się z widokiem na Giewont, bez listy obowiązków i bez gotowania dla wszystkich. Niech te Święta będą pierwszymi, w których to ona dostaje odpoczynek, zamiast go wszystkim organizować.",
@@ -26992,7 +26433,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -27895,7 +27336,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -28892,7 +28333,7 @@
    "results": null,
    "task": "Świąteczne rozdanie W tym roku Mikołaj zawita również tutaj! Przygotowałam dla Was świąteczny prezent, a właściwie małą porcję włosowego luksusu od Kérastase\nDwie osoby otrzymają bestsellerowy produkt kultowej marki między innymi serum wzmacniające\nCo trzeba zrobić :\nPolub ten post\nJeśli nie obserwujesz zapraszam serdecznie do obserwacji\nOznacz dwie osoby\nNapisz w komentarzu który produkt jest z marki Kérastase Twoim ulubieńcem, lub który chciałabyś przetestować?\n\nWybiorę 2 komentarze rozdanie trwa do 22.12 tak więc jeśli jeszcze nie masz dla siebie prezentu to idealny moment\nMały box świąteczny będzie możliwy do odbioru osobiście w salonie lub wysyłką paczkomatem\n\nRozdanie jest również dostępne na Facebooku.\n\nZapraszam",
    "prizes": "• Przygotowałam dla Was świąteczny prezent, a właściwie małą porcję włosowego luksusu od Kérastase\n• Dwie osoby otrzymają bestsellerowy produkt kultowej marki między innymi serum wzmacniające",
-   "prizeCount": 2,
+   "prizeCount": 1,
    "judging": "?",
    "location": null,
    "local": false,
@@ -29025,7 +28466,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-26",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29063,7 +28504,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29101,7 +28542,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-30",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29140,7 +28581,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -29178,7 +28619,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29217,7 +28658,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -29256,7 +28697,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29295,7 +28736,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-20"
   },
   {
@@ -29333,7 +28774,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29371,7 +28812,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-05",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29409,7 +28850,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29447,7 +28888,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-29",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -29485,7 +28926,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29524,7 +28965,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -29563,7 +29004,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29601,7 +29042,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -29639,7 +29080,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-04",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -29677,7 +29118,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29715,7 +29156,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29753,7 +29194,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-26",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -29792,7 +29233,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-17",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30094,6 +29535,43 @@
    "fetchedAt": "2026-12-21"
   },
   {
+   "cats": [],
+   "id": "ig:DhLEIMsPVAq",
+   "title": "Konkurs @premium.insurance: I miejsce – saturator SodaStream",
+   "org": "@premium.insurance",
+   "url": "https://www.instagram.com/p/DhLEIMsPVAq/",
+   "src": "https://www.instagram.com/p/DhLEIMsPVAq/",
+   "platform": "instagram",
+   "start": "2026-12-20",
+   "end": "2026-12-23",
+   "results": "2026-12-23",
+   "task": "KONKURS ŚWIĄTECZNY PREMIUM INSURANCE\n\nŚwięta to czas obdarowywania, dlatego przygotowaliśmy dla Was trzy wyjątkowe prezenty!\n\nNAGRODY:\n\nI miejsce – saturator SodaStream\nII miejsce – kubek termiczny Stanley\nIII miejsce – wyjątkowy prezent marki DAF\n\nJak wziąć udział w konkursie?\n\nPolub post konkursowy.\nZaobserwuj profil Premium Insurance.\nNapisz w komentarzu, z czym kojarzą Ci się Święta Bożego Narodzenia.\n\nZaproś znajomych do wspólnej zabawy:\n\nOznacz dwie osoby w komentarzu.\nUdostępnij post konkursowy.\n\nNa zgłoszenia czekamy do środy, 23 grudnia 2026 r., do godziny 14:00.\n\nOgłoszenie zwycięzców – 23 grudnia o godzinie 15:00!\n\nREGULAMIN KONKURSU:\n\n1. Organizatorem konkursu jest Premium Insurance – Magdalena Bilska.\n2. Udział w konkursie jest bezpłatny i przeznaczony dla osób pełnoletnich.\n3. Każdy uczestnik może zamieścić jedno zgłoszenie konkursowe.\n4. Organizator wybierze trzy najciekawsze i najbardziej kreatywne odpowiedzi.\n5. Oznaczanie znajomych oraz udostępnianie posta jest dobrowolne i nie wpływa na wynik konkursu.\n6. Wyniki zostaną opublikowane na profilu Premium Insurance.\n7. Zwycięzcy zobowiązani są do kontaktu z organizatorem w ciągu 7 dni od ogłoszenia wyników.\n8. Nagrody nie podlegają wymianie na gotówkę.\n9. Dane osobowe będą przetwarzane w zakresie niezbędnym do przeprowadzenia konkursu i wydania nagród.\n10. Konkurs nie jest sponsorowany, wspierany, administrowany ani powiązany z Facebookiem lub Instagramem. Uczestnicy zwalniają te platformy z odpowiedzialności związanej z konkursem.\n\nŻyczymy wszystkim powodzenia oraz pięknych, spokojnych i pełnych magii Świąt Bożego Narodzenia!",
+   "prizes": "• I miejsce – saturator SodaStream\n• II miejsce – kubek termiczny Stanley\n• III miejsce – wyjątkowy prezent marki DAF",
+   "prizeCount": 3,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": true,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 1
+   },
+   "comments": 41,
+   "commentsAt": "2026-12-23",
+   "origin": "ig",
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
+  },
+  {
    "cats": [
     "konkursy-aktualne"
    ],
@@ -30128,7 +29606,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -30166,7 +29644,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -30204,7 +29682,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30242,7 +29720,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30281,7 +29759,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30319,7 +29797,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -30357,7 +29835,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30395,7 +29873,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30433,7 +29911,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -30471,7 +29949,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30510,8 +29988,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -30549,7 +30027,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30588,8 +30066,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -30627,7 +30105,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30665,7 +30143,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -30741,7 +30219,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-29",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -30780,7 +30258,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -30857,7 +30335,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -30896,7 +30374,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-29",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -30934,7 +30412,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -30972,7 +30450,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -31457,7 +30935,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -31642,11 +31120,11 @@
     "follow": false,
     "tags": 0
    },
-   "comments": 364,
-   "commentsAt": "2026-12-22",
+   "comments": 407,
+   "commentsAt": "2026-12-23",
    "origin": "ig",
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -31759,7 +31237,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -31797,7 +31275,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -31836,7 +31314,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -31875,7 +31353,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -31913,7 +31391,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-27",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -31952,7 +31430,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-20"
   },
   {
@@ -31991,7 +31469,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -32030,7 +31508,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -32069,7 +31547,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -32108,7 +31586,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-20"
   },
   {
@@ -32146,7 +31624,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -32442,11 +31920,11 @@
     "follow": true,
     "tags": 0
    },
-   "comments": 75,
-   "commentsAt": "2026-12-21",
+   "comments": 97,
+   "commentsAt": "2026-12-23",
    "origin": "ig",
    "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-21",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-20"
   },
   {
@@ -32488,6 +31966,43 @@
   },
   {
    "cats": [],
+   "id": "ig:DhObK5MIxTW",
+   "title": "Rozdanie @kreminalki: 1 zestaw kosmetyków",
+   "org": "@kreminalki",
+   "url": "https://www.instagram.com/p/DhObK5MIxTW/",
+   "src": "https://www.instagram.com/p/DhObK5MIxTW/",
+   "platform": "instagram",
+   "start": "2026-12-21",
+   "end": "2026-12-26",
+   "results": "2026-12-28",
+   "task": "HO, HO, HO! ŚWIĄTECZNE ROZDANIE Z KREMINALKAMI!\n\nMamy dla Was świąteczną niespodziankę!\n\nPrzygotowałyśmy wyjątkowy zestaw kosmetycznych skarbów, który może trafić właśnie do Ciebie! Idealny prezent na przedłużenie świątecznej radości!\n\nJak wziąć udział?\n\nZaobserwuj @kreminalki.\nUdostępnij ten post na swoim Instagram Story i oznacz @kreminalki.\nNapisz w komentarzu, z którą koleżanką chciałabyś podzielić się beauty inspiracjami i oznacz ją!\n\nI gotowe!\n\nDo wygrania: 1 zestaw kosmetyków\n\nRozdanie trwa od 21.12.2026 r. do 26.12.2026 r. do godz. 23:59.\n\nWyniki ogłosimy 28.12.2026 r. na naszym profilu.\n\nPełny regulamin znajdziesz pod linkiem w bio.\n\nPowodzenia! Niech beauty Mikołaj będzie z Wami!\n\nRozdanie nie jest sponsorowane, wspierane, administrowane ani powiązane z Instagramem.",
+   "prizes": "• Do wygrania: 1 zestaw kosmetyków\n• Przygotowałyśmy wyjątkowy zestaw kosmetycznych skarbów, który może trafić właśnie do Ciebie!",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": true,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": 52,
+   "commentsAt": "2026-12-23",
+   "origin": "ig",
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
+  },
+  {
+   "cats": [],
    "id": "ig:DhOLhC3Ie9W",
    "title": "Konkurs @herz_medical_instruments: Możecie wygrać wybrane urządzenie Herz Medical o wartości do 400 zł!",
    "org": "@herz_medical_instruments",
@@ -32516,12 +32031,49 @@
     "follow": false,
     "tags": 1
    },
-   "comments": 115,
-   "commentsAt": "2026-12-22",
+   "comments": 181,
+   "commentsAt": "2026-12-23",
    "origin": "ig",
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
+  },
+  {
+   "cats": [],
+   "id": "ig:DhQKRNkufFv",
+   "title": "Konkurs @crocodoro: Voucher o wartości 200 zł na zakupy w Croco D’Oro!",
+   "org": "@crocodoro",
+   "url": "https://www.instagram.com/p/DhQKRNkufFv/",
+   "src": "https://www.instagram.com/p/DhQKRNkufFv/",
+   "platform": "instagram",
+   "start": "2026-12-22",
+   "end": "2026-12-26",
+   "results": "2026-12-27",
+   "task": "KONKURS ŚWIĄTECZNY CROCO D’ORO!\n\nŚwięta to coś więcej niż prezenty, choinka i piękne dekoracje. To emocje, wspomnienia, zapachy, małe tradycje i chwile, do których chcemy wracać przez cały rok.\n\nA ja jestem bardzo ciekawa...\n\nZ czym Tobie najbardziej kojarzą się Święta Bożego Narodzenia?\n\nCzy jest to zapach pierników unoszący się w domu, wspólne ubieranie choinki, ukochana świąteczna piosenka, rodzinne spotkania, a może jakieś wyjątkowe wspomnienie z dzieciństwa?\n\nZADANIE KONKURSOWE:\n\n1. Zaobserwuj profil @crocodoro\n2. Polub ten post\n3. W komentarzu napisz, z czym najbardziej kojarzą Ci się Święta. Może to być jedno zdanie, wspomnienie albo kilka słów prosto z serca.\n\nDO WYGRANIA:\nVoucher o wartości 200 zł na zakupy w Croco D’Oro!\n\nKonkurs trwa od 22 do 26 grudnia 2026 r.\nWyniki ogłosimy 27 grudnia 2026 r. na naszym profilu.\n\nBo przecież świąteczna magia zasługuje na odrobinę blasku!\n\nCzekam na Wasze komentarze i piękne świąteczne historie.\nNie mogę się doczekać, aż je przeczytam!\n\nPowodzenia, kochane!\n•\n\nInstagram nie jest organizatorem ani sponsorem konkursu.",
+   "prizes": "• Voucher o wartości 200 zł na zakupy w Croco D’Oro!\n• Konkurs trwa od 22 do 26 grudnia 2026 r.\n• Bo przecież świąteczna magia zasługuje na odrobinę blasku!",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": 148,
+   "commentsAt": "2026-12-23",
+   "origin": "ig",
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -32559,7 +32111,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -32597,7 +32149,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -32636,7 +32188,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -32674,7 +32226,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -32712,7 +32264,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -32751,8 +32303,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -32790,7 +32342,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -32828,7 +32380,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -32867,7 +32419,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -32906,8 +32458,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
+  },
+  {
+   "cats": [
+    "konkursy-social-media"
+   ],
+   "id": "ek:konkurs-tiktok",
+   "title": "Konkurs \"TikTok\"",
+   "org": "Nikita",
+   "url": "https://vm.tiktok.com/ZN8VGPkPP/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-tiktok",
+   "platform": "tiktok",
+   "start": "2026-12-22",
+   "end": "2026-12-27",
+   "results": null,
+   "task": "Napisz w komentarzu pod filmem, co według Ciebie jest najpiękniejszego w ciąży\nWybiorę jedną odpowiedź, która najbardziej mnie poruszy i do tej osoby wyślę paczkę!",
+   "prizes": "Kosz pełen rzeczy dla mamy i maluszka",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -32944,7 +32534,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -32983,7 +32573,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -33021,7 +32611,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -33059,7 +32649,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -33097,7 +32687,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -33135,7 +32725,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -33174,7 +32764,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -33212,7 +32802,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-10",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -33251,7 +32841,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-20"
   },
   {
@@ -33289,8 +32879,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-23",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [],
@@ -33667,6 +33257,44 @@
    "fetchedAt": "2026-12-21"
   },
   {
+   "cats": [],
+   "id": "ig:DhNry90IHoZ",
+   "title": "Rozdanie @zuzza_wisniewska: | świąteczne rozdanie | pr unboxing | konkurs | paczka pr",
+   "org": "@zuzza_wisniewska",
+   "url": "https://www.instagram.com/p/DhNry90IHoZ/",
+   "src": "https://www.instagram.com/p/DhNry90IHoZ/",
+   "platform": "instagram",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "endGuess": true,
+   "results": "2026-12-28",
+   "task": "ŚWIĄTECZNE ROZDANIE 🏻\n\nJestem Wam ogromnie wdzięczna za to, że jesteście tu ze mną, oglądacie moje filmiki i tworzycie tak cudowną społeczność. Dziękuję też każdej marce, która mi zaufała i zaprosiła mnie do testowania swoich produktów, to dzięki Wam mogę robić to, co kocham\n\nChcę odwdzięczyć się Wam małym świątecznym prezentem, dlatego wylosuję 2 osoby z komentarzy, którym wyślę świąteczny upominek<3\n\nWyniki podam na moim insta stories w czwartek (28.12.2026) o 12:00\n\nŻeby wziąć udział:\n\n* obserwuj mnie tutaj i na drugiej platformie (link bio)\n*podaj ten film dalej\n* napisz w komentarzu, za co jesteś najbardziej wdzięczna w te święta\n\nPowodzenia!\n\nRozdanie | świąteczne rozdanie | pr unboxing | konkurs | paczka pr",
+   "prizes": "• Rozdanie | świąteczne rozdanie | pr unboxing | konkurs | paczka pr",
+   "prizeCount": 2,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": true,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": 59,
+   "commentsAt": "2026-12-23",
+   "origin": "ig",
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
+  },
+  {
    "cats": [
     "konkursy-social-media",
     "konkursy-instagram"
@@ -33702,7 +33330,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -33741,7 +33369,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -33817,8 +33445,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -33855,7 +33483,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -33894,7 +33522,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -33947,7 +33575,7 @@
    "results": "2026-12-30",
    "task": "TRZY FOTELE. TRZECH ZWYCIĘZCÓW. JEDEN Z NICH MOŻE BYĆ TWÓJ!\n\nREKLAMA | OKES MEBLE\n\nRazem z OKES Meble przygotowaliśmy dla Was wyjątkowy świąteczny KONKURS!\n\nDo wygrania są aż TRZY fotele, po jednym dla trzech zwycięzców! Do wyboru macie aż 8 foteli, a najdroższy z nich – Evora – kosztuje regularnie 2175 zł!\n\nZdjęcia wszystkich foteli znajdziecie w regulaminie konkursu.\n\nCo zrobić, żeby wygrać?\n\nNapisz w komentarzu pod tą rolką, dlaczego to właśnie w Twoim domu powinien zamieszkać wybrany fotel. Gdzie by stanął? Dlaczego właśnie u Ciebie?\n\nMożecie nas rozbawić, wzruszyć albo zaskoczyć swoją kreatywnością!\n\nZgłoszenia przyjmujemy do 28.12.2026 r. do godz. 23:59.\n\nWyniki ogłosimy 30.12.2026 r.\n\nTrzy najciekawsze odpowiedzi wybierze jury, a zwycięzcy wybiorą swoje fotele w kolejności zajętych miejsc.\n\nZgłoszenia przyjmujemy pod rolką konkursową na Instagramie @ania.istado oraz na moim profilu Ania Walaszek na Facebooku. Obowiązuje jedna wspólna pula zgłoszeń. Każda osoba może zgłosić się tylko raz – liczy się pierwsze zgłoszenie.\n\nA TERAZ COŚ DLA WSZYSTKICH, NIE TYLKO DLA ZWYCIĘZCÓW!\n\nW salonie OKES Meble trwa wielka wyprzedaż magazynowa! Kanapy, łóżka, fotele i inne meble w rewelacyjnych cenach!\n\nA dla mojej społeczności mam dodatkowo:\n\n20% RABATU Z KODEM ANIA20!\n\nWystarczy, że odwiedzicie salon i podacie hasło ANIA20. Koniecznie o nim pamiętajcie!\n\nOKES Meble – Świebodzin, ul. Sobieskiego 20B.\n\nPełny regulamin konkursu: [ https://docs.google.com/document/d/1LQ_I4kuhjJ2EraficssslWZW0-fya8ggWxbM2BVrTJ0/edit?usp=drivesdk ]\n\nZachęcam Was również do obserwowania OKES Meble, żeby nie przegapić wyników i kolejnych okazji. Nie jest to jednak warunek udziału w konkursie.\n\nPowodzenia, kochani!\n\nKonkurs nie jest sponsorowany, wspierany ani administrowany przez Meta Platforms, Inc., Instagram ani Facebook.\n\n#konkurs #okesmeble #aniaistado #fotel #meble wyprzedaż\n\n• Świebodzin • konkurs świąteczny • ANIA20",
    "prizes": "• Do wygrania są aż TRZY fotele, po jednym dla trzech zwycięzców!\n• Co zrobić, żeby wygrać?",
-   "prizeCount": 3,
+   "prizeCount": 1,
    "judging": "jury",
    "location": null,
    "local": false,
@@ -34155,7 +33783,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -34194,7 +33822,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-20"
   },
   {
@@ -34233,7 +33861,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -34271,7 +33899,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -34309,7 +33937,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -34384,7 +34012,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-29",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -34422,7 +34050,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -34460,7 +34088,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -34496,10 +34124,10 @@
     "follow": true,
     "tags": 0
    },
-   "comments": 721,
-   "commentsAt": "2026-12-21",
+   "comments": 845,
+   "commentsAt": "2026-12-23",
    "firstSeen": "2026-12-17",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -34537,7 +34165,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -34760,7 +34388,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -34798,7 +34426,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -34836,7 +34464,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -34874,7 +34502,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -34912,8 +34540,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -34950,7 +34578,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -34988,7 +34616,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-17",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -35027,7 +34655,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35065,7 +34693,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35104,7 +34732,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-11",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35142,7 +34770,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -35180,7 +34808,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35218,7 +34846,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35256,7 +34884,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -35294,7 +34922,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35333,8 +34961,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -35371,7 +34999,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35409,7 +35037,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35448,7 +35076,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35486,7 +35114,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -35524,7 +35152,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35562,7 +35190,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -35600,7 +35228,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35638,7 +35266,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35676,7 +35304,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35714,8 +35342,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-08",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -35753,7 +35381,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35791,7 +35419,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35829,8 +35457,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-08",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -35867,7 +35495,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -35906,7 +35534,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -35944,7 +35572,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -35982,7 +35610,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -36020,7 +35648,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36058,7 +35686,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36096,7 +35724,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36134,7 +35762,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-29",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -36172,7 +35800,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36210,7 +35838,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36248,7 +35876,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-27",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -36286,8 +35914,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-28",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -36324,8 +35952,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-08",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -36362,7 +35990,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36400,7 +36028,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36438,7 +36066,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36476,7 +36104,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36514,7 +36142,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36552,7 +36180,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36590,7 +36218,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36628,7 +36256,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36666,7 +36294,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -36704,7 +36332,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36743,7 +36371,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-26",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36782,7 +36410,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36820,7 +36448,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36858,7 +36486,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -36897,7 +36525,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -36936,7 +36564,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -36974,8 +36602,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-08",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -37012,8 +36640,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-23",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [],
@@ -37341,11 +36969,11 @@
     "follow": true,
     "tags": 1
    },
-   "comments": 10,
-   "commentsAt": "2026-12-21",
+   "comments": 16,
+   "commentsAt": "2026-12-23",
    "origin": "ig",
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-21",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -37489,11 +37117,11 @@
     "follow": true,
     "tags": 0
    },
-   "comments": 695,
-   "commentsAt": "2026-12-21",
+   "comments": 864,
+   "commentsAt": "2026-12-23",
    "origin": "ig",
    "firstSeen": "2026-12-18",
-   "seenAt": "2026-12-21",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-18"
   },
   {
@@ -37642,7 +37270,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -37680,8 +37308,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:konkurs-wejscie-zimowa-podroz-z-grey-goose",
+   "title": "Konkurs \"Wejście — Zimowa Podróż z Grey Goose\"",
+   "org": "Aktywacje Sp. z o. o.",
+   "url": "http://konkursgreygoose.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-wejscie-zimowa-podroz-z-grey-goose",
+   "platform": "www",
+   "start": "2026-12-23",
+   "end": "2027-01-03",
+   "results": null,
+   "task": "Kup GREY GOOSE 0,7L i odpowiedz na pytanie\nMoje idealne zimowe Bon Voyage to...? (maksymalnie 300 znaków pisarskich włącznie ze „spacjami”).\n\nZakup do 29.12.2026\nZgłoszenie do 03.01.2027",
+   "prizes": "• 1 voucher na wakacje.pl o wartości 10.000 zł\n• 10 walizek GreyGoose o wartości 400zł",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -37718,7 +37384,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -37756,7 +37422,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -37789,11 +37455,11 @@
     "follow": true,
     "tags": 2
    },
-   "comments": 31,
-   "commentsAt": "2026-12-14",
+   "comments": 155,
+   "commentsAt": "2026-12-23",
    "origin": "ig",
    "firstSeen": "2026-12-14",
-   "seenAt": "2026-12-14",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-14"
   },
   {
@@ -37826,11 +37492,11 @@
     "follow": false,
     "tags": 0
    },
-   "comments": 955,
-   "commentsAt": "2026-12-22",
+   "comments": 1028,
+   "commentsAt": "2026-12-23",
    "origin": "ig",
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-16"
   },
   {
@@ -37868,7 +37534,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -37906,7 +37572,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-26",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38020,8 +37686,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:konkurs-hairmate-after-dark-wygraj-bizuterie-ania-kruk-rossmann",
+   "title": "Konkurs \"Hairmate After Dark – wygraj biżuterię Ania Kruk\" Rossmann",
+   "org": "hairmate.com",
+   "url": "https://konkurs.hairmate.com/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-hairmate-after-dark-wygraj-bizuterie-ania-kruk-rossmann",
+   "platform": "www",
+   "start": "2026-12-17",
+   "end": "2027-01-06",
+   "results": null,
+   "task": "• Kup 1 produkt HAIRMATE w Rossmannie i zachowaj paragon*\n*Oferta nie dotyczy produktów w wersji mini\n• Wypełnij formularz i odpowiedz na pytanie konkursowe: CO WEDŁUG CIEBIE LEPIEJ WIDAĆ PO ZMROKU? (max. 1000 znaków)\n• Zgarnij wyjątkowy zestaw biżuterii ANIA KRUK!\n• Zakup produktów do 06.01, zgłoszenia do konkursu 10.01",
+   "prizes": "• 10x zestaw biżuterii marki Ania Kruk o wartości 1 000,00 zł brutto\n• 100x zestaw kosmetyków Hairmate o wartości 200,00 zł brutto",
+   "prizeCount": 110,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -38058,7 +37762,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38097,7 +37801,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -38136,7 +37840,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38212,7 +37916,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -38250,7 +37954,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-17",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -38288,7 +37992,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-30",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38326,7 +38030,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38364,7 +38068,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38402,7 +38106,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38478,7 +38182,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-10",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38517,7 +38221,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -38555,7 +38259,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38593,7 +38297,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38631,7 +38335,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38743,7 +38447,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38781,7 +38485,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -38819,7 +38523,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38895,7 +38599,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -38971,7 +38675,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39009,7 +38713,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39047,7 +38751,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39085,7 +38789,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39123,8 +38827,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
+   "id": "ek:konkurs-samsung-x-gog-wspomnienia-z-gier-na-zawsze",
+   "title": "Konkurs \"Samsung x GOG - Wspomnienia z gier na zawsze\"",
+   "org": "betteragency.pro",
+   "url": "https://betteragency.pro/wspomnienia_z_gier/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-samsung-x-gog-wspomnienia-z-gier-na-zawsze",
+   "platform": "www",
+   "start": "2026-12-14",
+   "end": "2027-01-15",
+   "results": null,
+   "task": "Weź udział w konkursie i wygraj limitowany dysk zewnętrzny Samsung P9 SSD 1TB z 20 grami od GOG. Wejdź na jeden z profili wylistowanych poniżej, znajdź post konkursowy i odpowiedz w komentarzu na zadane tam pytanie. Konkurs trwa do 15 stycznia 2027 r. godz. 23:59. Musisz posiadać konto GOG, żeby odebrać nagrodę",
+   "prizes": "29 x Dysk SSD Z GRAMI NA PLATFORMIE GOG",
+   "prizeCount": 29,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -39161,7 +38903,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-10",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39199,7 +38941,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-17",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -39237,7 +38979,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -39312,7 +39054,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-24",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -39350,7 +39092,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-24",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-19"
   },
   {
@@ -39389,7 +39131,7 @@
    "comments": 2276,
    "commentsAt": "2026-11-20",
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21",
    "answers": [
     "Moment, w którym telefon pokazuje 1% baterii… a ładowarka jest w zasięgu ręki 🔋😮‍💨 Ta ulga mogłaby lecieć w pętli bez końca."
@@ -39430,7 +39172,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39468,7 +39210,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-01",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39506,8 +39248,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-swietuj-18-te-urodziny-rankomat-i-wygraj-nagrody",
+   "title": "Konkurs \"Świętuj 18-te urodziny Rankomat i wygraj nagrody\"",
+   "org": "Ubezpieczenia Rankomat.pl Sp. z o. o.",
+   "url": "https://www.facebook.com/rankomatpl/posts/pfbid04hHiwJXtMNAVhrssvY7Jt6wLMPuE5Qx42RqQhs4j5sez3uX5VuMzTYyGpxDrjnk4l",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-swietuj-18-te-urodziny-rankomat-i-wygraj-nagrody",
+   "platform": "facebook",
+   "start": "2026-12-21",
+   "end": "2027-01-24",
+   "results": null,
+   "task": "Opowiedz w komentarzu o swojej pierwszej samodzielnej podróży! (w kolejnych etapach inne pytania)\nLiczy się ciekawa historia i kreatywność Twojej odpowiedzi. Możesz dodać zdjęcie, ale nie jest to konieczne (max 2000 znaków).\n\nCo tydzień wybierzemy 4 zwycięzców:\n3 osoby otrzymają nagrody tygodnia. 1 najlepsza odpowiedź awansuje do wielkiego finału.",
+   "prizes": "W każdym z 5 etapów tygodniowych:\n\n• 3x nagrody tygodnia - vouchery o wartości 1800 zł każdy (co tydzień do innego serwisu)\nW wielkim finale:\n\n• 1x nagroda główna - 18 000 zł na wakacje.pl\n• 4x = nagrody finałowe w postaci bonu o wartości 1800 zł na allegro.pl",
+   "prizeCount": 8,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -39544,7 +39325,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39620,7 +39401,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39658,8 +39439,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:konkurs-cillit-bang-czas-na-zimowy-relaks-biedronka",
+   "title": "Konkurs \"Cillit Bang - czas na zimowy relaks\" Biedronka",
+   "org": "Columbit Sp. z o. o.",
+   "url": "https://www.konkurscillitbang.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-cillit-bang-czas-na-zimowy-relaks-biedronka",
+   "platform": "www",
+   "start": "2026-12-23",
+   "end": "2027-01-31",
+   "results": null,
+   "task": "Kup minimum 2 produkty marki Cillit Bang w dowolnym sklepie sieci Biedronka. Odpowiedz na pytanie konkursowe:\nCo sprawia, że możesz powiedzieć: Tak! Teraz jest czas na zimowy relaks?",
+   "prizes": "• 1x Voucher Wakacje.pl o wartości 20 000 zł\n• 2x 3 500 zł na zakup konsoli do gier! (w postaci elektronicznej karty do sieci Euro)\n• 50x E-kod na zakupy w Biedronce o wartości 250 zł",
+   "prizeCount": 53,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2026-12-23",
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -39696,8 +39515,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [
@@ -39734,7 +39553,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39772,7 +39591,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39810,7 +39629,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39848,7 +39667,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39886,7 +39705,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39924,7 +39743,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -39962,7 +39781,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40000,7 +39819,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40039,7 +39858,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40077,7 +39896,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40115,7 +39934,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40153,7 +39972,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40228,7 +40047,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   },
   {
@@ -40266,7 +40085,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40304,7 +40123,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40342,7 +40161,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40380,7 +40199,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40418,7 +40237,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40456,7 +40275,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40494,7 +40313,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40532,7 +40351,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40607,7 +40426,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40645,7 +40464,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40683,7 +40502,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40721,7 +40540,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40759,7 +40578,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40797,7 +40616,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40835,7 +40654,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40873,7 +40692,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40911,7 +40730,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40949,7 +40768,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -40987,8 +40806,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2026-12-22",
-   "fetchedAt": "2026-12-18"
+   "seenAt": "2026-12-23",
+   "fetchedAt": "2026-12-23"
   },
   {
    "cats": [],
@@ -41062,7 +40881,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -41100,7 +40919,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-21"
   },
   {
@@ -41138,7 +40957,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2026-12-22",
+   "seenAt": "2026-12-23",
    "fetchedAt": "2026-12-22"
   }
  ],
@@ -41162,7 +40981,6 @@
   "konkurs-eska-zrob-to-po-raz-pierwszy": "2026-09-25",
   "konkurs-fujifilm-moment-street-photo-awards-2026": "2026-10-31",
   "konkurs-giveaway-alert": "2026-10-31",
-  "konkurs-jazda-do-szkoly-dino": "2026-09-23",
   "konkurs-jesienna-wyprawa-marzen": "2026-09-30",
   "konkurs-k-scan-to-moj-sposob-na": "2026-11-19",
   "konkurs-kierunek-dobry-smak-dino": "2026-11-12",
@@ -41231,7 +41049,6 @@
   "vi-konkurs-wokalny-im-zbigniewa-wodeckiego-soba-byc": "2026-11-11",
   "vii-ogolnopolski-konkurs-testowy-krus-rola-rolnika-by-upadku-unikal": "2026-11-17",
   "wygraj-100-zl-do-wydania-w-sekretach-piekarza-w-krakowie": "2026-10-31",
-  "wygraj-2-dniowy-pobyt-w-luksusowym-domu": "2026-09-23",
   "wygraj-gotowke-i-gadzety-w-radiu-zlote-przeboje": "2026-10-19",
   "wygraj-gta-vi-na-ps5-i-inne-nagrody": "2026-11-30",
   "wygraj-metamorfoze-z-wella-professionals": "2026-11-19",
