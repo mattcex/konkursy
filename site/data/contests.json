@@ -1,9 +1,9 @@
 {
- "updatedAt": "2027-01-01T13:44:11.541Z",
+ "updatedAt": "2027-01-02T12:21:14.683Z",
  "since": "2026-11-20",
  "source": "e-konkursy.info + data/curated.json + Instagram (Apify)",
- "igFetchedAt": "2027-01-01",
- "count": 984,
+ "igFetchedAt": "2027-01-02",
+ "count": 1039,
  "contests": [
   {
    "cats": [
@@ -40,7 +40,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -729,7 +729,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -2710,7 +2710,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -3628,7 +3628,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -4793,7 +4793,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -4832,7 +4832,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -4871,7 +4871,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -5297,7 +5297,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -5797,7 +5797,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -5993,7 +5993,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -6111,7 +6111,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -6151,7 +6151,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -7266,7 +7266,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -7305,7 +7305,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -7501,7 +7501,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -8273,8 +8273,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-23",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -8351,7 +8351,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -8662,7 +8662,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -9357,7 +9357,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -10402,8 +10402,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -10440,7 +10440,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -10595,7 +10595,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -10825,7 +10825,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -11332,7 +11332,7 @@
    "comments": 77,
    "commentsAt": "2026-11-21",
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31",
    "answers": [
     "Listopad 2006, Stary Rynek. Stoję w tłumie z zadartą głową, tata trzyma mnie za rękę, a punktualnie w południe koziołki wychodzą z wieży i zaczynają się trykać – i nie mam wątpliwości, że robią to tylko dla mnie 😄 Potem rogal świętomarciński dzielony na pół, lukier na rękawie kurtki i uśmiech, którego nie da się zetrzeć do wieczora. Minęło 20 lat, a kiedy słyszę hejnał z ratusza, uśmiecham się dokładnie tak samo – tylko zęby mam już własne, a nie mleczne 😁",
@@ -11840,7 +11840,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -13191,7 +13191,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
   },
   {
@@ -15807,8 +15807,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -16117,7 +16117,7 @@
    "comments": 3,
    "commentsAt": "2026-11-26",
    "firstSeen": "2026-11-26",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -16156,7 +16156,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -16387,7 +16387,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-30",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -16468,7 +16468,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -17587,7 +17587,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
   },
   {
@@ -17974,7 +17974,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-06",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -18744,7 +18744,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -18977,7 +18977,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-01",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -19668,7 +19668,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-26",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -20049,7 +20049,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -20628,7 +20628,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -21243,7 +21243,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -21361,7 +21361,7 @@
    "comments": 115,
    "commentsAt": "2026-11-21",
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31",
    "answers": [
     "Ten weekend należy się mojej mamie, która przez lata pakowała walizki dla całej rodziny, a sama nigdy nie wyjechała tylko dla siebie. Chcę, żeby choć raz to ona obudziła się z widokiem na Giewont, bez listy obowiązków i bez gotowania dla wszystkich. Niech te Święta będą pierwszymi, w których to ona dostaje odpoczynek, zamiast go wszystkim organizować.",
@@ -21940,7 +21940,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -22134,7 +22134,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
   },
   {
@@ -22712,7 +22712,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-29"
   },
   {
@@ -22867,7 +22867,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-05",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -22943,7 +22943,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-29",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-29"
   },
   {
@@ -23251,7 +23251,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-26",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -23442,7 +23442,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
   },
   {
@@ -24213,270 +24213,6 @@
    "firstSeen": "2026-12-16",
    "seenAt": "2026-12-29",
    "fetchedAt": "2026-12-26"
-  },
-  {
-   "cats": [],
-   "id": "ig:Dgme3HIoAgQ",
-   "title": "Rozdanie @lupireparfum: Wybierzemy 2 osoby, do których trafią nasze zestawy perfum.",
-   "org": "@lupireparfum",
-   "url": "https://www.instagram.com/p/Dgme3HIoAgQ/",
-   "src": "https://www.instagram.com/p/Dgme3HIoAgQ/",
-   "platform": "instagram",
-   "start": "2026-12-06",
-   "end": "2026-12-25",
-   "endGuess": true,
-   "results": "2026-12-26",
-   "task": "ŚWIĄTECZNE ROZDANIE Z LUPIRE!\n\nŚwięta to idealny czas na piękne niespodzianki, dlatego przygotowaliśmy dla Was coś wyjątkowego!\n\nDo wygrania zestaw perfum LUPIRE, który może stać się Twoim świątecznym prezentem lub sprawić radość komuś bliskiemu.\n\nJak wziąć udział?\nZaobserwuj nasz profil @lupire\nPolub ten post\nOznacz w komentarzu osobę, z którą dzielisz świąteczną magię i napisz dlaczego. te perfumy mają trafić właśnie do Was!\n\nIm bardziej kreatywny komentarz i odpowiedź tym lepiej. Wybierzemy 2 osoby, do których trafią nasze zestawy perfum.\n\nWyniki ogłosimy 26.12.2026\n\nPowodzenia i pachnących Świąt!",
-   "prizes": "• Wybierzemy 2 osoby, do których trafią nasze zestawy perfum.\n• Do wygrania zestaw perfum LUPIRE, który może stać się Twoim świątecznym prezentem lub sprawić radość komuś bliskiemu.",
-   "prizeCount": 1,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 1
-   },
-   "comments": 48,
-   "commentsAt": "2026-12-08",
-   "origin": "ig",
-   "firstSeen": "2026-12-08",
-   "seenAt": "2026-12-08",
-   "fetchedAt": "2026-12-08"
-  },
-  {
-   "cats": [],
-   "id": "ig:DhC1uE7gqpM",
-   "title": "Rozdanie @konessokawiarnia: nagroda na zdjęciu w poście",
-   "org": "@konessokawiarnia",
-   "url": "https://www.instagram.com/p/DhC1uE7gqpM/",
-   "src": "https://www.instagram.com/p/DhC1uE7gqpM/",
-   "platform": "instagram",
-   "start": "2026-12-18",
-   "end": "2026-12-25",
-   "endGuess": true,
-   "results": null,
-   "task": "ROZDANIE\n\nZgodnie z naszą obietnicą, mamy dla Was kolejne rozdanie. Zadbaliśmy już o słodkości na Waszym świątecznym stole, a teraz czas na uzupełnienie ziaren\n\nobserwujcie nasz profil\nudostępnijcie ten post\nzostawcie komentarz, w którym napiszecie czy wolicie kawę czarną czy z mlekiem\n\nRozdanie potrwa do niedzieli do godziny 20:00, a już w poniedzialek wybierzemy aż 4 osoby (2 na IG 2 na FB), które zgarną po 1 kg ziaren @tripcoffee_pl Laponia\n\nCzy to nie idealny prezent na Święta?",
-   "prizes": "",
-   "prizeCount": 4,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": true,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 0
-   },
-   "comments": 420,
-   "commentsAt": "2026-12-20",
-   "origin": "ig",
-   "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-20",
-   "fetchedAt": "2026-12-20"
-  },
-  {
-   "cats": [],
-   "id": "ig:DhFKsGyJ5i9",
-   "title": "Konkurs @piknik.pol: Podziel się w komentarzach swoją świąteczną chwilą z Pik-Nik i wygraj produkty Pik-Nik or…",
-   "org": "@piknik.pol",
-   "url": "https://www.instagram.com/p/DhFKsGyJ5i9/",
-   "src": "https://www.instagram.com/p/DhFKsGyJ5i9/",
-   "platform": "instagram",
-   "start": "2026-12-18",
-   "end": "2026-12-25",
-   "endGuess": true,
-   "results": null,
-   "task": "KONKURS BOŻONARODZENIOWY!\n\nOkres świąteczny jest pełen chwil, które chce się zachować. Od wesołych zimowych przygód po przytulne wieczory w gronie bliskich i małe, smakowite przerwy z Pik-Nik.\n\nW tym roku chcemy zachęcić Cię nie tylko do życia chwilą, ale także do jej uwiecznienia!\n\nPodziel się w komentarzach swoją świąteczną chwilą z Pik-Nik i wygraj produkty Pik-Nik oraz analogowy aparat fotograficzny, którym uwiecznisz nowe wspomnienia.\n\nNiech te Święta Bożego Narodzenia będą pełne pięknych chwil, pysznych przekąsek i wspomnień, do których chce się wracać!\n\nZwycięzców wyłonimy w drodze losowania, a informację o wygranych nagrodach opublikujemy w komentarzach 30 grudnia.",
-   "prizes": "• Podziel się w komentarzach swoją świąteczną chwilą z Pik-Nik i wygraj produkty Pik-Nik oraz analogowy aparat fotograficzny, którym uwiecznisz nowe wspomnienia.",
-   "prizeCount": 1,
-   "judging": "losowanie",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": 39,
-   "commentsAt": "2026-12-21",
-   "origin": "ig",
-   "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-21",
-   "fetchedAt": "2026-12-21"
-  },
-  {
-   "cats": [],
-   "id": "ig:DhGdD32BdlG",
-   "title": "Rozdanie @asiaopozda: Najnowszy iPhone 18 Pro w przepięknym kolorze burgundowym",
-   "org": "@asiaopozda",
-   "url": "https://www.instagram.com/p/DhGdD32BdlG/",
-   "src": "https://www.instagram.com/p/DhGdD32BdlG/",
-   "platform": "instagram",
-   "start": "2026-12-18",
-   "end": "2026-12-25",
-   "endGuess": true,
-   "results": null,
-   "task": "Kochani, z okazji nadchodzących Świąt przygotowałam dla Was wyjątkowe ŚWIĄTECZNE ROZDANIE! 🏼\n\nCzekają na Was fantastyczne nagrody:\n\n- najnowszy iPhone 18 Pro w przepięknym kolorze burgundowym\n- głośnik Marshall\n- 3 duże zestawy kosmetyków Rituals\n- 3 mniejsze zestawy kosmetyków Rituals\n\nJak wziąć udział?\nZaobserwuj wszystkie 99 profili obserwowanych przez @your.day.agency\nkoniecznie zapoznaj się z regulaminem!\n\nZwycięzców ogłoszę już za 10 dni!\n\nTrzymam za Was mocno kciuki i życzę wszystkim powodzenia! Niech świąteczna magia przyniesie Wam szczęście!\n\nWażne: Biorąc udział w rozdaniu, akceptujesz regulamin oraz wszystkie zawarte w nim warunki. Regulamin znajdziesz w wyróżnionych relacjach na profilu @your.day.agency",
-   "prizes": "• najnowszy iPhone 18 Pro w przepięknym kolorze burgundowym\n• głośnik Marshall\n• 3 duże zestawy kosmetyków Rituals",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": true,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": true,
-    "tags": 0
-   },
-   "comments": null,
-   "commentsAt": null,
-   "origin": "ig",
-   "firstSeen": "2026-12-21",
-   "seenAt": "2026-12-21",
-   "fetchedAt": "2026-12-21"
-  },
-  {
-   "cats": [],
-   "id": "ig:DhGj7vYjTZU",
-   "title": "Konkurs @emotopic: Każdą z 5 najciekawszych odpowiedzi nagrodzimy aparatem FUJIFILM Instax Mini 12, którym u…",
-   "org": "@emotopic",
-   "url": "https://www.instagram.com/p/DhGj7vYjTZU/",
-   "src": "https://www.instagram.com/p/DhGj7vYjTZU/",
-   "platform": "instagram",
-   "start": "2026-12-18",
-   "end": "2026-12-25",
-   "results": null,
-   "task": "Czy tworzycie jeszcze rodzinne albumy?\n\nWystarczy jedno zdjęcie, by przypomnieć sobie wspólny śmiech czy rozmowę sprzed lat. Często to właśnie kadry ze zwykłych dni mają dla nas największą wartość, bo pokazują, jak dobrze być razem.\n\nPrzed nami Święta i kolejne chwile, które warto zachować na dłużej. Z tej okazji przygotowaliśmy dla Was konkurs!\n\nOpiszcie w komentarzu codzienną chwilę z bliskimi, którą chcecie zachować w rodzinnym albumie. Co sprawia, że jest dla Was wyjątkowa?\n\nKażdą z 5 najciekawszych odpowiedzi nagrodzimy aparatem FUJIFILM Instax Mini 12, którym uwiecznicie wspomnienia.\n\nNa Wasze zgłoszenia czekamy do 25.12.2026 r., do godz. 23:59.\n\nRegulamin: https://bit.ly/4lDAm4P\n\nChcecie pokazać więcej rodzinnych chwil i zgłosić się do współpracy z EMOTOPIC? Napiszcie do naszej skrzynki ambasadorskiej: kontakt@yourpharmaceris.com.. Szukamy rodzin do nowego cyklu, a wybrane osoby mogą pojawić się w publikacjach EMOTOPIC.\n\nPodzielcie się z nami tym, co dla Was znaczy być razem!",
-   "prizes": "• Każdą z 5 najciekawszych odpowiedzi nagrodzimy aparatem FUJIFILM Instax Mini 12, którym uwiecznicie wspomnienia.",
-   "prizeCount": 1,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": false,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": 407,
-   "commentsAt": "2026-12-23",
-   "origin": "ig",
-   "firstSeen": "2026-12-19",
-   "seenAt": "2026-12-23",
-   "fetchedAt": "2026-12-19"
-  },
-  {
-   "cats": [],
-   "id": "ig:DhGJPYNocoV",
-   "title": "Rozdanie @meggxv: nagroda na zdjęciu w poście",
-   "org": "@meggxv",
-   "url": "https://www.instagram.com/p/DhGJPYNocoV/",
-   "src": "https://www.instagram.com/p/DhGJPYNocoV/",
-   "platform": "instagram",
-   "start": "2026-12-18",
-   "end": "2026-12-25",
-   "endGuess": true,
-   "results": null,
-   "task": "Tym rozdaniem chciałabym podziękować wam za każde wsparcie, które od was dostaje 🏻 Życzę powodzenia!\n\nZasady rozdania:\n1. Obserwacja tutaj i na TikToku: meggxv\n2. Polubić i skomentować ten film.\n3. Polubić, skomentować i repostować kilka najnowszych postów na dwóch aplikacjach.",
-   "prizes": "",
-   "prizeCount": 1,
-   "judging": "?",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": true,
-    "shareOptional": false,
-    "purchase": false,
-    "app": true,
-    "content": false,
-    "follow": false,
-    "tags": 0
-   },
-   "comments": null,
-   "commentsAt": null,
-   "origin": "ig",
-   "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-21",
-   "fetchedAt": "2026-12-20"
-  },
-  {
-   "cats": [],
-   "id": "ig:DhI2HnPz0J-",
-   "title": "Rozdanie @bobowozki_leszno: Wybierzemy 5 najbardziej kreatywnych życzeń, a ich autorzy otrzymają prezenty.",
-   "org": "@bobowozki_leszno",
-   "url": "https://www.instagram.com/p/DhI2HnPz0J-/",
-   "src": "https://www.instagram.com/p/DhI2HnPz0J-/",
-   "platform": "instagram",
-   "start": "2026-12-19",
-   "end": "2026-12-25",
-   "results": "2027-01-10",
-   "task": "ŚWIĄTECZNE ROZDANIE!\n\nŚwięta to czas prezentów, niespodzianek i dzielenia się radością!\nDlatego mamy dla Was niespodziankę\n\nWspólnie z firmą @sorino_eu rozdajemy aż 5 zestawów: Lusterko + mata samochodowa!\n\nChcesz zgarnąć jeden z nich? To naprawdę proste!\n\nCo trzeba zrobić?\n\nPolub profil BoboWózki Leszno oraz profil @sorino_eu\nUdostępnij tę rolkę na swoim profilu głównym.\nW komentarzu pod rolką napisz kreatywne, świąteczne życzenia!\n\nWybierzemy 5 najbardziej kreatywnych życzeń, a ich autorzy otrzymają prezenty.\n\nRozdanie trwa do 25 grudnia\nWyniki ogłosimy 10 stycznia\n\nNie czekaj! Dołącz do zabawy",
-   "prizes": "• Wybierzemy 5 najbardziej kreatywnych życzeń, a ich autorzy otrzymają prezenty.\n• Chcesz zgarnąć jeden z nich?\n• Wspólnie z firmą @sorino_eu rozdajemy aż 5 zestawów: Lusterko + mata samochodowa!",
-   "prizeCount": 5,
-   "judging": "jury",
-   "location": null,
-   "local": false,
-   "flags": {
-    "creative": false,
-    "stay": false,
-    "party": false,
-    "fbShare": false,
-    "igShare": true,
-    "shareOptional": false,
-    "purchase": false,
-    "app": false,
-    "content": true,
-    "follow": true,
-    "tags": 0
-   },
-   "comments": 6,
-   "commentsAt": "2026-12-20",
-   "origin": "ig",
-   "firstSeen": "2026-12-20",
-   "seenAt": "2026-12-20",
-   "fetchedAt": "2026-12-20"
   },
   {
    "cats": [
@@ -25811,7 +25547,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -28504,7 +28240,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -29729,7 +29465,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -30306,7 +30042,8 @@
   },
   {
    "cats": [
-    "konkursy-promocyjne"
+    "konkursy-zakonczone",
+    "konkursy-promocyjne-zakonczone"
    ],
    "id": "ek:konkurs-zima-warto-byc-na-ty-w-dino-18",
    "title": "Konkurs \"Zimą warto być na TY w Dino\" 18+",
@@ -30339,8 +30076,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-08",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -30605,7 +30342,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -31959,6 +31696,44 @@
   },
   {
    "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:gdansk-wygraj-zaproszenie-na-spektakl-opowiesc-wigilijna-wrzeszcz",
+   "title": "Gdańsk: Wygraj zaproszenie na spektakl \"Opowieść wigilijna. Wrzeszcz\"",
+   "org": "trojmiasto.pl",
+   "url": "https://www.trojmiasto.pl/konkursy/konkurs-20934/",
+   "src": "https://www.e-konkursy.info/konkurs/gdansk-wygraj-zaproszenie-na-spektakl-opowiesc-wigilijna-wrzeszcz",
+   "platform": "www",
+   "start": "2026-12-28",
+   "end": "2027-01-02",
+   "results": null,
+   "task": "Odpowiedz na pytanie konkursowe:\nKto odpowiada za scenariusz spektaklu „Opowieść wigilijna. Wrzeszcz”? Podaj imię i nazwisko.\nPrześlij odpowiedź przed końcem konkursu\nNagrody będą do odebrania przed spektaklem.",
+   "prizes": "Podwójna wejściówka na spektakl",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Gdańsk",
+   "local": true,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
     "konkursy-social-media",
     "konkursy-na-facebooku"
    ],
@@ -31993,8 +31768,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32032,7 +31807,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-30",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-30"
   },
   {
@@ -32114,6 +31889,82 @@
    "cats": [
     "konkursy-aktualne"
    ],
+   "id": "ek:konkurs-batiste-colour-dry-shampoo-test-recenzentek",
+   "title": "Konkurs \"Batiste Colour Dry Shampoo test Recenzentek\"",
+   "org": "wizaz.pl",
+   "url": "https://wizaz.pl/klub-recenzentki/batiste-colour-dry-shampoo-test-recenzentek",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-batiste-colour-dry-shampoo-test-recenzentek",
+   "platform": "www",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "results": null,
+   "task": "Wejdź na stronę konkursową na portalu Wizaz.pl. Wypełnij formularz zgłoszeniowy i odpowiedz na pytania rekrutacyjne. Wyślij zgłoszenie i czekaj na ogłoszenie listy 100 Recenzentek.",
+   "prizes": "100x zestaw produktów zawierający 4 suche szampony Batiste Colour Dry Shampoo (Blonde, Brunette, Dark Brunette, Black) o wartości około 120 zł każdy",
+   "prizeCount": 100,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
+   "id": "ek:konkurs-mayballine-tusz-eyeliner-spray-tint-test-recenzentek",
+   "title": "Konkurs \"Mayballine tusz, eyeliner, spray, tint - test recenzentek\"",
+   "org": "wizaz.pl",
+   "url": "https://wizaz.pl/klub-recenzentki/mayballine-tusz-eyeliner-spray-tint-test-recenzentek",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-mayballine-tusz-eyeliner-spray-tint-test-recenzentek",
+   "platform": "www",
+   "start": "2026-12-29",
+   "end": "2027-01-03",
+   "results": null,
+   "task": "Wystarczy wypełnić ankietę.\n\nKonkurs dla zarejestrowanych.",
+   "prizes": "W skład każdego zestawu przeznaczonego dla laureatek testu wchodzą:\n\n• Maybelline New York Dream Wing Mascara Black,\n• Maybelline New York Flash Wing Liner – kolor czarny,\n• Maybelline New York Super Stay Icy Tint – odcień 001,\n• Maybelline New York CryoBlur Setting Spray\nPrzybliżona wartość jednego zestawu: 267,96 zł.",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
    "id": "ek:konkurs-mistrzostwa-polski-w-wymowkach",
    "title": "Konkurs \"Mistrzostwa Polski w Wymówkach\"",
    "org": "Coral Travel Poland Sp. z o. o.",
@@ -32145,8 +31996,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32183,8 +32034,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-plastyczny-swiateczny-bolid-mikolaja",
+   "title": "Konkurs plastyczny \"Świąteczny bolid Mikołaja\"",
+   "org": "st-majewski.pl",
+   "url": "https://www.facebook.com/photo/?fbid=1632947075542132&set=a.556767883160062",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-plastyczny-swiateczny-bolid-mikolaja",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-03",
+   "results": null,
+   "task": "Wyobraźcie sobie, że w tym roku Święty Mikołaj zamienia sanie na wyścigówkę. Chwyćcie za kredki i narysujcie wspólnie z dzieckiem świąteczny bolid Mikołaja – może mieć choinkowy lakier, turbodoładowanie z pierników albo bagażnik pełen prezentów!\nZdjęcie gotowej pracy opublikujcie w komentarzu pod postem\nLiczy się dziecięca fantazja, radość tworzenia i feeria barw",
+   "prizes": "MEGA ZESTAW HOT WHEELS, a w nim:\n\n• zestaw 36 kredek Bambino\n• tor samochodowy",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": true,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32222,8 +32112,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32260,8 +32150,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32314,9 +32204,9 @@
    "start": "2026-12-28",
    "end": "2027-01-03",
    "results": null,
-   "task": "• Kup min. 2 produkty soSER Hochland w dniach 28.12.2026 - 3.01.2027 w sieci sklepów Biedronka\n• Zachowaj paragon z numerem transakcji i sklepu\n• Wypełnij formularz zgłoszeniowy podając wymagane dane osobowe oraz numer transakcji/paragonu\n• Prześlij zgłoszenie do organizatora w wyznaczonym terminie. Akceptowane są zarówno paragony fizyczne, jak i e-paragony.",
-   "prizes": "1x bon na zakupy w sieci Biedronka o wartości: 15 000 złotych",
-   "prizeCount": 1,
+   "task": "• Kup minimum 2 produkty soSER 175 g marki Hochland w sklepach sieci Biedronka lub w sklepie internetowym Biedronka\n• Zachowaj dowód zakupu\n• Wejdź na stronę konkursową imprezazsoserem.pl i wypełnij formularz zgłoszeniowy, podając dane z dowodu zakupu\n• Odpowiedz na pytanie konkursowe:\nJaką przekąską z soSER’em rozkręciłbyś sylwestrową imprezę?",
+   "prizes": "• Nagroda główna: 1x Roczne zakupy w Biedronce – bony zakupowe o łącznej wartości 15 000 zł.\n• Nagrody dodatkowe: 20x Głośnik Bluetooth JBL PartyBox On-the-Go 2.",
+   "prizeCount": 21,
    "judging": "?",
    "location": null,
    "local": false,
@@ -32336,8 +32226,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32374,8 +32264,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32412,8 +32302,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-23",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:suwalki-wygraj-ksiazke-2040-do-ogdz-1600",
+   "title": "Suwałki: Wygraj książkę \"2040\" do ogdz. 16:00",
+   "org": "niebywalesuwalki.pl",
+   "url": "https://www.niebywalesuwalki.pl/2026/12/2040-robert-czarkowski-recenzja-ksiazki/",
+   "src": "https://www.e-konkursy.info/konkurs/suwalki-wygraj-ksiazke-2040-do-ogdz-1600",
+   "platform": "www",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "results": null,
+   "task": "Pytanie konkursowe:\nCo zrobił(a)byś jako pierwsze, gdyby w 2040 roku odebrano Ci wolność słowa?\n\nOdpowiedzi prosimy przesyłać na adres: redakcja@niebywalesuwalki.pl do 3 stycznia do godz. 16:00. Autorów trzech najciekawszych odpowiedzi nagrodzimy książkami.",
+   "prizes": "trzy egzemplarze książki \"2040\" Roberta Czarkowskiego",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": "Suwałki",
+   "local": true,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32451,8 +32379,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32490,8 +32418,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32528,8 +32456,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-instagram"
+   ],
+   "id": "ek:wygraj-wieczor-pelen-wrazen-z-gosh-i-sour-w-warszawie",
+   "title": "Wygraj wieczór pełen wrażeń z GOSH i SOUR w Warszawie!",
+   "org": "GOSH Polska",
+   "url": "https://www.instagram.com/p/Dhe6nqOgfNO/",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-wieczor-pelen-wrazen-z-gosh-i-sour-w-warszawie",
+   "platform": "instagram",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "results": null,
+   "task": "• Wymyśl, jak nazywałby się Twój ulubiony makijaż, gdyby był daniem w menu SOUR, i z jakich składników by się składał (inspiracja: kolekcja GOSH GLOW & GO!)\n• Opublikuj odpowiedź w komentarzu pod postem konkursowym\n• Możesz zgłaszać się wielokrotnie, bez limitu\n• Mile widziane: obserwowanie profili GOSH Polska i @sour.warszawa, zapisanie posta i aktywność na profilach",
+   "prizes": "Nagrody (3 osoby, każda otrzyma):\n\n• voucher do restauracji SOUR o wartości 200 zł\n• paletę do makijażu Glow & Go! 001 Glow\n• tusz do rzęs Shine Bright 001 Black\n• 3 błyszczyki Crystal (Pink, Nude, Red)\n• 2 podkłady Second Skin z egzosomami (Light, Medium)\n• 3 pomadki Iconic (Pink, Nude, Red)",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32566,8 +32533,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-instagram"
+   ],
+   "id": "ek:wygraj-zestaw-kosmetykow-od-bath-body-works",
+   "title": "Wygraj zestaw kosmetyków od Bath & Body Works!",
+   "org": "Alshaya Poland Sp. z o. o.",
+   "url": "https://www.instagram.com/p/DhhhHxnjxxy/",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-zestaw-kosmetykow-od-bath-body-works",
+   "platform": "instagram",
+   "start": "2026-12-29",
+   "end": "2027-01-03",
+   "results": null,
+   "task": "• Polub post na Instagramie od Bath & Body Works Polska oraz profil @bathandbodyworkspolska\n• Odpowiedz w komentarzu pod postem na pytanie konkursowe:\nGdyby te powracające zapachy były członkami paczki przyjaciół, to do którego z nich pasujesz najbardziej i dlaczego to właśnie on powinien trafić do Twojej łazienki?",
+   "prizes": "5 x zestaww kosmetyków: balsam do ciała Cashmere Glow, mgiełka zapachowa Open Sky, żel pod prysznic Wrapped in Vanilla, mydło do rąk w piance Chasing Daydreams oraz mydło do rąk w piance Brown Sugar & Fig",
+   "prizeCount": 5,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -32761,6 +32767,45 @@
     "konkursy-social-media",
     "konkursy-na-facebooku"
    ],
+   "id": "ek:konkurs-noworoczny83",
+   "title": "Konkurs noworoczny",
+   "org": "Vogel Transport Spedycja",
+   "url": "https://www.facebook.com/share/p/1CaPVr3vjM/?mibextid=wwXIfr",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-noworoczny83",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-04",
+   "results": null,
+   "task": "• Zaobserwuj fanpage\n• Udostępnij post konkursowy\n• W komentarzu oznacz 3 osoby, z którymi wkraczasz w Nowy Rok",
+   "prizes": "firmowe gadżety VOGEL",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": true,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 3
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
    "id": "ek:konkurs-twoja-kuchnia-twoje-oszczednosci",
    "title": "Konkurs \"Twoja kuchnia, Twoje oszczędności\"",
    "org": "Glob360 Sp. z o. o.",
@@ -32792,8 +32837,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32831,8 +32876,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media"
+   ],
+   "id": "ek:konkurs-zagadkowa-plonaca-krowa-potwor-morski-do-godz-1000",
+   "title": "Konkurs \"Zagadkowa Płonąca Krowa. Potwór Morski\" do godz. 10:00",
+   "org": "silesiadzieci.pl",
+   "url": "https://silesiadzieci.pl/konkurs/14415/do-zdobycia-dwie-ksiazki-z-autografem-autora",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-zagadkowa-plonaca-krowa-potwor-morski-do-godz-1000",
+   "platform": "www",
+   "start": "2026-12-22",
+   "end": "2027-01-04",
+   "results": null,
+   "task": "Trzeba odpowiedzieć na pytanie:\nW jakim formacie wydana jest książka „Zagadkowa Płonąca Krowa. Potwór Morski”?\nOdpowiedź (wraz z imieniem i nazwiskiem, numerem telefonu, adresem zamieszkania lub adresem paczkomatu) należy przesyłać od godz. 15 we wtorek 22 grudnia do godz. 10 w poniedziałek 4 stycznia na adres: konkurs@silesiadzieci.pl\nW tytule maila prosimy wpisać „Płonąca Krowa”.\nPamiętajcie o tym, by polubić profil na Facebooku i Instagramie.",
+   "prizes": "2 x Książka „Zagadkowa Płonąca Krowa. Potwór Morski” z autografem autora",
+   "prizeCount": 2,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32870,8 +32953,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -32908,8 +32991,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:wygraj-bilety-na-skoki-narciarskie1",
+   "title": "Wygraj bilety na skoki narciarskie!",
+   "org": "Kaufland",
+   "url": "https://www.facebook.com/photo/?fbid=1629066849244941&set=a.653909573427345",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-bilety-na-skoki-narciarskie1",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-04",
+   "results": null,
+   "task": "Dokończ zdanie w komentarzu pod postem:\nW skokach narciarskich najbardziej imponuje mi…",
+   "prizes": "10 pakietów biletów na Puchar Świata w Zakopanem (16–17 stycznia 2027 r.). Każdy z nich zawiera 2 imienne bilety",
+   "prizeCount": 10,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -32983,8 +33105,86 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-26",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-instagram"
+   ],
+   "id": "ek:konkurs-wlacz-sie-w-sylwestra-z-tauronem",
+   "title": "Konkurs \"Włącz się w Sylwestra z TAURONEM\"",
+   "org": "TAURON Polska Energia S. A.",
+   "url": "https://www.instagram.com/p/Dhk1_HgjzpP/?dmpr=MXR4aHRpa2Nhb2cyZg%3D%3D",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-wlacz-sie-w-sylwestra-z-tauronem",
+   "platform": "instagram",
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "results": null,
+   "task": "• Opublikuj zdjęcie z sylwestrowej zabawy z Dwójką. Ważne, by pojawił się na nim motyw TAURONA. To może być magentowy kapelusz, korona, logo… A może na zabawę zaprosisz Tauronka? Liczy się Twoja kreatywność\n• Napisz, co napędza Cię energią na Nowy Rok\n• Dodaj hashtag #TAURON67",
+   "prizes": "Do wygrania pięć zestawów s łuchawek AirPods!",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": true,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:wygraj-paczke-niespodzianke4",
+   "title": "Wygraj paczkę niespodziankę",
+   "org": "La-Lola-butik",
+   "url": "https://www.facebook.com/photo/?fbid=122152326921245199&set=a.122097902607245199",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-paczke-niespodzianke4",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-05",
+   "results": null,
+   "task": "• Udostępnij post na swoim profilu\n• Oznacz w komentarzu 3 koleżanki, które również lubią niespodzianki\n• Napisz w komentarzu słowo PREZENT\n• Zaobserwują fanpage La-Lola-butik",
+   "prizes": "paczka niespodzianka",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": true,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 3
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33022,8 +33222,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -33132,12 +33332,89 @@
     "follow": false,
     "tags": 0
    },
-   "comments": 120,
-   "commentsAt": "2027-01-01",
+   "comments": 141,
+   "commentsAt": "2027-01-02",
    "origin": "ig",
    "firstSeen": "2027-01-01",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:knkurs-jakie-masz-zyczenie-na-2027-rok",
+   "title": "Knkurs \"Jakie masz życzenie na 2027 rok?\"",
+   "org": "Moomin Poland",
+   "url": "https://www.facebook.com/MoominPoland/posts/pfbid0HAhbYtevRqBYdmC8T9J8HZSZPFugYqibco4cSUVgeXdhfmotEkSYaAfsvzhvfzo7l",
+   "src": "https://www.e-konkursy.info/konkurs/knkurs-jakie-masz-zyczenie-na-2027-rok",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-06",
+   "results": null,
+   "task": "Napisz w komentarzu, jakie jedno życzenie na 2027 rok wypowiesz. Dla siebie, dla kogoś bliskiego albo dla mieszkańca Doliny. Wystarczy kilka zdań.",
+   "prizes": "3 x kalendarz książkowy Muminki 2027",
+   "prizeCount": 3,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
+   "id": "ek:konkurs-15-lat-booklipspl",
+   "title": "Konkurs \"15 lat Booklips.pl\"",
+   "org": "booklips.pl",
+   "url": "https://booklips.pl/konkursy/ksiazkowe/15-lat-booklips-pl-do-wygrania-pakiety-ksiazek-aue-becky-manawatu-ci-ktorzy-mowia-ci-ktorzy-milcza-chiary-valerio/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-15-lat-booklipspl",
+   "platform": "www",
+   "start": "2026-12-29",
+   "end": "2027-01-06",
+   "results": null,
+   "task": "Aby wziąć udział w konkursie, wystarczy odpowiedzieć na dwa poniższe pytania.\n\n• Jaki tytuł nosi pierwsza książka, która ukazała się w „Serii z Żurawiem” Wydawnictwa Bo.wiem?\n• Które tytuły w „Serii z Żurawiem” opublikowano pod patronatem Booklips.pl (a co za tym idzie – nasze logo znalazło się z tyłu na okładce książki)? Wymień przynajmniej trzy pozycje.\nOdpowiedzi przesyłajcie na adres mailowy redakcji: konkursy.booklips@gmail.com z dopiskiem w temacie „Książki z Serii z Żurawiem wydawnictwa Bo.wiem na 15-lecie Booklips.pl”.",
+   "prizes": "3 pakiety dwóch powieści: „Auē” Becky Manawatu oraz „Ci, którzy mówią. Ci, którzy milczą” Chiary Valerio.",
+   "prizeCount": 3,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33174,7 +33451,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-19",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-29"
   },
   {
@@ -33212,8 +33489,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-23",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33250,8 +33527,202 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-lubianka-chwile-ktore-sie-lubi",
+   "title": "Konkurs \"Lubianka - Chwile, które się lubi\"",
+   "org": "Keino Grupa Sp. z o. o.",
+   "url": "https://www.facebook.com/story.php?story_fbid=pfbid0Jg4yEG5ixhb78uV8FH6jJFJdwida13YvgBVrhFetZF6jUE8trLEWXyxNpcyQsYS9l&id=100063626467652",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-lubianka-chwile-ktore-sie-lubi",
+   "platform": "facebook",
+   "start": "2026-12-30",
+   "end": "2027-01-06",
+   "results": null,
+   "task": "Opowiedz w komentarzu o prostym, ale wyjątkowym wspomnieniu z 2026 roku, które szczególnie zapadło Ci w pamięć.",
+   "prizes": "• Nagrody Główne (1 miejsce) – 1 x Blendy Go, rękawica kuchenna, minideseczka serduszko, słoiczek szklany na granolę, kalendarz na 2027 rok\n• Nagroda II Stopnia (2 miejsce) – 3 x lunchbox + butelka, minideseczka serduszko, słoiczek szklany na granolę, kalendarz na 2027 rok\n• Nagroda III Stopnia (3 miejsce) – 5 x rękawica kuchenna, minideseczka serduszko, słoiczek szklany na granolę, kalendarz na 2027 rok",
+   "prizeCount": 9,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-nowy-rok-nowa-przygoda",
+   "title": "Konkurs \"Nowy rok, nowa przygoda\"",
+   "org": "Urlop.pl - Głowno",
+   "url": "https://www.facebook.com/photo/?fbid=122123729523543528&set=a.122113621935543528",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-nowy-rok-nowa-przygoda",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-06",
+   "results": null,
+   "task": "• Zaobserwuj profil Urlop.pl-Głowno\n• Udostępnij post konkursowy na swoim profilu\n• Oznacz w komentarzu osobę, z którą chciałbyś wybrać się na wymarzone wakacje",
+   "prizes": "3x walizka marki Witchen",
+   "prizeCount": 3,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": true,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 1
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media"
+   ],
+   "id": "ek:konkurs-nowy-rok-w-doborowym-towarzystwie1",
+   "title": "Konkurs \"Nowy rok w doborowym towarzystwie\"",
+   "org": "CUNA",
+   "url": "https://pl-pl.facebook.com/photo.php?fbid=1624001406413662",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-nowy-rok-w-doborowym-towarzystwie1",
+   "platform": "facebook",
+   "start": "2026-12-28",
+   "end": "2027-01-06",
+   "results": null,
+   "task": "Napisz w komentarzu czego chcesz więcej robić w roku 2027 i oznacz osobę z którą chcesz te plany zrealizować!",
+   "prizes": "• 1x 300 zł\n• 1x 200 zł\n• 1x 100 zł",
+   "prizeCount": 3,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 1
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-pierwsza-zabawa-noworoczna",
+   "title": "Konkurs \"Pierwsza zabawa noworoczna\"",
+   "org": "agmART",
+   "url": "https://www.facebook.com/photo?fbid=1649441950534296&set=a.476036121208224",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-pierwsza-zabawa-noworoczna",
+   "platform": "facebook",
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "results": null,
+   "task": "Aby wziąć udział w konkursie:\n\n• Polub profil\n• Polub post\n• Zaproś w komentarzu 5 znajomych do zabawy\n• Udostępnij publicznie post konkursowy na swojej tablicy",
+   "prizes": "Bon o wartości 200 zł na wydruk dowolnej fototapety.",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": true,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 5
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-poznaj-nasz-kalendarz-kns",
+   "title": "Konkurs \"Poznaj Nasz Kalendarz KNS\"",
+   "org": "Śląska Fabryka Okien KNS",
+   "url": "https://www.facebook.com/photo/?fbid=1793816242754907&set=a.453787326757812",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-poznaj-nasz-kalendarz-kns",
+   "platform": "facebook",
+   "start": "2026-12-29",
+   "end": "2027-01-06",
+   "results": null,
+   "task": "• Polub post\n• Udostępnij go publicznie\n• W komentarzu zaproś 3 znajomych i napisz dlaczego do Ciebie powinien trafić ten kalendarz",
+   "prizes": "10x kalendarz",
+   "prizeCount": 10,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": true,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 3
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33289,8 +33760,85 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
+  },
+  {
+   "cats": [
+    "konkursy-social-media"
+   ],
+   "id": "ek:konkurs-z-pureo-health",
+   "title": "Konkurs z Pureo Health",
+   "org": "Tradix Group Sp. z o. o.",
+   "url": "https://www.facebook.com/share/p/1TL6CLxETz/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-z-pureo-health",
+   "platform": "facebook",
+   "start": "2026-12-29",
+   "end": "2027-01-06",
+   "results": null,
+   "task": "• Zaobserwuj profil i napisz w komentarzu, jaką zmianę lub nawyk chcesz wprowadzić w swoim życiu w 2027 roku i dlaczego\n• Wybierz jeden z pięciu zestawów, który najlepiej pasuje do Twoich planów",
+   "prizes": "W Konkursie przewidziano 4 nagrody:\n\n• 2 dla uczestników z Instagrama\n• 2 dla uczestników z Facebooka\nNagrodą jest wybrany przez zwycięzcę zestaw produktów marek Pureo Health oraz Pureo:\nZESTAW 1 - CZAS NA RUCH\n\n• Pureo Health Kolagen na Stawy w proszku\n• Pureo Health Diglicynian magnezu + B6\n• Pureo Health Multiwitamina Complex\n• Pureo Olejek Witalność\nZESTAW 2 - JASNY UMYSŁ\n\n• Pureo Health Kolagen 13 000\n• Pureo Health Diglicynian magnezu + B6\n• Pureo Health Omega 3 Forte\n• Pureo Olejek Koncentracja\nZESTAW 3 - PIĘKNO OD ŚRODKA\n\n• Pureo Health Kolagen Uroda+\n• Pureo Health Kwas hialuronowy\n• Pureo Health Folian 5-MTHF + Witamina C\n• Pureo olejek Geraniowy\nZESTAW 4 – LEKKI START\n\n• Pureo Health Life Balance Odchudzanie\n• Pureo Health Life Balance Metabolizm\n• Pureo Health Berberyna HCL\n• Pureo Olejek Slim\nZESTAW 5 - SZTUKA ODPOCZYWANIA\n\n• Pureo Health Ashwagandha + piperyna\n• Pureo Health Witamina B12 Forte\n• Pureo Health Life Balance Spokojny sen\n• Pureo Olejek Neroli",
+   "prizeCount": 4,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:lonkurs-swiat-baterii-nowy-rok-na-100",
+   "title": "Lonkurs Świat Baterii \"Nowy Rok na 100%\"",
+   "org": "Świat baterii",
+   "url": "https://www.facebook.com/photo/?fbid=1492372896406204&set=a.542145348095635",
+   "src": "https://www.e-konkursy.info/konkurs/lonkurs-swiat-baterii-nowy-rok-na-100",
+   "platform": "facebook",
+   "start": "2026-12-29",
+   "end": "2027-01-06",
+   "results": null,
+   "task": "W komentarzu pod postem odpowiedz na pytanie:\nNowy Rok to nowe plany, projekty i wyzwania! Na realizację jakiego postanowienia lub nowego hobby potrzebujesz w nadchodzącym roku największego zapasu energii i dlaczego to właśnie nasz zestaw powinien Ci w tym pomóc?",
+   "prizes": "• Ładowarka GC VitalCharger + 4x akumulatorki AA 2600mAh Ni-MH\n• Powerbank Power Play Pro",
+   "prizeCount": 4,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33328,7 +33876,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -33367,8 +33915,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -33522,6 +34070,43 @@
   },
   {
    "cats": [],
+   "id": "ig:DhmW4WBpFle",
+   "title": "Rozdanie @mozak_in_bookland: 3 bony do Empik o wartości 50 zł!",
+   "org": "@mozak_in_bookland",
+   "url": "https://www.instagram.com/p/DhmW4WBpFle/",
+   "src": "https://www.instagram.com/p/DhmW4WBpFle/",
+   "platform": "instagram",
+   "start": "2026-12-31",
+   "end": "2027-01-06",
+   "results": "2027-01-06",
+   "task": "Hej Kochani!\n\nKoniec roku, a jak żegnać ten 2026 to tylko z przytupem!\nZatem zapraszam Was na wyjątkowe rozdanie!\nCo należy zrobić, aby wziąć w nim udział?\n\n1. Odpowiedz na jedno proste pytanie: Który bohater książkowy sprawi, że Twój przyszły rok będzie magiczny?\n2. Obserwuj mój profil.\n3. Polub i udostępnij ten post na swoim story i oznacz mnie na nim! Będzie mi miło jeśli zaprosisz do zabawy znajomych\n4. Cierpliwie czekaj na wyniki!\n\nDo zgarnięcia 3 bony do Empik o wartości 50 zł!\n\nWyniki zostaną opublikowane pod postem i na story do 06.01.\n\nZabawa nie jest grą losową, gdyż jej zwycięzcy wybierani są na podstawie spełnienia wyżej wymienionych warunków. Konkurs nie jest jakkolwiek powiązany z Instagramem i nie ponosi on za niego odpowiedzialności.",
+   "prizes": "• Do zgarnięcia 3 bony do Empik o wartości 50 zł!",
+   "prizeCount": 3,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": true,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": 53,
+   "commentsAt": "2027-01-02",
+   "origin": "ig",
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [],
    "id": "ig:DhnnhNegYJ4",
    "title": "Rozdanie @feelfitpl: Zestaw naszych 4 kremów proteinowych (whitechoco - biała czekolada, pistachio-pistacjowy,…",
    "org": "@feelfitpl",
@@ -33550,12 +34135,51 @@
     "follow": true,
     "tags": 0
    },
-   "comments": 35,
-   "commentsAt": "2027-01-01",
+   "comments": 143,
+   "commentsAt": "2027-01-02",
    "origin": "ig",
    "firstSeen": "2027-01-01",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-noworoczny-glow",
+   "title": "Konkurs \"Noworoczny Glow\"",
+   "org": "Mary Kay Cosmetics Poland Sp. z o. o.",
+   "url": "https://www.facebook.com/photo/?fbid=1608641887967042&set=a.551217213709520",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-noworoczny-glow",
+   "platform": "facebook",
+   "start": "2026-12-27",
+   "end": "2027-01-07",
+   "results": null,
+   "task": "Napisz w komentarzu kreatywną odpowiedź, jakie jest Twoje pielęgnacyjne postanowienie na 2027 rok.",
+   "prizes": "zestaw rozświetlający: Rewitalizujące Serum C+E™ TimeWise® + Booster z Kwasem Ferulowym i Niacynamidem Clinical Solutions",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33592,8 +34216,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-opowiedz-o-swoim-rodzinnym-swiatecznym-daniu",
+   "title": "Konkurs \"Opowiedz o swoim rodzinnym świątecznym daniu\"",
+   "org": "Pripravka",
+   "url": "https://www.facebook.com/share/1CiB9niQc4/?mibextid=wwXIfr",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-opowiedz-o-swoim-rodzinnym-swiatecznym-daniu",
+   "platform": "facebook",
+   "start": "2026-12-30",
+   "end": "2027-01-07",
+   "results": null,
+   "task": "• Podaj w komentarzu pod postem nazwę ulubionej rodzinnej potrawy świątecznej\n• Opisz krótko, jak ją przygotowujecie lub jaka historia się z nią wiąże",
+   "prizes": "30 zestawów Pripravka",
+   "prizeCount": 30,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33630,8 +34293,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-17",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:suwalki-konkurs-dziki-dziki-wschod-do-godz-1500",
+   "title": "Suwałki: Konkurs \"Dziki, dziki wschód\" do godz. 15:00",
+   "org": "niebywalesuwalki.pl",
+   "url": "https://www.niebywalesuwalki.pl/2026/12/dziki-dziki-wschod-cinema-lumiere-suwalki-konkurs/",
+   "src": "https://www.e-konkursy.info/konkurs/suwalki-konkurs-dziki-dziki-wschod-do-godz-1500",
+   "platform": "www",
+   "start": "2026-12-28",
+   "end": "2027-01-07",
+   "results": null,
+   "task": "Aby wziąć udział, odpowiedzcie na pytanie:\nGdybyście mieli nakręcić trzymający w napięciu thriller w jednej z miejscowości naszego regionu – którą byście wybrali i dlaczego?\nOdpowiedzi przesyłajcie na adres redakcja@niebywalesuwalki.pl.\n\nNa zgłoszenia czekamy do 7 stycznia 2027 roku do godz. 15:00.\n\nNie zapomnijcie podać w wiadomości swojego imienia i nazwiska oraz danych kontaktowych.",
+   "prizes": "2 pojedyncze bilety na film w Cinema Lumiere w Suwałkach.",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Suwałki",
+   "local": true,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33668,8 +34369,45 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-30",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [],
+   "id": "ig:DhgTYOhRtsa",
+   "title": "Konkurs @gotpage.pl: Atrakcyjna nagroda — a to dopiero początek!",
+   "org": "@gotpage.pl",
+   "url": "https://www.instagram.com/p/DhgTYOhRtsa/",
+   "src": "https://www.instagram.com/p/DhgTYOhRtsa/",
+   "platform": "instagram",
+   "start": "2026-12-28",
+   "end": "2027-01-07",
+   "results": null,
+   "task": "KONKURS START!\n\nZ uwagi na kończący się 2026 rok mamy dla Was coś specjalnego!\nDo wygrania atrakcyjna nagroda — a to dopiero początek!\n\nJak wziąć udział? To proste:\n1 Obserwuj konto @gotpage.pl oraz @gotpagedlabiznesu (jeśli jeszcze tego nie robisz)\n2 Polub ten post\n3 Oznacz w komentarzu dwie osoby, które lubią robić zakupy w Internecie lub z którymi poszłabyś / poszedłbyś na zakupy nawet teraz\n\nCzas trwania konkursu:\nStart: teraz!\nKoniec: 07.01.2027r. o godz. 21:00\nPo zakończeniu wyłonimy zwycięzcę i ogłosimy go na naszym profilu.\n\nUwaga!\nJuż wkrótce – kolejne konkursy, a nagrody będą coraz większe i coraz droższe\nDlatego obserwuj nas na bieżąco i bądź na Gotpage\n\nPowodzenia!",
+   "prizes": "• Do wygrania atrakcyjna nagroda — a to dopiero początek!",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 2
+   },
+   "comments": 159,
+   "commentsAt": "2027-01-02",
+   "origin": "ig",
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -33707,6 +34445,43 @@
    "firstSeen": "2026-12-30",
    "seenAt": "2026-12-30",
    "fetchedAt": "2026-12-30"
+  },
+  {
+   "cats": [],
+   "id": "ig:DhnePqmgpil",
+   "title": "Rozdanie @rozowa_design: Zestaw sztruksowy",
+   "org": "@rozowa_design",
+   "url": "https://www.instagram.com/p/DhnePqmgpil/",
+   "src": "https://www.instagram.com/p/DhnePqmgpil/",
+   "platform": "instagram",
+   "start": "2026-12-31",
+   "end": "2027-01-07",
+   "results": "2027-01-08",
+   "task": "ROZDANIE NOWOROCZNE\n\nWygrywa 1 osoba. Do wygrania jest:\n\nZestaw sztruksowy\nTorebka + Etui na książkę we wzorze LOVE CHOCOLATE\n\nRozdanie trwa od 31 grudnia 2026 r do 07 stycznia 2027 r.\n\nAby wziąć udział w rozdaniu:\nRozdanie przeznaczone dla obserwatorów konta @rozowa_design\nW komentarzu odpowiedz na pytanie:\nMoje postanowienie noworoczne to...\nBędzie mi miło, jeśli zapiszesz ten post i udostępnisz na swoim stories oznaczając mój profil. Możesz również zaprosić znajomych do wspólnej zabawy.\n\nZwycięzcę wybiorę na podstawie najciekawszej według mnie odpowiedzi.\nA wyniki ogłoszę 08 stycznia 2027r.\nWysyłka paczek tylko na terenie Polski.\nBiorąc udział w rozdaniu, wyrażasz zgodę na przetwarzanie Twoich danych osobowych, które są niezbędne do ogłoszenia wyników, a także wysyłki nagrody.\nRozdanie nie jest grą losową, a Instagram nie jest w żaden sposób związany z rozdaniem, zatem nie jest odpowiedzialny za jego organizację.\nZe zwycięzcą rozdania będę się kontaktować wyłącznie za pośrednictwem tego konta.\n\nŻyczę Wam kochani powodzenia",
+   "prizes": "• Zestaw sztruksowy\n• Torebka + Etui na książkę we wzorze LOVE CHOCOLATE\n• Rozdanie trwa od 31 grudnia 2026 r do 07 stycznia 2027 r.",
+   "prizeCount": 1,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": true,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": 138,
+   "commentsAt": "2027-01-02",
+   "origin": "ig",
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -33780,8 +34555,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-zimowy-perskindol",
+   "title": "Konkurs zimowy \"Perskindol\"",
+   "org": "Qpharma Sp. z o. o.",
+   "url": "https://www.facebook.com/photo/?fbid=122338961030016900&set=a.122121872960016900",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-zimowy-perskindol",
+   "platform": "facebook",
+   "start": "2026-12-22",
+   "end": "2027-01-08",
+   "results": null,
+   "task": "• Odpowiedz na zadanie zamieszczone w poście konkursowym na profiluna Facebooku\n• Wybierz jednego z zawodników: narciarz, snowboarder, trekker, łyżwiarz, biegówkarz\n• W komentarzu pod postem wymyśl SPECIAL MOVE, czyli charakterystyczne hasło lub ruch dla wybranej aktywności.",
+   "prizes": "4 x karta podarunkowa do sklepu Decathlon o wartości 250 zł każda oraz 4 x wyrób medyczny Perskindol. Dla każdej osoby wraz z dodatkową nagrodą pieniężną o wartości 10% nagrody głównej, która nie zostanie wypłacona Zwycięzcy i zostanie przeznaczona na poczet zryczałtowanego podatku dochodowego.",
+   "prizeCount": 8,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33818,8 +34632,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:slopnice-wielki-konkurs-swiateczno-noworoczny-z-centrum-instalacji-dudek-do-godz-2000",
+   "title": "Słopnice: Wielki Konkurs Świąteczno-Noworoczny z Centrum Instalacji Dudek! do godz. 20:00",
+   "org": "Centrum Instalacji DUDEK - Sklep Hydrauliczny",
+   "url": "https://www.facebook.com/photo?fbid=1490330593261534&set=a.395676402726964",
+   "src": "https://www.e-konkursy.info/konkurs/slopnice-wielki-konkurs-swiateczno-noworoczny-z-centrum-instalacji-dudek-do-godz-2000",
+   "platform": "facebook",
+   "start": "2026-12-28",
+   "end": "2027-01-08",
+   "results": null,
+   "task": "• Odpowiedz w komentarzu na pytanie konkursowe:\nJakie rozwiązanie instalacyjne w Twoim domu okazało się strzałem w dziesiątkę i dlaczego?\n• Zachęć znajomych do głosowania na Twój komentarz!\nAutorzy trzech komentarzy, które zdobędą największą liczbę reakcji, otrzymają nagrody!",
+   "prizes": "• I miejsce – Air fryer Ariete 9 l\n• II miejsce – słuchawki bezprzewodowe JBL\n• III miejsce – blender BlendyGo\nOdbiór nagród: osobiście w sklepie stacjonarnym - Słopnice 1840 (małopolska)",
+   "prizeCount": 3,
+   "judging": "reakcje",
+   "location": "Słopnice",
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -33856,7 +34709,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -33934,6 +34787,310 @@
    "fetchedAt": "2026-12-31"
   },
   {
+   "cats": [],
+   "id": "ig:Dhqa6fyN0VE",
+   "title": "Rozdanie @lilakrzysztynska: Noworoczne ROZDANIE",
+   "org": "@lilakrzysztynska",
+   "url": "https://www.instagram.com/p/Dhqa6fyN0VE/",
+   "src": "https://www.instagram.com/p/Dhqa6fyN0VE/",
+   "platform": "instagram",
+   "start": "2027-01-01",
+   "end": "2027-01-08",
+   "results": null,
+   "task": "Noworoczne ROZDANIE\n\nZasady:\n1. obserwować @lilakrzysztynska na obu platformach\n2. obserwować @lilisjewellery_ na obu platformach\n3. polubić ten filmik\n4. napisać co każda dziewczyna powinna\nusłyszeć na początku 2027 roku\n\nWybiorę 1 osobę, do której poleci paczuszka8.01.2027 ogłoszę wyniki na relacji tutaj i na drugiej platformie🏻powodzenia!",
+   "prizes": "",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": true,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "origin": "ig",
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [],
+   "id": "ig:DhqHlwasKl6",
+   "title": "Rozdanie @kosmetyki.w.praktyce: Witam Was w 2027 roku",
+   "org": "@kosmetyki.w.praktyce",
+   "url": "https://www.instagram.com/p/DhqHlwasKl6/",
+   "src": "https://www.instagram.com/p/DhqHlwasKl6/",
+   "platform": "instagram",
+   "start": "2027-01-01",
+   "end": "2027-01-08",
+   "endGuess": true,
+   "results": null,
+   "task": "Witam Was w 2027 roku\n\nNie wiem jak Wy, ale ja ogromnie się cieszę, że \"zaczynam od nowa\". Poprzedni rok był dla mnie wyjątkowo paskudny.\n\nMusiałam zrezygnować z pracy, którą kochałam i w sumie najchętniej bym do niej wróciła Odszedł mój kotek Kajtek, dzięki któremu jestem jeszcze w ogóle na tym świecie. Borykałam się od połowy roku z załatwianiem terapi dla Alicji. Załatwianie czego kolwiek w tym kraju na NFZ to katorga. Początek roku był pod znakiem zapytania zdrowia mojego taty. Mogłabym tak pisać i pisać.\n\nMam kilka postanowień noworocznych. Nowy rok zaczynam również od nowej pracy.\n\nAby uczcić ten wyjątkowy moment mam dla Was rozdanie z banalnie prostymi zasadami.\n\nWszystkie informacje macie w rolce oraz w regulaminie znajdującym się w BIO.\n\nŻycze Wam wszystkim Szczęśliwego Nowego Roku i powodzenia w rozdaniu",
+   "prizes": "",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "origin": "ig",
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [],
+   "id": "ig:DhqKUdZoAMw",
+   "title": "Rozdanie @tomasz_sadziak: Przygotowałem dla Was 2 paczki pełne kosmetyków:",
+   "org": "@tomasz_sadziak",
+   "url": "https://www.instagram.com/p/DhqKUdZoAMw/",
+   "src": "https://www.instagram.com/p/DhqKUdZoAMw/",
+   "platform": "instagram",
+   "start": "2027-01-01",
+   "end": "2027-01-08",
+   "results": "2027-01-09",
+   "task": "Moje PIERWSZE rozdanie!\nNigdy wcześniej tego nie robiłem, więc mam nadzieję, że Wam się spodoba! Przygotowałem dla Was 2 paczki pełne kosmetyków:\nPaczka 1: Zestaw do makijażu od AA Wings (seria Hazel Light)\nPaczka 2: Zestaw do pielęgnacji od AA LAAB oraz Pharmaceris\nCo trzeba zrobić, żeby wziąć udział?\n1. Zaobserwuj mój profil.\n2. Napisz w komentarzu, którą paczkę wybierasz (1 czy 2) oraz jakie jest Twoje postanowienie na 2027 rok!\nKomentarze zbieram do 8 stycznia. Zwycięzców wybiorę i ogłoszę do 9 stycznia!\nPowodzenia!",
+   "prizes": "• Przygotowałem dla Was 2 paczki pełne kosmetyków:\n• Paczka 1: Zestaw do makijażu od AA Wings (seria Hazel Light)\n• Paczka 2: Zestaw do pielęgnacji od AA LAAB oraz Pharmaceris",
+   "prizeCount": 2,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": 21,
+   "commentsAt": "2027-01-02",
+   "origin": "ig",
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [],
+   "id": "ig:DhqVZEOqu9o",
+   "title": "Rozdanie @kejtpuch: NOWOROCZNE",
+   "org": "@kejtpuch",
+   "url": "https://www.instagram.com/p/DhqVZEOqu9o/",
+   "src": "https://www.instagram.com/p/DhqVZEOqu9o/",
+   "platform": "instagram",
+   "start": "2027-01-01",
+   "end": "2027-01-09",
+   "results": "2027-01-10",
+   "task": "ROZDANIE NOWOROCZNE\n\nJak wziąć udział w rozdaniu?\n• Zaobserwuj mój profil\n• Polub post konkursowy, będzie mi miło jeśli go udostępnisz\n• W komentarzu odpowiedz na pytanie: jaki nowy nawyk chciałabyś wprowadzić w nowym roku?\n\nSpośród komentarzy wybiorę jedną osobę, do której wyślę paczkę.\nKonkurs trwa do 9 stycznia, a zwycięzcę ogłoszę 10 stycznia\n\nKonkurs nie jest sponsorowany, wspierany ani administrowany przez Instagram, ani z nim związany.",
+   "prizes": "",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": true,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": 54,
+   "commentsAt": "2027-01-02",
+   "origin": "ig",
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:ciechanow-wygrajcie-bizuterie-na-nowy-rok",
+   "title": "Ciechanów: Wygrajcie biżuterię na Nowy Rok!",
+   "org": "Focus Agency Sp. z o. o.",
+   "url": "https://www.facebook.com/MMGCentersCiechanow/posts/pfbid023mtUC6KqW6rkHEwpG675R8NDQPcaVzve2X8HWYCh7gHjexKKzRYJNeoehPrrp5Vcl",
+   "src": "https://www.e-konkursy.info/konkurs/ciechanow-wygrajcie-bizuterie-na-nowy-rok",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-10",
+   "results": null,
+   "task": "Napiszcie w komentarzu pod postem, jaka biżuteria będzie Waszym talizmanem na 2027 rok i dlaczego?",
+   "prizes": "• 2 bransoletki od YES (o wartości 99 zł każda)\n• 2 bony zakupowe do Briju (o wartości 100 zł każdy)\nOdbiór nagród następuje bezpośrednio w salonie fundatora nagrody w MMG Centers Ciechanów (salon YES lub salon Briju), w godzinach otwarcia salonu, za okazaniem przez Laureata dokumentu ze zdjęciem potwierdzającego jego tożsamość oraz fakt ukończenia 18. roku życia. Przy odbiorze nagrody Laureat podpisuje protokół odbioru",
+   "prizeCount": 2,
+   "judging": "?",
+   "location": "Ciechanów",
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkrus-zgarnij-zestaw-kalendarzy",
+   "title": "Konkrus \"Zgarnij zestaw kalendarzy\"",
+   "org": "Grupa Handlowa \"Wędliny od zawsze\" Sp. z o. o.",
+   "url": "https://www.facebook.com/share/v/1K4b1DBBQm/?mibextid=wwXIfr",
+   "src": "https://www.e-konkursy.info/konkurs/konkrus-zgarnij-zestaw-kalendarzy",
+   "platform": "facebook",
+   "start": "2027-01-01",
+   "end": "2027-01-10",
+   "results": null,
+   "task": "Napisz w komentarzu na fb lub Instagramie: Jakie postanowienia noworoczne zapiszesz w kalendarzu na 2027 rok.",
+   "prizes": "trzy zestawy nagród rzeczowych, każdy zawierający kalendarz ścienny i kalendarz książkowy marki \"Wędliny od zawsze\"",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-noworoczne-rozdanie-wygraj-ksiazke-do-godz-2000",
+   "title": "Konkurs \"NOWOROCZNE ROZDANIE — WYGRAJ KSIĄŻKĘ\" do godz. 20:00",
+   "org": "Zaczytana Aga",
+   "url": "https://www.facebook.com/photo/?fbid=122134720899491498&set=gm.4524282804524228&idorvanity=1822215221397680",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-noworoczne-rozdanie-wygraj-ksiazke-do-godz-2000",
+   "platform": "facebook",
+   "start": "2027-01-01",
+   "end": "2027-01-10",
+   "results": null,
+   "task": "• Zaobserwuj stronę Zaczytana Aga\n• Daj reakcję pod postem\n• Napisz w komentarzu tylko: LEPIEJ",
+   "prizes": "Nowy rok, nowe postanowienia — a ja mam dla Was książkę „Żyć lepiej. O rozwoju osobistym” Ewy Woydyłło",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media"
+   ],
+   "id": "ek:konkurs-od-paryskie-perfumy1",
+   "title": "Konkurs \"Emily\"",
+   "org": "Paris Cosmetics Sp. z o. o.",
+   "url": "https://www.facebook.com/ParyskiePL/posts/pfbid02WxfRgyYoTnHk5U44H8xc7CbRrXiyDT4c9Nm58dNG9fw4TA6g34nruCnNdPTvxw3Cl",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-od-paryskie-perfumy1",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-10",
+   "results": null,
+   "task": "• Napisz w komentarzu PARIS i postępuj zgodnie z instrukcją zgłoszenia!\n• Oznacz swoją przyjaciółkę, dla której możesz wygrać zestaw prezentowy.",
+   "prizes": "zestawy od Paryskich Perfum",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
    "cats": [
     "konkursy-social-media",
     "konkursy-instagram"
@@ -33969,7 +35126,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-10",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34008,8 +35165,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -34047,8 +35204,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-09",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-29"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-zgarnij-pilke-z-podpisem-huberta-hurkacza",
+   "title": "Konkurs \"Zgarnij piłkę z podpisem Huberta Hurkacza\"",
+   "org": "So Bright Sp. z o. o.",
+   "url": "https://www.facebook.com/share/p/1EKCLfNnj2/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-zgarnij-pilke-z-podpisem-huberta-hurkacza",
+   "platform": "facebook",
+   "start": "2026-12-23",
+   "end": "2027-01-10",
+   "results": null,
+   "task": "• Wymyśl nazwę nowej dyscypliny sportowej łączącej tenis i opony samochodowe\n• Opisz zasady tej dyscypliny w komentarzu pod postem konkursowym.",
+   "prizes": "5 piłek tenisowych z autografem Huberta Hurkacza o wartości 20 zł każda oraz dodatkowa nagroda pieniężna 2,22 zł z przeznaczeniem na podatek.",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -34085,7 +35281,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34123,8 +35319,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:wygraj-darmowe-zakupy-w-pepco",
+   "title": "Wygraj darmowe zakupy w Pepco",
+   "org": "Pepco Poland Sp. z o. o.",
+   "url": "https://www.facebook.com/share/p/1CrmsCCoyT/",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-darmowe-zakupy-w-pepco",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-10",
+   "results": null,
+   "task": "• W komentarzu pod postem odpowiedź na pytanie:\nGdyby Twój 2026 rok był filmem, jaki nosiłby tytuł?\n• Zaobserwuj profil",
+   "prizes": "5x bon zakupowy na zakupy w Pepco o wartości 100zł",
+   "prizeCount": 5,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -34161,7 +35396,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34384,7 +35619,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34422,7 +35657,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
   },
   {
@@ -34460,7 +35695,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34503,6 +35738,83 @@
   },
   {
    "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:konkurs-karnawal-2027-z-zabka",
+   "title": "Konkurs \"Karnawał 2027 z Żabką\"",
+   "org": "Cukier Works S. A.",
+   "url": "https://zabkakarnawal.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-karnawal-2027-z-zabka",
+   "platform": "www",
+   "start": "2026-12-30",
+   "end": "2027-01-12",
+   "results": null,
+   "task": "Dołącz do karnawałowej zabawy w aplikacji i ukończ wyzwanie, aby odblokować dostęp do konkursu.\nZrób zakupy 2x za min. 15 zł z aplikacją Żappka w terminie 29.12.2026 od 15:00 - 12.01.2027 23:59, aby ukończyć quest i otrzymać unikalny kod.\n\nPokaż swoją kreatywność! Masz aż 500 znaków, by przekonać jury, że to właśnie Ty rządzisz w tym karnawale. Odpowiedz na pytanie: Wchodzisz do Żabki przed startem karnawałowej imprezy. Co kupujesz, żeby przygotować najlepszą imprezę karnawałową i dlaczego?",
+   "prizes": "• 1x Wyjazd* na Karnawał 2027 w Wenecji dla dwóch osób\n• 10x Głośnik bezprzewodowy Bose\n• 5x Podwójny bilet VIP na koncert Maryli Rodowicz\n• 6x Voucher na kurs tańca dla dwóch osób\n\n*Bon wakacyjny na 5-dniowy wyjazd do Wenecji, ważny rok od momentu przyznania nagrody. Więcej szczegółów dotyczących zasad wykorzystania bonu znajdziesz w regulaminie konkursu.",
+   "prizeCount": 22,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": true,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-instagram"
+   ],
+   "id": "ek:konkurs-play-harry-potter",
+   "title": "Konkurs \"Play & Harry Potter\"",
+   "org": "Play Polska",
+   "url": "https://www.instagram.com/p/DhhtZ7UlE2M/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-play-harry-potter",
+   "platform": "instagram",
+   "start": "2026-12-29",
+   "end": "2027-01-12",
+   "results": null,
+   "task": "• Odpowiedz w komentarzu na pytanie konkursowe:\nDostajesz list, że przyjęli Cię do Hogwartu. Co robisz? do 12 stycznia 2027 roku\n• Śledź konto @play_polska na Instagramie\n• Przestrzegaj regulaminu dostępnego w linku w bio",
+   "prizes": "• 1x zestaw klocków LEGO Ekspres do Hogwartu oraz gniotek o łącznej wartości 327,80 zł\n• 1x zestaw klocków LEGO Pokój wspólny oraz gniotek o łącznej wartości 275 zł\n• 1x zestaw klocków LEGO Privet Drive oraz gniotek o łącznej wartości 198 zł\n• 1x szachy oraz gniotek o łącznej wartości 159,90 zł",
+   "prizeCount": 4,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": 678,
+   "commentsAt": "2027-01-02",
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
     "konkursy-aktualne"
    ],
    "id": "ek:konkurs-wildbeanchallenge",
@@ -34536,7 +35848,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34574,8 +35886,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -34693,6 +36005,120 @@
    "cats": [
     "konkursy-promocyjne"
    ],
+   "id": "ek:konkurs-zostan-mistrzem-mocktaili-z-fabbri",
+   "title": "Konkurs \"Zostań mistrzem mocktaili z Fabbri\"",
+   "org": "Gourmet Foods Sp. z o. o.",
+   "url": "https://www.instagram.com/p/DhkG2EUoDpg/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-zostan-mistrzem-mocktaili-z-fabbri",
+   "platform": "instagram",
+   "start": "2026-12-30",
+   "end": "2027-01-13",
+   "results": null,
+   "task": "• Kup dowolny produkt Fabbri i zachowaj dowód zakupu.\n• Stwórz własny mocktail bez alkoholu z wykorzystaniem produktu Fabbri.\n• Podziel się swoim pomysłem w komentarzu pod postem konkursowym.\nOpisz składniki, sposób przygotowania lub inspirację.\nMożesz też dodać zdjęcie, ale nie jest ono obowiązkowe.",
+   "prizes": "10 zestawów produktów marki Fabbri o szacunkowej wartości 150 zł brutto każdy",
+   "prizeCount": 10,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-fotograficzne"
+   ],
+   "id": "ek:konkurs-foto-promo",
+   "title": "Konkurs \"Foto Promo\"",
+   "org": "Międzynarodowe Targi Poznańskie Sp. z o. o.",
+   "url": "https://poznan.sarp.pl/2026/12/18/foto-pomo-konkurs-fotograficzny-poswiecony-architekturze-lat-90/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-foto-promo",
+   "platform": "www",
+   "start": "2027-01-01",
+   "end": "2027-01-14",
+   "results": null,
+   "task": "Tematem konkursu jest architektura postmodernistyczna w Polsce, ze szczególnym uwzględnieniem obiektów i przestrzeni powstałych w latach 90. XX wieku.\n\nPrzedmiotem zainteresowania mogą być zarówno obiekty powszechnie znane, jak i realizacje zapomniane, przekształcone, ukryte lub funkcjonujące poza głównym obiegiem zainteresowania architekturą.\n\nDo konkursu można zgłosić pojedynczą fotografię lub zestaw autorski złożony z 2–5 zdjęć.\n\nPrace należy przesyłać przez formularz zgłoszeniowy.",
+   "prizes": "Nagrody główne\n\n• I miejsce: 2 000 zł\n• II miejsce: 1 500 zł\n• III miejsce: 1 000 zł\nNagroda publiczności: statuetka\nWyróżnienia: dyplomy dla 10 finalistów oraz wystawa ich prac podczas targów BUDMA 2027 w Poznaniu.",
+   "prizeCount": 3,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:konkurs-try-dry-january-zabka",
+   "title": "Konkurs \"Try Dry January\" Żabka",
+   "org": "Smolar Agencja Promocyjno – Reklamowa Sp. z o. o.",
+   "url": "https://www.try-january.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-try-dry-january-zabka",
+   "platform": "www",
+   "start": "2026-12-30",
+   "end": "2027-01-14",
+   "results": null,
+   "task": "Opisz swój plan na 2027 rok\". Rozwiązanie zadania konkursowego może składać się wyłącznie ze znaków pisarskich (maksymalnie 500 znaków pisarskich włącznie ze „spacjami\")",
+   "prizes": "• 5x voucher na kurs językowy online\n• 5x voucher podróżny Slowhop o wartości 2 000 zł\n• 5x voucher Prezent Marzeń na porady stylisty\n• 5x voucher do sieci siłowni Zdrofit\n• 5x voucher Prezent Marzeń na lot balonem dla dwóch osób\n• 5x voucher do restauracji wyróżnionej w przewodniku Michelin\n• 5x voucher Prezent Marzeń na przejażdżkę quadami dla dwóch osób",
+   "prizeCount": 35,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
    "id": "ek:loteria-tankuj-kupuj-i-wygrywaj-mol-move",
    "title": "Loteria \"TANKUJ, KUPUJ I WYGRYWAJ! - MOL MOVE\"",
    "org": "molmove.pl",
@@ -34724,7 +36150,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34800,7 +36226,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34838,7 +36264,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -34876,8 +36302,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
+   "id": "ek:konkurs-maskotka-literka-c-cielaczek-od-tvp-abc2",
+   "title": "Konkurs \"Maskotka literka C- Cielaczek od TVP ABC\"",
+   "org": "portalmedialny.pl",
+   "url": "https://portalmedialny.pl/art/98180/maskotka-literka-c-cielaczek-od-tvp-abc.html",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-maskotka-literka-c-cielaczek-od-tvp-abc2",
+   "platform": "www",
+   "start": "2026-12-15",
+   "end": "2027-01-15",
+   "results": null,
+   "task": "Odpowiedz na pytanie konkursowe\nIle lat temu uruchomiono europejski system nawigacji satelitarnej Galileo?",
+   "prizes": "Maskotka literka C- Cielaczek od TVP ABC",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -34914,8 +36378,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-rozdanie-od-nienaczytana",
+   "title": "Konkurs \"Rozdanie od NIEnaczytana\"",
+   "org": "NIEnaczytana",
+   "url": "https://www.facebook.com/share/p/1CqGt7Wvzt/?mibextid=wwXIfr",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-rozdanie-od-nienaczytana",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-15",
+   "results": null,
+   "task": "Odpowiedz na pytanie: który prezent (czerwony, niebieski czy złoty) chętnie byś przygarnęła, by cieszyć się jego zawartością w nowym, 2027 roku.",
+   "prizes": "3x paczka niespodzianka w ktorej znajdziesz 5 książek",
+   "prizeCount": 3,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -34952,8 +36455,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-23",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -34990,7 +36493,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-10",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -35028,7 +36531,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-17",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
   },
   {
@@ -35066,8 +36569,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -35105,8 +36608,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -35143,8 +36646,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
+   "id": "ek:wygraj-karte-klienta-500-pln",
+   "title": "Wygraj kartę klienta 500 PLN",
+   "org": "laundromat.pl",
+   "url": "https://laundromat.pl/wygraj-500/",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-karte-klienta-500-pln",
+   "platform": "www",
+   "start": "2026-12-14",
+   "end": "2027-01-15",
+   "results": null,
+   "task": "• Wypełnij formularz (dane kontaktowe + wybór pralni)\n• Dopisz własną opinię o Laundromat i sugestię, co poprawić",
+   "prizes": "1 × Karta Klienta Laundromat z saldem 500 zł",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -35185,6 +36726,45 @@
   },
   {
    "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-twoj-baltycki-reset",
+   "title": "Konkurs \"Twój bałtycki reset\"",
+   "org": "Mateusz Duszyński",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0v4g2UdxwWZ4WmwB47p9Zq8qDykZeSRBiJqqhKLGyvSSXdSTjqjjbvqRdA6soaFpjl&id=61597478636608",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-twoj-baltycki-reset",
+   "platform": "facebook",
+   "start": "2026-12-22",
+   "end": "2027-01-17",
+   "results": null,
+   "task": "• Obserwuj Stronę Dom Nad Stawem na Facebooku\n• Dokończ w komentarzu zdanie:\nMój idealny bałtycki reset to…",
+   "prizes": "1 x 3 dni / 2 noce w Domu Nad Stawem w Objeździe dla maksymalnie 6 osób",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": true,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
     "konkursy-promocyjne"
    ],
    "id": "ek:konkurs-zwiedzaj-swiat-z-pepsi-i-lays-lidl-etapy-dzienne",
@@ -35218,8 +36798,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -35256,7 +36836,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-24",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-29"
   },
   {
@@ -35294,7 +36874,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-24",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-29"
   },
   {
@@ -35333,7 +36913,7 @@
    "comments": 2276,
    "commentsAt": "2026-11-20",
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31",
    "answers": [
     "Moment, w którym telefon pokazuje 1% baterii… a ładowarka jest w zasięgu ręki 🔋😮‍💨 Ta ulga mogłaby lecieć w pętli bez końca."
@@ -35378,6 +36958,83 @@
   },
   {
    "cats": [
+    "konkursy-plastyczne"
+   ],
+   "id": "ek:konkurs-kundel-do-kochania-poszukiwany",
+   "title": "Konkurs \"Kundel do kochania poszukiwany\"",
+   "org": "bajpomorski.pl",
+   "url": "https://bajpomorski.pl/konkurs-plastyczny/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-kundel-do-kochania-poszukiwany",
+   "platform": "www",
+   "start": null,
+   "end": "2027-01-20",
+   "results": null,
+   "task": "• W konkursie mogą wziąć udział dzieci uczęszczające do przedszkoli oraz uczniowie klas I–VIII szkół podstawowych, a także widzowie indywidualni;\n• technika wykonania pracy: kredki świecowe;\n• format prac znormalizowany: A4, pionowy;\n• prace należy dostarczyć osobiście do Teatru Baj Pomorski w Toruniu, do Działu Organizacji Widowisk;\n• prace przyjmujemy od poniedziałku do piątku w godzinach 7:30–15:30;\n• na prace czekamy do 20 stycznia 2027 roku;\n• opis prac na odwrocie: imię, nazwisko i wiek autora, imię i nazwisko nauczyciela (opiekuna) oraz jego adres mailowy i telefon kontaktowy (bardzo prosimy o czytelne opisanie prac na odwrocie, prace nieczytelnie podpisane nie będą brane pod uwagę)\n• do pracy konkursowej dołączyć należy podpisane Oświadczenie Rodzica lub Opiekuna Prawnego (Załącznik nr 1)\n• wyniki konkursu zostaną ogłoszone na stronie oraz w mediach społecznościowych Teatru",
+   "prizes": "Książka, dyplom, wydrukowany plakat promujący spektakl",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:wygraj-regeneracje-wlosow",
+   "title": "Wygraj regenerację włosów",
+   "org": "Hair Studio Klaudia",
+   "url": "https://www.facebook.com/photo/?fbid=122160179097387271&set=a.122093390907387271",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-regeneracje-wlosow",
+   "platform": "facebook",
+   "start": null,
+   "end": "2027-01-20",
+   "results": null,
+   "task": "• Polub post i udostępnij na relacji\n• Zaobserwuj profil Organizatora\n• Napisz w komentarzu, dlaczego właśnie Twoje włosy zasługują na regenerację.",
+   "prizes": "1 x profesjonalny zabieg regeneracji włosów",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": true,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": true,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
     "konkursy-aktualne"
    ],
    "id": "ek:xiii-edycja-nagrody-im-adama-wlodka",
@@ -35411,7 +37068,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -35449,7 +37106,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-01",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -35487,7 +37144,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
   },
   {
@@ -35563,8 +37220,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-23",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -35601,8 +37258,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -35639,7 +37296,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -35715,7 +37372,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -35753,8 +37410,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -35791,8 +37448,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -35829,7 +37486,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -35905,8 +37562,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-23",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -35981,8 +37638,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -36057,8 +37714,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -36095,7 +37752,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36133,7 +37790,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36171,8 +37828,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -36209,8 +37866,124 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:wroclaw-wygraj-podwojne-wejsciowki-na-koncerty-w-starym-klasztorze3",
+   "title": "Wrocław: Wygraj podwójne wejściówki na koncerty w Starym Klasztorze",
+   "org": "Stary Klasztor",
+   "url": "https://www.facebook.com/share/p/1EcWwYrEby/",
+   "src": "https://www.e-konkursy.info/konkurs/wroclaw-wygraj-podwojne-wejsciowki-na-koncerty-w-starym-klasztorze3",
+   "platform": "facebook",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "results": null,
+   "task": "• Wybierz dzień z interesującym Cię koncertem w Starym Klasztorze\n• Oznacz osobę w komentarzu",
+   "prizes": "wejściówki na koncerty w Starym Klasztorze",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Wrocław",
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 1
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:wygraj-podwojne-wejsciowki-na-wydarzenia-w-vertigo",
+   "title": "Wygraj podwójne wejściówki na wydarzenia w Vertigo",
+   "org": "Vertigo Wrocław",
+   "url": "https://www.facebook.com/share/p/189WN3iX1t/",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-podwojne-wejsciowki-na-wydarzenia-w-vertigo",
+   "platform": "facebook",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "results": null,
+   "task": "Aby wziąć udział, wystarczy:\n\n• wybrać wydarzenie\n• wskazać osobę, z którą chcieliby Państwo spędzić ten wieczór w Vertigo\nWszystkie grudniowe wydarzenia są już dostępne na stronie oraz w zakładce Wydarzenia na Facebooku.",
+   "prizes": "podwójne wejściówki na wybrane wydarzenia w Vertigo",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": true,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
+   "id": "ek:xi-edycja-nagrody-zoltej-cizemki",
+   "title": "XI edycja Nagrody Żółtej Ciżemki",
+   "org": "Biblioteka Kraków",
+   "url": "https://biblioteka.krakow.pl/konkursy-literackie/nagroda-zoltej-cizemki",
+   "src": "https://www.e-konkursy.info/konkurs/xi-edycja-nagrody-zoltej-cizemki",
+   "platform": "www",
+   "start": "2026-12-21",
+   "end": "2027-01-31",
+   "results": null,
+   "task": "Celem Nagrody jest uhonorowanie najpiękniejszych i najbardziej wartościowych polskich wydawnictw adresowanych do młodszych czytelników. To wyróżnienie rodzimych autorów, ilustratorów i grafików, dzięki którym literatura może wciąż silnie oddziaływać na wszechstronny rozwój dzieci i młodzieży, a przy tym dawać im przyjemność obcowania z dobrą książką.\nKandydatów do Nagrody zgłaszają autorzy, czytelnicy, związki twórcze, instytucje kultury, wydawcy, księgarze, bibliotekarze, członkowie Kapituły Nagrody.",
+   "prizes": "Zwycięzca otrzyma statuetkę oraz 25 000 zł",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -36247,7 +38020,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36285,7 +38058,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36360,7 +38133,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36398,7 +38171,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36436,7 +38209,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36475,8 +38248,84 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-25",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:27-ogolnopolski-konkurs-mlodych-wokalistow-i-zespolow-wokalnych-lublin-2027",
+   "title": "27 Ogólnopolski Konkurs Młodych Wokalistów i Zespołów Wokalnych LUBLIN 2027",
+   "org": "Młodzieżowy Dom Kultury nr 2 w Lublinie",
+   "url": "https://mdk2.lublin.eu/szczegoly-aktualnosci/27-ogolnopolski-konkurs-mlodych-wokalistow-i-zespolow-wokalnych-lublin-2027-oglaszamy-konkurs-55310?parent_way=930",
+   "src": "https://www.e-konkursy.info/konkurs/27-ogolnopolski-konkurs-mlodych-wokalistow-i-zespolow-wokalnych-lublin-2027",
+   "platform": "www",
+   "start": "2027-01-01",
+   "end": "2027-02-07",
+   "results": null,
+   "task": "Osoby zainteresowane udziałem w konkursie powinny wykonać dwie piosenki. Co najmniej jedna musi być w języku polskim. Nagrania (pliki mp3 lub mp4) należy przesyłać mailem.\n\nWybrani wykonawcy wystąpią na żywo przed jury i publicznością.\n\nKoncert finałowy odbędzie się 18 marca 2027 w Teatrze Starym w Lublinie.",
+   "prizes": "Zdobywca Grand Prix otrzyma nagrodę rzeczową o wartości 1 500 zł. Przewidziane są również nagrody specjalne i wyróżnienia.",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": null,
+   "local": true,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:wygraj-rok-darmowych-zakupow",
+   "title": "Wygraj rok darmowych zakupów! Carrefour",
+   "org": "Albedo Marketing Sp. z o. o.",
+   "url": "https://konkurswcarrefour.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-rok-darmowych-zakupow",
+   "platform": "www",
+   "start": "2026-12-22",
+   "end": "2027-02-07",
+   "results": null,
+   "task": "Zrób zakupy w CARREFOUR za 50 zł zapłać kartą MASTERCARD.\n\n• 22.12.2026 - 10.01.2027 r.\nGdyby Carrefour mógł spełnić jedno Twoje zakupowe życzenie, co by to było? -> 1000 znaków\n• 11.01.2027 - 24.01.2027 r.\nJaki jest Twój przepis na idealne zakupy w Carrefourze? -> 1000 znaków\n• 25.01.2027 - 07.02.2027 r.\nCo sprawiłoby, że zakupy w Carrefourze byłyby dla Ciebie przyjemniejsze? -> 1000 znaków",
+   "prizes": "• 3 nagrody główne: zestaw 12 kart podarunkowych Carrefour o wartości 1 000 zł każda\nŁączna wartość to 12 000 zł\n• 300 nagród II stopnia: elektroniczne karty podarunkowe Carrefour o wartości 250 zł każda",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -36513,7 +38362,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36551,8 +38400,47 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-social-media",
+    "konkursy-na-facebooku"
+   ],
+   "id": "ek:konkurs-walentynki-w-odcieniu-ciemnego-zlota",
+   "title": "Konkurs \"Walentynki w odcieniu ciemnego złota\"",
+   "org": "Belleza d’Or",
+   "url": "https://www.facebook.com/share/r/1McoEc6DKe/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-walentynki-w-odcieniu-ciemnego-zlota",
+   "platform": "facebook",
+   "start": "2026-12-29",
+   "end": "2027-02-14",
+   "results": null,
+   "task": "Opisz, komu podarował(a)byś Amelię i dlaczego właśnie tej osobie.",
+   "prizes": "jedna para kolczyków Amelia z moissanitami ze srebra próby 925, z ciemnym złoceniem 18K, w wybranym rozmiarze.",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -36589,7 +38477,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36628,8 +38516,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -36703,7 +38591,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-02",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
   },
   {
@@ -36741,7 +38629,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36779,7 +38667,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36817,7 +38705,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36855,7 +38743,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -36893,8 +38781,46 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:noworoczna-loteria-od-serca-biedronka",
+   "title": "Noworoczna Loteria od serca! Biedronka",
+   "org": "Smolar Agencja Promocyjno – Reklamowa Sp. z o. o.",
+   "url": "https://www.loteriaodserca.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/noworoczna-loteria-od-serca-biedronka",
+   "platform": "www",
+   "start": "2027-01-02",
+   "end": "2027-02-28",
+   "results": null,
+   "task": "• Kup jednorazowo min. 2 produkty ProActiv i zachowaj dowód zakupu\n• Zarejestruj zakup poprzez formularz online na stronie loterii\n• Przyjmowanie zgłoszeń trwa od 02.01.2027 do 28.02.2027\n• Codzienne nagrody przyznawane są natychmiastowo po dokonaniu zgłoszenia\n• Losowanie nagrody głównej odbędzie się 02.03.2027.",
+   "prizes": "• Nagroda główna: 15 000 zł\n• Nagroda natychmiastowa: smartwatch Garmin Vivoactive 6 o wartości 1289 zł (58 szt.)\n• Nagroda specjalna w sklepach Biedronka: air fryer Philips Ovi Dual Basket o wartości 899 zł (58 szt.)\n• Nagroda specjalna w sklepach Kaufland: rower stacjonarny o wartości 848 zł (8 szt.)",
+   "prizeCount": 1,
+   "judging": "losowanie",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -36931,8 +38857,84 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
+  },
+  {
+   "cats": [
+    "konkursy-aktualne"
+   ],
+   "id": "ek:viii-edycja-ogolnopolskiego-konkursu-poetyckiego-im-kazimierza-hoffmana-o-statuetke-kos-a",
+   "title": "VIII edycja Ogólnopolskiego Konkursu Poetyckiego im. Kazimierza Hoffmana o statuetkę KOS-a",
+   "org": "Kujawsko-Pomorskie Centrum Kultury w Bydgoszczy",
+   "url": "https://kpck.pl/viii-edycja-ogolnopolskiego-konkursu-poetyckiego-im-kazimierza-hoffmana-o-statuetke-kos-a-zapraszamy-udzialu/",
+   "src": "https://www.e-konkursy.info/konkurs/viii-edycja-ogolnopolskiego-konkursu-poetyckiego-im-kazimierza-hoffmana-o-statuetke-kos-a",
+   "platform": "www",
+   "start": "2026-12-28",
+   "end": "2027-02-28",
+   "results": null,
+   "task": "Książki mogą być zgłaszane przez każdą osobę fizyczną i osobę prawną, w szczególności przez członków kapituły konkursu, autorów, wydawnictwa, instytucje kultury, media o charakterze literackim.\n\nWypełnioną kartę zgłoszenia oraz 5 egzemplarzy książki należy przesłać pocztą lub dostarczyć osobiście do Kujawsko-Pomorskiego Centrum Kultury w Bydgoszczy.\n\nKsiążki oceni kapituła w składzie: Iwona Smolka, Anna Janko, Grzegorz Kalinowski oraz Robert Mielhorski.",
+   "prizes": "Zwycięzca otrzyma statuetkę oraz nagrodę pieniężną w wysokości 15 000 zł.",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:gdynia-konkurs-zaprojektuj-kwietnik-ktory-ozdobi-miasto",
+   "title": "Gdynia: Konkurs \"Zaprojektuj kwietnik, który ozdobi miasto\"",
+   "org": "gdynia.pl",
+   "url": "https://www.gdynia.pl/dla-mediow/komunikaty-dla-mediow,4100/zaprojektuj-kwietnik-ktory-ozdobi-miasto,600623",
+   "src": "https://www.e-konkursy.info/konkurs/gdynia-konkurs-zaprojektuj-kwietnik-ktory-ozdobi-miasto",
+   "platform": "www",
+   "start": null,
+   "end": "2027-03-01",
+   "results": null,
+   "task": "Zadaniem uczestników jest zaprojektowanie miejskiego kwietnika, który będzie artystyczną interpretacją Gdyni widzianej oczami dziecka. Inspiracją mogą być charakterystyczne miejsca miasta, jego nadmorski klimat, przyroda, architektura oraz osobiste skojarzenia z Gdynią.\n\nKonkurs adresowany jest do uczniów gdyńskich szkół podstawowych. Prace będą oceniane w dwóch kategoriach:\n• klasy I–III\n• klasy IV–VIII\n\nZasady konkursu\nUczniowie klas I–III przygotowują pracę plastyczną w dowolnej technice, na papierze w formacie 21 × 21 cm.\n\nUczniowie klas IV–VIII przygotowują dwa widoki kwietnika:\nwidok z góry – na papierze w formacie A4 (rysunek o wymiarach 21 × 21 cm, pozostałe miejsce przeznaczone na legendę), widok z poziomu pieszego – na papierze w formacie A4, w dowolnej technice plastycznej.\n\nProjekt powinien przedstawiać rozmieszczenie roślin, ich kolorystykę oraz formę całej kompozycji. Istotna jest możliwość realizacji projektu w terenie.\n\nPrace muszą być autorskie i wcześniej niepublikowane. Można je wykonywać indywidualnie lub w zespołach liczących maksymalnie trzy osoby.",
+   "prizes": "Organizator przewidział nagrody rzeczowe dla zdobywców trzech pierwszych miejsc oraz wyróżnionych w każdej kategorii. Nagrodą główną w obu kategoriach będzie realizacja kwietnika na Bulwarze Nadmorskim im. Feliksa Nowowiejskiego na podstawie zwycięskiego projektu.",
+   "prizeCount": 1,
+   "judging": "?",
+   "location": "Gdynia",
+   "local": true,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": true,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -36969,7 +38971,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37007,7 +39009,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37049,6 +39051,44 @@
   },
   {
    "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:wygraj-dzien-z-fit-lovers",
+   "title": "Wygraj dzień z Fit Lovers! Żabka",
+   "org": "Smolar Agencja Promocyjno – Reklamowa Sp. z o. o.",
+   "url": "https://www.fitkonkurs.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/wygraj-dzien-z-fit-lovers",
+   "platform": "www",
+   "start": "2026-12-30",
+   "end": "2027-03-07",
+   "results": null,
+   "task": "Aby wziąć udział:\n\n• Kup dowolne 2 produkty Doliny Dobra w Żabce i zachowaj dowód zakupu\n• Zarejestruj zakup na stronie i pokaż lub opisz jak wygląda Twój fit dzień\nCo tydzień do wygrania bieżnia a w finale - dzień z Fit Lovers!\nSzczegóły w regulaminie.",
+   "prizes": "• Nagroda główna: voucher na dzień z Fit Lovers (wartość 5000 zł) oraz 555,56 zł na pokrycie podatku\n• 10 nagród tygodniowych: bieżnia elektryczna SPOKEY Ezra o wartości 1189 zł oraz 132,11 zł na pokrycie podatku",
+   "prizeCount": 10,
+   "judging": "?",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": false,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
     "konkursy-plastyczne"
    ],
    "id": "ek:konkurs-na-koncepcje-adaptacji-i-rozbudowy-budynku-szkoly-na-centrum-multimedialno-biblioteczne-mediateka-przy-ul-tadeusza-kosciuszki-w-ostrodzie",
@@ -37082,8 +39122,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-28",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [
@@ -37120,7 +39160,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37158,7 +39198,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37196,7 +39236,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37234,7 +39274,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37310,7 +39350,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37348,7 +39388,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-16",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37386,7 +39426,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37424,7 +39464,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37462,7 +39502,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37500,7 +39540,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37538,8 +39578,8 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-03",
-   "seenAt": "2027-01-01",
-   "fetchedAt": "2026-12-28"
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   },
   {
    "cats": [],
@@ -37613,7 +39653,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-20",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37651,7 +39691,7 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-11-21",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2026-12-31"
   },
   {
@@ -37689,8 +39729,84 @@
    "comments": null,
    "commentsAt": null,
    "firstSeen": "2026-12-22",
-   "seenAt": "2027-01-01",
+   "seenAt": "2027-01-02",
    "fetchedAt": "2027-01-01"
+  },
+  {
+   "cats": [
+    "konkursy-lokalne"
+   ],
+   "id": "ek:konkurs-fotograficzny-cztery-pory-roku-w-powiecie-lukowskim",
+   "title": "Konkurs fotograficzny \"Cztery pory roku w Powiecie Łukowskim\"",
+   "org": "Wydział Promocji, Rozwoju i Polityki Społecznej Starostwa Powiatowego w Łukowie",
+   "url": "https://powiatlukowski.pl/konkurs-fotograficzny-cztery-pory-roku-w-powiecie-lukowskim/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-fotograficzny-cztery-pory-roku-w-powiecie-lukowskim",
+   "platform": "www",
+   "start": "2027-01-01",
+   "end": "2027-10-28",
+   "results": "2027-04-02",
+   "task": "Konkus fotografii amatorskiej dla mieszkańców powiatu.\n\nKonkurs podzielony jest na 4 etapy.\nW każdym etapie uczestnik może przesłać do trzech zgłoszeń,\nzgłoszenie jest prawidłowe gdy do komisji konkursowej zostanie przesłane zdjęcie w formacie JPG oraz w formie papierowej\nzdjęcia konkursowe mają przedstawiać cztery pory roku, zgodnie z etapem, na zdjęciach mogą znaleźć się elementy przyrody ożywionej nieożywionej oraz architektura\nKonkurs obejmuje cztery etapy:\n• Zima – od 1 stycznia do 20 marca 2027 r.\n• Wiosna – od 21 marca do 21 czerwca 2027 r.\n• Lato – od 22 czerwca do 22 września 2027 r.\n• Jesień – od 23 września do 28 października 2027 r.\nKażdy etap konkursu będzie oceniany i rozstrzygany odrębnie.Dla laureatów przewidziano nagrody, a najlepsze fotografie wybrane przez Komisję Konkursową zostaną wykorzystane w kalendarzu Powiatu Łukowskiego na 2028 rok.Pierwszy etap konkursu – Zima – rozpoczyna się 1 stycznia 2027 r.Termin nadsyłania prac upływa 20 marca 2027 r., a ogłoszenie wyników nastąpi do 2 kwietnia 2027 r.",
+   "prizes": "Każdy etap konkursu będzie oceniany i rozstrzygany odrębnie.\n\nDla laureatów przewidziano nagrody, a najlepsze fotografie wybrane przez Komisję Konkursową zostaną wykorzystane w kalendarzu Powiatu Łukowskiego na 2028 rok.",
+   "prizeCount": 1,
+   "judging": "jury",
+   "location": null,
+   "local": true,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": false,
+    "app": false,
+    "content": false,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
+  },
+  {
+   "cats": [
+    "konkursy-promocyjne"
+   ],
+   "id": "ek:konkurs-urodzinowy-40-lat-kupiec",
+   "title": "Konkurs urodzinowy - 40 lat Kupiec",
+   "org": "Kupiec Sp. z o. o.",
+   "url": "https://urodziny.kupiec.pl/",
+   "src": "https://www.e-konkursy.info/konkurs/konkurs-urodzinowy-40-lat-kupiec",
+   "platform": "www",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "results": null,
+   "task": "• Kup co najmniej 3 produkty Kupiec w jednej transakcji\n• Zachowaj paragon jako dowód zakupu\n• Zarejestruj zgłoszenie na stronie konkursu, wpisując datę i numer paragonu\n• Dodaj zdjęcie lub skan paragonu oraz swoją urodzinową wiadomość\n• Przygotuj wiadomość w dowolnej formie: tekst, grafika, film, piosenka. Każde zgłoszenie wymaga nowego paragonu.",
+   "prizes": "12x przelew 25 000 zł (1 nagroda miesięcznie)\n\nPrzez cały 2027 rok co miesiąc jury przyznaje 25 000 zł autorowi najlepszej wiadomości zgłoszonej w danym miesiącu. 12 miesięcy, 12 zwycięzców, 12 szans dla Ciebie!",
+   "prizeCount": 12,
+   "judging": "jury",
+   "location": null,
+   "local": false,
+   "flags": {
+    "creative": true,
+    "stay": false,
+    "party": false,
+    "fbShare": false,
+    "igShare": false,
+    "shareOptional": false,
+    "purchase": true,
+    "app": false,
+    "content": true,
+    "follow": false,
+    "tags": 0
+   },
+   "comments": null,
+   "commentsAt": null,
+   "firstSeen": "2027-01-02",
+   "seenAt": "2027-01-02",
+   "fetchedAt": "2027-01-02"
   }
  ],
  "ended": {
@@ -37749,7 +39865,6 @@
   "konkurs-yes-erasmus-pokaz-swoja-historie-i-wygraj-wyjazd-do-parlamentu-europejskiego": "2026-10-18",
   "konkurs-yicca-2627-international-contest-of-contemporary-art": "2026-10-08",
   "konkurs-z-kim-na-stok": "2026-11-09",
-  "konkurs-z-lenorem": "2026-10-03",
   "konkurs-zabka-biznes-na-dzien-dobry-zaprojektuj-plakat-rekrutacyjny": "2026-10-20",
   "konkurs-zabka-hero-7days-dream-edition": "2026-10-13",
   "konkurs-zaglosuj-na-serial-disney-channel-i-wygraj-zestawy-z-instaxem": "2026-11-15",
